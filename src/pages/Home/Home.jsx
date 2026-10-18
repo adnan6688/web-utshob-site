@@ -15,21 +15,20 @@ import question from '../../assets/QuestionAnwPic.png'
 const Home = () => {
 
 
-
-
-
     const { whyRef, customerRef, partnerRef, howRef, homeRef } = AuthHooks()
 
 
     return (
         <div>
 
-            <div className='max-w-[1280px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
 
-                <div ref={homeRef}>
+            <div className='bg-secondary' ref={homeRef}>
+                <div className='max-w-[1280px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
                     <Bannar></Bannar>
                 </div>
+            </div>
 
+            <div className='max-w-[1280px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
 
                 <div className='relative  overflow-hidden' >
                     <div>
@@ -87,7 +86,7 @@ const Home = () => {
             </div>
 
 
-        {/* <div>
+            {/* <div>
             <SendMsg></SendMsg>
         </div> */}
 

@@ -2,19 +2,21 @@ import React from "react";
 import { FaApple, FaGooglePlay } from "react-icons/fa";
 // import bannar from '../../assets/BannaFinal.png';
 
-import bannar from '../../assets/web Images/Hero image/Web/WebP/Utshob hero image web 3x.webp'
+import bannar from '../../assets/web Images/Hero image/final-image.png'
 
 const Bannar = () => {
     return (
-        <div className="flex relative overflow-hidden mt-10  flex-col-reverse sm:flex-row justify-between items-center  py-10 bg-white gap-6">
+        <div className="flex  relative overflow-hidden mt-10  flex-col-reverse sm:flex-row justify-between items-center  py-10 gap-6">
 
 
             <div data-aos="fade-right" className="w-full md:w-1/2 text-start  sm:text-left space-y-4">
-                <h1 className="text-[25px] sm:text-xl md:text-xl lg:text-4xl font-bold text-gray-800 leading-snug">
+
+                <h1 className="font-noto text-[25px] sm:text-xl md:text-2xl lg:text-4xl font-bold text-gray-800 leading-snug">
                     #1 Event Planning Platform in Bangladesh. Combination of Quality & Convenience.
                 </h1>
-                <p className="text-gray-600 text-[13px] sm:text-base md:text-lg">
-                    Simple way to avail a hassle free quality service at your door-step. 360 degree event services on single platform.
+
+                <p className="font-inter text-[13px] sm:text-base md:text-lg text-gray-600">
+                    Simple way to avail a hassle-free quality service at your doorstep. 360-degree event services on a single platform.
                 </p>
 
 
