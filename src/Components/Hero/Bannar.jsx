@@ -1,66 +1,67 @@
 import React from "react";
-import { FaApple, FaGooglePlay } from "react-icons/fa";
+import { FaApple, FaArrowRight, FaGooglePlay } from "react-icons/fa";
 // import bannar from '../../assets/BannaFinal.png';
 
 import bannar from '../../assets/web Images/Hero image/final-image.png'
+import Button from "../Shared/Button";
 
 const Bannar = () => {
     return (
-        <div className="flex  relative overflow-hidden mt-10  flex-col-reverse sm:flex-row justify-between items-center  py-10 gap-6">
+        <div className="flex relative overflow-hidden mt-10 flex-col md:flex-row justify-between items-center py-20 gap-12">
 
 
-            <div data-aos="fade-right" className="w-full md:w-1/2 text-start  sm:text-left space-y-4">
+            <div data-aos="fade-right" className="w-full px-3 sm:px-0 md:w-[65%] text-start  sm:text-left space-y-[14px]">
 
-                <h1 className="font-noto text-[25px] sm:text-xl md:text-2xl lg:text-4xl font-bold text-gray-800 leading-snug">
-                    #1 Event Planning Platform in Bangladesh. Combination of Quality & Convenience.
+                <h1 className="font-semibold text-[12px] leading-[145%] tracking-normal">
+                    Event App মানে Utshob.xyz
                 </h1>
 
-                <p className="font-inter text-[13px] sm:text-base md:text-lg text-gray-600">
-                    Simple way to avail a hassle-free quality service at your doorstep. 360-degree event services on a single platform.
+                <h1 className="font-inter text-[40px] md:text-2xl lg:text-[56px] font-bold text-[#111318] leading-snug lg:leading-[115%] tracking-normal">
+                    Bangladesh’s Event App
+                </h1>
+                <p className="font-noto w-[90%] md:w-[75%] text-[18px] font-normal text-[#626773] leading-normal lg:leading-[150%] tracking-normal">
+                    Find event services in Dhaka, submit your requirement once,
+                    receive quotations from relevant service providers, and compare
+                    your options before you book.
                 </p>
 
-
-                <div className="flex gap-2">
-                    <div>
-                        <a target="_blank" href=" https://play.google.com/store/apps/details?id=xyz.Utshob&pli=1 ">
-                            <div className="inline-flex items-center gap-2 bg-black text-white px-4 py-2 rounded-lg cursor-pointer mt-2">
-                                <div className="flex justify-center items-center">
-                                    <img src="https://i.ibb.co.com/V0vqWDRW/Icon-4.png" alt="" />
-                                </div>
-                                <div className="flex flex-col leading-none">
-                                    <span className="text-[10px]">GET IT ON</span>
-                                    <span className="text-sm font-semibold">Google Play</span>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-
-
-                    <button
-                        disabled
-                        className="flex items-center gap-3 px-4 py-1 sm:py-1  mt-2 rounded-md border-2 border-black/40  backdrop-blur-sm text-black   transition"
-                    >
-                        <FaApple className="w-6 h-6 sm:w-8 sm:h-8 text-black" />
-                        <div className="text-left">
-                            <p className="text-[10px] sm:text-[10px] font-semibold text-black">Get it on</p>
-                            <p className="text-sm sm:text-sm text-black">App Store</p>
-                        </div>
-                    </button>
-
-
-
+                <div className="flex flex-wrap items-center gap-2 font-inter text-[16px] font-semibold tracking-normal text-[#111318]">
+                    <span>One Request</span>
+                    <FaArrowRight className="shrink-0" />
+                    <span>Multiple Quotations</span>
+                    <FaArrowRight className="shrink-0" />
+                    <span>Compare</span>
+                    <FaArrowRight className="shrink-0" />
+                    <span>Book</span>
                 </div>
+
+                <h1 className="font-noto font-semibold text-[20px] leading-[145%] tracking-normal">
+                    ইভেন্টের আয়োজন, এখন এক অ্যাপে।
+                </h1>
+
+
+                <div className="flex  sm:flex-row flex-col gap-y-3 sm:gap-x-3">
+                    <Button className="text-[14px] leading-[145%] tracking-normal font-semibold px-6 py-3 rounded-[10px] bg-[#E62E77] text-white">
+                        Get Quotations in App
+                    </Button>
+
+                    <Button className="text-[14px]  border-[1px] border-[#E62E77] leading-[145%] tracking-normal font-semibold px-6 py-3 rounded-[10px] bg-[#FFFFFF] text-[#111318]">
+                        Explore Event Services
+                    </Button>
+                </div>
+
+                <h1 className="text-[#626773] text-[12px] leading-[145%] tracking-normal">Primary service area: Dhaka. Service availability can vary by category and relevant partner location.</h1>
 
 
             </div>
 
 
-            <div data-aos="fade-left" className="hidden sm:block md:w-1/2">
-                <div className="w-full    flex justify-end">
+            <div data-aos="fade-left" className=" sm:block md:w-[35%]">
+                <div className="w-[80%]  mx-auto md:mx-0 sm:w-[70%] md:w-full    flex justify-center">
                     <img
                         src={bannar}
                         alt="Banner"
-                        className="w-full sm:w-[80%] md:w-full lg:w-[411px] "
+                        className="w-full sm:w-[80%] md:w-full lg:w-[250px] lg:h-2/3 "
                     />
                 </div>
             </div>

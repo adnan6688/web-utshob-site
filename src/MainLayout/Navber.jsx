@@ -3,20 +3,19 @@ import { FiMenu, FiX } from "react-icons/fi";
 import { Link, useLocation } from "react-router";
 import logo from '../assets/logo-utsab (1).png';
 import AuthHooks from "../Components/Shared/Hook/AuthHooks";
+import Button from "../Components/Shared/Button";
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [activeMenu, setActiveMenu] = useState('/');
-    const { homeRef, scroll, serviceRef, customerRef, whyRef, partnerRef, howRef } = AuthHooks();
+    const { homeRef, scroll, serviceRef, partnerRef, howRef } = AuthHooks();
     const location = useLocation();
 
     const menuItems = [
-        { label: 'Home', ref: homeRef, path: '/' },
-        { label: 'Services', ref: serviceRef, path: '/services' },
-        { label: 'How to use', ref: howRef, path: '/how' },
-        { label: 'Why Us', ref: whyRef, path: '/why' },
-        { label: 'Join As Partner', ref: partnerRef, path: '/partner' },
-        { label: 'Customer Care', ref: customerRef, path: '/customer' },
+        { label: 'Event Services', ref: homeRef, path: '/' },
+        { label: 'Planning Solutions', ref: serviceRef, path: '/services' },
+        { label: 'How Utshob Works', ref: howRef, path: '/how' },
+        { label: 'Join as Partner', ref: partnerRef, path: '/partner' },
     ];
 
     const handleClick = (item) => {
@@ -36,7 +35,7 @@ const Navbar = () => {
                     </Link>
 
                     {/* Desktop Menu */}
-                    <div className="hidden md:flex items-center space-x-2 lg:space-x-6">
+                    <div className="hidden md:flex items-center space-x-2 lg:space-x-4">
                         {menuItems.map((item) => {
                             if (location.pathname !== '/') {
                                 return (
@@ -60,27 +59,30 @@ const Navbar = () => {
                                 </span>
                             );
                         })}
+                    </div>
+                    <div className="flex flex-wrap items-center gap-x-2 sm:gap-x-3 md:gap-x-2 gap-y-3">
+                        <Button className="text-[14px] leading-[145%] tracking-normal font-semibold px-5 py-3 rounded-[10px] bg-[#E62E77] text-white">
+                            Get Quotations in App
+                        </Button>
 
-                        <div className="ml-2 border px-3 py-1 md:px-4 lg:px-4 bg-primary text-white rounded-lg cursor-pointer">
-                            <a
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                href="https://play.google.com/store/apps/details?id=xyz.Utshob"
-                                className=" h-[35px] flex items-center justify-center"
-                            >
-                                Download
-                            </a>
-                        </div>
+                        <a
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                            className="inline-flex items-center justify-center text-[14px] leading-[145%] tracking-normal font-semibold px-5 py-3 rounded-[10px] border border-[#E62E77] bg-white text-[#111318]"
+                        >
+                            Download App
+                        </a>
                     </div>
 
 
-                    <div className="md:hidden">
+                    {/* <div className="md:hidden">
                         {isOpen ? (
                             <FiX className="h-7 w-7 cursor-pointer txt" onClick={() => setIsOpen(false)} />
                         ) : (
                             <FiMenu className="h-7 w-7 cursor-pointer txt" onClick={() => setIsOpen(true)} />
                         )}
-                    </div>
+                    </div> */}
                 </div>
             </div>
 
