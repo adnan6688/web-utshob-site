@@ -10,6 +10,8 @@ import CustomerCare from '../../Components/CustomerCare/CustomerCare';
 import AuthHooks from '../../Components/Shared/Hook/AuthHooks';
 import DeleteAccount from '../../Components/DeleteAccount/DeleteAccount';
 import question from '../../assets/QuestionAnwPic.png'
+import EventService from '../../Components/EventServiceSection/EventService';
+import Quotations from '../../Components/ComparableQoutations/Quotations';
 // import SendMsg from '../../Msg/sendMsg';
 
 const Home = () => {
@@ -30,24 +32,23 @@ const Home = () => {
 
             <div className='max-w-[1280px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
 
-                <div className='relative  overflow-hidden' >
+                {/* <div className='relative  overflow-hidden' >
                     <div>
                         <AllServices></AllServices>
                     </div>
+                </div> */}
+                <div className=' py-16'>
+                    <EventService></EventService>
                 </div>
-
-
-
-                <div ref={whyRef} className=''>
-                    <div className='sm:py-4 pt-10 pb-3 '>
-                        <WhyUthsob></WhyUthsob>
-                    </div>
-                </div>
-
-
-
-
             </div>
+
+
+            <div ref={whyRef} className='bg-[#EDF8FF]'>
+                <div className='sm:py-4 max-w-[1280px] mx-auto pt-10 pb-3 '>
+                    <Quotations></Quotations>
+                </div>
+            </div>
+
 
             <div className='mt-1'>
                 <div className='border-t-1 border-[#CC0166] border-b-3 '>
