@@ -44,7 +44,7 @@ const Home = () => {
 
 
             <div ref={whyRef} className='bg-[#EDF8FF]'>
-                <div className='sm:py-4 max-w-[1280px] mx-auto pt-10 pb-3 '>
+                <div className='sm:py-4 max-w-[1280px] mx-auto sm:px-6 md:px-4 lg:px-0'>
                     <Quotations></Quotations>
                 </div>
             </div>

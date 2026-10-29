@@ -71,8 +71,8 @@ export default function EventService() {
 
 
             <div className='flex flex-col gap-y-[22px] '>
-                <h1 className='font-bold  text-[#111318] leading-[145%] md:text-[38px] tracking-normal'>Event Services You Can Find on Utshob</h1>
-                <h1 className='text-[#626773] text-[15px]'>From decoration and photography to transport, cake and event support, choose the service you need and request quotations through the Utshob app.</h1>
+                <h2 className='font-bold  text-[#111318] leading-[145%] md:text-[38px] tracking-normal'>Event Services You Can Find on Utshob</h2>
+                <p className='text-[#626773] text-[15px]'>From decoration and photography to transport, cake and event support, choose the service you need and request quotations through the Utshob app.</p>
 
             </div>
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3">

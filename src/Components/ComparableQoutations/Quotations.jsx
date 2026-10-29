@@ -1,31 +1,40 @@
 import React from 'react'
 import { FaArrowRight } from 'react-icons/fa'
+import ServiceComparison from './ServiceComparison'
 
 export default function Quotations() {
     return (
-        <div className=''>
+        <div className='py-[52px] flex flex-col gap-y-6'>
 
-            <div>
+            <div className='flex flex-col md:flex-row justify-between'>
 
 
-                <div>
+                <div className='md:w-[40%] flex flex-col gap-y-3'>
 
-                    <div className="flex flex-wrap items-center gap-2 font-inter text-[16px] font-semibold leading-[145%] tracking-normal text-[#111318]">
+                    <span className="inline-flex w-fit max-w-full flex-wrap items-center gap-x-2 rounded-md bg-[#FFF1F6] p-2.5 pr-10 rounded-l-full rounded-r-full font-inter text-[11px] font-semibold leading-[16px] tracking-normal text-[#E62E77]">
                         <span className="mr-1 flex items-center gap-2">
                             <span className="h-2 w-2 shrink-0 rounded-full bg-[#E62E77]" />
                             Same Requirement
                         </span>
 
-                        <FaArrowRight className="shrink-0 text-[#E62E77]" />
+                        <FaArrowRight className="shrink-0" />
 
                         <span>Different Quotations</span>
 
-                        <FaArrowRight className="shrink-0 text-[#E62E77]" />
+                        <FaArrowRight className="shrink-0" />
 
                         <span>Better Comparison</span>
-                    </div>
-                    <h1>From One Requirement to Comparable Quotations</h1>
+                    </span>
+                    <h2 className='font-bold text-[#111318] leading-[46px] text-3xl tracking-[-0.4px]'>From One Requirement to Comparable Quotations</h2>
                 </div>
+
+                <div className='md:w-[40%] flex justify-center '>
+                    <p className='text-[#626773] leading-6 tracking-normal text-[16px]'>Utshob.xyz is an event services marketplace and event planning platform built around the Utshob app. Instead of contacting service providers one by one, you can submit your requirement and let relevant providers quote for the service you need.</p>
+                </div>
+            </div>
+
+            <div>
+                <ServiceComparison></ServiceComparison>
             </div>
 
         </div>
