@@ -4,7 +4,7 @@ import Button from '../Shared/Button';
 const CustomerCare = () => {
     return (
         <div className='space-y-4'>
-            <h1 className='text-[20px] sm:text-3xl md:text-4xl lg:text-4xl font-semibold'>Need Help Using Utshob?</h1>
+            <h2 className='text-[20px] sm:text-3xl md:text-4xl lg:text-4xl font-semibold'>Need Help Using Utshob?</h2>
             <h1 className='text-[15px]  text-[#626773]'>Our customer care team can help you understand how to create a request, compare quotations or manage a confirmed booking.</h1>
             <div>
 

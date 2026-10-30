@@ -6,7 +6,7 @@ import AuthHooks from "../Components/Shared/Hook/AuthHooks";
 import Button from "../Components/Shared/Button";
 
 const Navbar = () => {
-    const [isOpen, setIsOpen] = useState(false);
+
     const [activeMenu, setActiveMenu] = useState('/');
     const { homeRef, scroll, serviceRef, partnerRef, howRef } = AuthHooks();
     const location = useLocation();
@@ -21,28 +21,32 @@ const Navbar = () => {
     const handleClick = (item) => {
         scroll(item.ref);
         setActiveMenu(item.path);
-        setIsOpen(false);
     };
 
     return (
-        <div className="bg-white/20 backdrop-blur-3xl shadow-lg w-full fixed top-0 left-0 z-50">
-            <div className="px-2 sm:px-2 md:px-0 max-w-[1280px] mx-auto">
-                <div className="flex justify-between items-center h-16">
-                    <Link to={'/'} className="cursor-pointer">
-                        <div className="text-xl font-bold">
-                            <img className="w-[90px]" src={logo} alt="Logo" />
-                        </div>
+        <div className="fixed left-0 top-0 z-50 w-full bg-white/20 shadow-lg backdrop-blur-3xl">
+            <div className="mx-auto max-w-[1180px] px-2 sm:px-4 lg:px-0">
+                <div className="flex h-16 items-center justify-between gap-2">
+
+                    {/* Logo */}
+                    <Link to="/" className="shrink-0">
+                        <img
+                            className="w-[70px] sm:w-[90px]"
+                            src={logo}
+                            alt="Logo"
+                        />
                     </Link>
 
-                    {/* Desktop Menu */}
-                    <div className="hidden md:flex items-center space-x-2 lg:space-x-4">
+                    {/* Desktop Menu: Large devices only */}
+                    <div className="hidden lg:flex items-center gap-3 xl:gap-4">
                         {menuItems.map((item) => {
-                            if (location.pathname !== '/') {
+                            if (location.pathname !== "/") {
                                 return (
                                     <Link
                                         key={item.label}
                                         to="/"
-                                        className={`cursor-pointer md:text-[13px] lg:text-base ${activeMenu === item.path ? 'txt' : ''}`}
+                                        className={`whitespace-nowrap text-sm xl:text-base ${activeMenu === item.path ? "txt" : ""
+                                            }`}
                                     >
                                         {item.label}
                                     </Link>
@@ -53,15 +57,19 @@ const Navbar = () => {
                                 <span
                                     key={item.label}
                                     onClick={() => handleClick(item)}
-                                    className={`cursor-pointer md:text-[13px] lg:text-base ${activeMenu === item.path ? 'txt' : ''}`}
+                                    className={`cursor-pointer whitespace-nowrap text-sm xl:text-base ${activeMenu === item.path ? "txt" : ""
+                                        }`}
                                 >
                                     {item.label}
                                 </span>
                             );
                         })}
                     </div>
-                    <div className="flex flex-wrap items-center gap-x-2 sm:gap-x-3 md:gap-x-2 gap-y-3">
-                        <Button className="text-[14px] leading-[145%] tracking-normal font-semibold px-5 py-3 rounded-[10px] bg-[#E62E77] text-white">
+
+                    {/* Two Buttons: All devices */}
+                    <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+
+                        <Button className="rounded-[8px] sm:rounded-[10px] bg-[#E62E77] px-2 sm:px-4 lg:px-5 py-2 sm:py-3 text-[10px] sm:text-[13px] lg:text-[14px] font-semibold leading-[145%] text-white whitespace-nowrap">
                             Get Quotations in App
                         </Button>
 
@@ -69,68 +77,14 @@ const Navbar = () => {
                             target="_blank"
                             rel="noopener noreferrer"
                             href="https://play.google.com/store/apps/details?id=xyz.Utshob"
-                            className="inline-flex items-center justify-center text-[14px] leading-[145%] tracking-normal font-semibold px-5 py-3 rounded-[10px] border border-[#E62E77] bg-white text-[#111318]"
+                            className="inline-flex items-center justify-center whitespace-nowrap rounded-[8px] sm:rounded-[10px] border border-[#E62E77] bg-white px-2 sm:px-4 lg:px-5 py-2 sm:py-3 text-[10px] sm:text-[13px] lg:text-[14px] font-semibold leading-[145%] text-[#111318]"
                         >
                             Download App
                         </a>
+
                     </div>
-
-
-                    {/* <div className="md:hidden">
-                        {isOpen ? (
-                            <FiX className="h-7 w-7 cursor-pointer txt" onClick={() => setIsOpen(false)} />
-                        ) : (
-                            <FiMenu className="h-7 w-7 cursor-pointer txt" onClick={() => setIsOpen(true)} />
-                        )}
-                    </div> */}
                 </div>
             </div>
-
-
-            {isOpen && (
-                <div className="md:hidden bg-white shadow-lg">
-                    <div className="flex flex-col items-start space-y-3 sm:space-y-2 px-4 sm:px-5 py-2 text-sm">
-                        {menuItems.map((item) => {
-                            if (location.pathname !== '/') {
-                                return (
-                                    <Link
-                                        key={item.label}
-                                        to="/"
-                                        onClick={() => setIsOpen(false)}
-                                        className={`cursor-pointer md:text-[13px] lg:text-base ${activeMenu === item.path ? 'txt' : ''}`}
-                                    >
-                                        {item.label}
-                                    </Link>
-                                );
-                            }
-
-                            return (
-                                <span
-                                    key={item.label}
-                                    onClick={() => handleClick(item)}
-                                    className={`cursor-pointer md:text-[13px] lg:text-base ${activeMenu === item.path ? 'txt' : ''}`}
-                                >
-                                    {item.label}
-                                </span>
-                            );
-                        })}
-
-                        <div className=" h-[35px] py-1  text-black  rounded-lg text-[17px] cursor-pointer w-full text-center flex items-center ">
-
-
-                            <a
-                                onClick={() => setIsOpen(false)}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                href="https://play.google.com/store/apps/details?id=xyz.Utshob"
-                            >
-                                Download App
-                            </a>
-
-                        </div>
-                    </div>
-                </div>
-            )}
         </div>
     );
 };

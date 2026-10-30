@@ -6,9 +6,9 @@ const QuestionAns = ({ title, faqs = [], en_Or_bn }) => {
     return (
         <div className="relative flex flex-col gap-y-3 overflow-hidden ">
 
-            <h1 className="text-[34px] font-bold leading-[120%] tracking-normal">
+            <h2 className="text-[34px] font-bold leading-[120%] tracking-normal">
                 {title}
-            </h1>
+            </h2>
             <div data-aos="zoom-out-left" className="">
 
                 <div className="flex flex-col gap-y-3 rounded-xl overflow-hidden  relative">
@@ -33,7 +33,7 @@ const QuestionAns = ({ title, faqs = [], en_Or_bn }) => {
 
 
                                     <div className="flex justify-center mt-1  items-center">
-                                        <span className="text-[12px] text-left sm:text-[15px] ">{item.q}</span>
+                                        <h3 className="text-[12px] text-left sm:text-[15px] ">{item.q}</h3>
                                     </div>
 
                                 </div>
@@ -45,14 +45,14 @@ const QuestionAns = ({ title, faqs = [], en_Or_bn }) => {
                                 )}
                             </button>
 
-                            <div
+                            <p
                                 className={`transition-all   duration-300 ease-in-out overflow-hidden ${openIndex === i ? "max-h-40 pl-4  text-sm" : "max-h-0 p-0"
                                     }`}
                             >
 
                                 {item.a}
 
-                            </div>
+                            </p>
                         </div>
                     ))}
                 </div>

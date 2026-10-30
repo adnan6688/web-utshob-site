@@ -1,132 +1,96 @@
-import { Facebook, Instagram, Youtube } from "lucide-react";
-import { FaInstagramSquare, FaPhone, FaYoutube } from "react-icons/fa";
-import { MdOutlineFacebook } from "react-icons/md";
-import { SiLinkedin } from "react-icons/si";
-import { Link } from "react-router";
-import insta from '../assets/insta.png'
-
+import React from 'react';
 
 const Footer = () => {
-
-
-
-    const scrollToTop = () => {
-
-        window.scrollTo({
-            top: 5,
-            behavior: "smooth",
-        });
-    };
-
     return (
-        <footer className="bg-[#FFF1F6] border-t border-base-300 ">
-            <div className=" max-w-[1280px] px-4 lg:px-0 mx-auto py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 text-sm">
 
+        <footer className="w-full overflow-hidden bg-[#FFF1F6] px-5 py-8 text-gray-700 sm:py-16">
+            <div className="mx-auto max-w-[1180px] flex flex-col gap-y-[18px]">
 
-
-                <div>
-                    <h2 className="font-bold text-[19px] mb-3">About Utshob.xyz</h2>
-                    <div className=" space-y-1">
-                        <p>Utshob.xyz is the first on-demand</p>
-                        <p>marketplace of event services in Bangladesh </p>
-                        <p>to help vendors expedite business growth ,</p>
-                        <p>consumers organize affordable, gorgeous, and hassle-free events with</p>
-                        <p>innovative tech solutions.. <span className="txt"><Link to={'/about-us'}>
-                            More...</Link> </span> .</p>
-                    </div>
+                {/* Brand / Logo */}
+                <div className="text-left ">
+                    <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl">
+                        Utshob.xyz
+                    </h2>
                 </div>
 
+                {/* Navigation Links */}
+                <div className="flex flex-col justify-between gap-8 sm:flex-row sm:items-start sm:gap-10 md:gap-16 lg:gap-24">
 
-                <div className="hidden sm:block ">
-                    <h2 className="font-bold text-lg mb-3">Services</h2>
-                    <ul className="space-y-2 ">
-                        <li><a href="/">Event Decor</a></li>
-                        <li><a href="/">Rides & Band Party</a></li>
-                        <li><a href="/">Vehicle Rental</a></li>
-                        <li><a href="/">Memories</a></li>
-                        <li><a href="/">Decorator</a></li>
-                        <li><a href="/">Lighting </a></li>
-                    </ul>
-                </div>
+                    {/* Event Services */}
+                    <div className="min-w-0  flex flex-col gap-y-2 flex-1">
+                        <h3 className=" flex flex-col space-y-2 text-[15px] text-[#111318] leading-[145%] tracking-normal font-semibold">
+                            Event Services
+                        </h3>
 
-
-                <div className="block sm:hidden ">
-                    <h2 className="font-bold text-lg mb-3">Services</h2>
-                    <ul className="space-y-2 pl-5 list-disc">
-                        <li ><a href="/">Event Decor</a></li>
-                        <li><a href="/">Rides & Band Party</a></li>
-                        <li><a href="/">Vehicle Rental</a></li>
-                        <li><a href="/">Memories</a></li>
-                        <li><a href="/">Decorator </a></li>
-                        <li><a href="/">Lighting </a></li>
-                    </ul>
-                </div>
-
-
-                <div>
-                    <h2 className="font-bold text-lg mb-3">Site Links</h2>
-                    <ul className="space-y-1 ">
-
-
-
-                        <a target="_blank" href="https://play.google.com/store/apps/details?id=xyz.Utshob&pli=1">
-                            <li>Download Customer app</li></a>
-                        <li>
-
-                            <a href="https://play.google.com/store/apps/details?id=xyz.utshob.partner" target="_blank">
-                                Download Partner app</a>
-                        </li>
-
-                        <li onClick={() => scrollToTop()} ><Link to={'/privacy-policy'} >Privacy Policy</Link></li>
-                        <li onClick={() => scrollToTop()} ><Link to={'/refund'}>Cancellation and Refund</Link></li>
-                        <li onClick={() => scrollToTop()} ><Link to={'/terms-and-conditions'}>Terms of Use</Link></li>
-                        <li onClick={() => scrollToTop()} ><Link to={'/about-us'} >About Us</Link></li>
-                        {/* <li onClick={() => scrollToTop()}><Link to={'/delete-account'} >Delete Account</Link></li> */}
-
-                    </ul>
-                </div>
-
-
-                <div>
-
-                    <h2 className="font-bold text-lg mb-3">Contact</h2>
-                    <div className="max-w-4xl mx-auto  space-y-2 text-sm">
-                        <p>Contact us for any kind of support 24/7.</p>
-                        <div className="flex  items-center  gap-2">+88 01575 336382</div>
-                        <p>info@utshob.xyz</p>
-
-
+                        <ul className="flex flex-col space-y-2 text-sm text-[#111318] leading-[145%] tracking-normal">
+                            {[
+                                "Event Decoration",
+                                "Photography & Videography",
+                                "Car Rental",
+                                "Rides & Band Party",
+                                "Cake",
+                                "Event Rental & Support",
+                            ].map((item) => (
+                                <li key={item}>
+                                    <a
+                                        href="#"
+                                        className="inline-block break-words  text-[13px]  leading-[145%] tracking-normal text-[#626773]"
+                                    >
+                                        {item}
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
                     </div>
 
-                    <div className="flex gap-4 mt-4">
-                        <a target="_blank" href="https://www.facebook.com/utshob.xyz.official" className="hover:text-primary flex justify-center items-center">
+                    {/* Planning Solutions */}
+                    <div className="min-w-0  flex flex-col gap-y-2 flex-1">
+                        <h3 className="flex flex-col space-y-2 text-[15px] text-[#111318] leading-[145%] tracking-normal font-semibold">
+                            Planning Solutions
+                        </h3>
 
-                            <MdOutlineFacebook size={40} className="text-blue-600" />
-                        </a>
-
-                        <a target="_blank" href="https://www.linkedin.com/company/utshob-xyz/" className="hover:text-primary flex justify-center items-center"><SiLinkedin size={30} className=" text-blue-700 " /></a>
-
-
-
-                        <a target="_blank" href="https://www.instagram.com/utshob.xyz/" className="flex justify-center items-center">
-
-                            {/* <FaInstagramSquare size={25} className="text-red-500" /> */}
-
-                            <img src={insta} alt="" />
-                        </a>
-                        <div className="flex justify-center items-center">
-                            <FaYoutube size={40} className="text-red-600" />
-                        </div>
+                        <ul className="flex flex-col space-y-2 text-sm text-gray-600">
+                            {[
+                                "Event Planner",
+                                "Wedding Planner",
+                                "Birthday Party Planner",
+                                "Corporate Event Management",
+                            ].map((item) => (
+                                <li key={item}>
+                                    <a
+                                        href="#"
+                                        className="inline-block break-words  text-[13px]  leading-[145%] tracking-normal text-[#626773]"
+                                    >
+                                        {item}
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
                     </div>
+
                 </div>
+
+                {/* Bottom Copyright Section */}
+                <div className=" flex flex-col items-start gap-2 border-t border-pink-200/60 pt-5 text-xs leading-5 text-gray-500  sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3 sm:gap-y-1 sm:pt-6">
+                    <span>
+                        © {new Date().getFullYear()} Utsab Platform Limited
+                    </span>
+
+                    <span className="hidden sm:inline">•</span>
+
+                    <a
+                        href="https://www.utshob.xyz"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all transition-colors hover:text-gray-900 hover:underline"
+                    >
+                        www.utshob.xyz
+                    </a>
+                </div>
+
             </div>
-
-
-            <div className="text-center text-gray-600 bg-gray-200  text-xs py-4 border-t border-base-300 mt-2">
-                &copy; 2021 - {new Date().getFullYear()} Utshob Platform Limited. All rights reserved.
-            </div>
-
         </footer>
+
     );
 };
 

@@ -177,7 +177,7 @@ const Home = () => {
 
             <div className="flex justify-end gap-8  max-w-[1180px] mx-auto  ">
 
-                <div ref={howRef} className="py-10  sm:py-13">
+                <div ref={howRef} className="py-10  sm:py-13 px-5">
                     <QuestionAns title={'Frequently Asked Questions About Utshob'} faqs={faqs} />
                 </div>
 
@@ -186,7 +186,7 @@ const Home = () => {
 
             <div className=" bg-[#F3F4F6]  ">
 
-                <div ref={howRef} className="flex py-10 justify-end gap-8  max-w-[1180px] mx-auto   sm:py-13">
+                <div ref={howRef} className="flex py-10 justify-end gap-8  max-w-[1180px] mx-auto  px-5 sm:py-13">
                     <QuestionAns title={'Utshob.xyz নিয়ে সাধারণ প্রশ্ন'} faqs={faqsBn} en_Or_bn={'bn'} />
                 </div>
 
@@ -208,7 +208,7 @@ const Home = () => {
 
 
             <div className='bg-[#EDF8FF]'>
-                <div ref={customerRef} className='max-w-[1180px] py-16    mt-10  mx-auto px-4 sm:px-6 md:px-4 lg:px-0'>
+                <div ref={customerRef} className='max-w-[1180px] py-16    mt-10  mx-auto px-5 sm:px-6 md:px-4 lg:px-0'>
                     <CustomerCare></CustomerCare>
                 </div>
             </div>
