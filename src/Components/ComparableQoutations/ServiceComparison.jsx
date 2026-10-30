@@ -1,30 +1,14 @@
 
 import {
   FaClipboardList,
-  FaSlidersH,
   FaArrowRight,
   FaMapMarkerAlt,
   FaCheckCircle,
-  FaRegFileAlt,
-  FaStar,
-  FaRegHeart,
 } from "react-icons/fa";
 import { HiOutlinePhotograph } from "react-icons/hi";
 import { TbNotes } from "react-icons/tb";
 import { IoOptionsOutline } from "react-icons/io5";
 import { useState } from "react";
-
-const designServices = [
-  "Event decoration",
-  "Wedding stage design",
-  "Custom reference image",
-];
-
-const requirementServices = [
-  "Car rental",
-  "Service date & location",
-  "Requirements & specifications",
-];
 
 const quotations = [
   {
@@ -44,7 +28,8 @@ const quotations = [
   },
 ];
 
-function ServiceCard({ icon: Icon, title, description, variant }) {
+function ServiceCard({ icon, title, description, variant }) {
+  const Icon = icon;
   const isPink = variant === "pink";
 
   return (
@@ -72,10 +57,14 @@ function ServiceCard({ icon: Icon, title, description, variant }) {
 }
 
 
-function StepRow({ icon: Icon, title }) {
+function StepRow({ icon, title }) {
+  const Icon = icon;
+
   return (
-    <div className="step-row flex  items-center gap-2.5 rounded-[10px] border-2 border-[#C7CAD1] bg-white p-2.5 text-[12px] leading-4 tracking-normal font-medium text-[#111318]">
-      <span className="inline-block size-2 shrink-0 rounded-full bg-[#E62E77]"></span>
+    <div className="step-row flex items-center gap-2.5 rounded-[10px] border-2 border-[#C7CAD1] bg-white p-2.5 text-[12px] leading-4 tracking-normal font-medium text-[#111318]">
+      <span className="flex size-5 shrink-0 items-center justify-center rounded-[6px] bg-[#FFF1F6] text-[#E62E77]">
+        <Icon size={10} />
+      </span>
       <span>{title}</span>
     </div>
   );

@@ -6,18 +6,6 @@ import { router } from './routes/router.jsx'
 import { Toaster } from 'react-hot-toast'
 import Authprovider from './Context/Authprovider.jsx'
 
-
-
-import AOS from 'aos';
-import 'aos/dist/aos.css';
-
-
-
-AOS.init({
-  duration: 500,
-  once: true,
-});
-
 createRoot(document.getElementById('root')).render(
   <StrictMode>
 

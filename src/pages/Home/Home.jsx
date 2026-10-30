@@ -11,8 +11,6 @@ import DesignLedFeature from '../../Components/Designsection/DesignLedFeature';
 import PlanningSolutions from '../../Components/PlaningSolutions/PlaningSolutions';
 import WhyUseUtshobSection from '../../Components/WhyUthsob/WhyUtshobSection';
 import HowUtshobWorksSection from '../../Components/HowToWork/HowUtshobWorksSection';
-import bannar from '../../assets/web Images/Hero image/final-image.png'
-import bannar2 from '../../assets/uthosob-partner.png'
 const faqs = [
     {
         q: "What is Utshob.xyz?",
@@ -105,114 +103,115 @@ const faqsBn = [
 ];
 const Home = () => {
 
-    const { whyRef, customerRef, partnerRef, howRef, homeRef } = AuthHooks()
+    const { whyRef, customerRef, partnerRef, homeRef } = AuthHooks()
 
 
     return (
         <div>
-
-
-            <div className='bg-secondary' ref={homeRef}>
-                <div className='max-w-[1180px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
-                    <Bannar></Bannar>
+            {/* Hero */}
+            <div className="bg-secondary" ref={homeRef}>
+                <div className="mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-0">
+                    <Bannar />
                 </div>
             </div>
 
-            <div className='max-w-[1180px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
+            {/* Event Services */}
+            <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
+                <EventService />
+            </div>
 
-                <div className=' py-16'>
-                    <EventService></EventService>
+            {/* Quotations */}
+            <div ref={whyRef} className="bg-[#EDF8FF]">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-8 sm:px-6 sm:py-12 lg:px-0">
+                    <Quotations />
                 </div>
             </div>
 
-
-            <div ref={whyRef} className='bg-[#EDF8FF]'>
-                <div className='px-4 sm:py-4 max-w-[1180px] mx-auto sm:px-6 md:px-4 lg:px-0'>
-                    <Quotations></Quotations>
-                </div>
-            </div>
-
-
-            <div className='max-w-[1180px]    mx-auto px-4 sm:px-6 md:px-4 lg:px-0 py-16'>
+            {/* Design */}
+            <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
                 <DesignLedFeature />
-
             </div>
 
-
-            <div className='max-w-[1180px]   mx-auto px-4 sm:px-6 md:px-4 lg:px-0 '>
-                <PlanningSolutions></PlanningSolutions>
-
+            {/* Planning Solutions */}
+            <div className="mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-0">
+                <PlanningSolutions />
             </div>
 
-            <div className='bg-[#F3F4F6]  my-16  '>
-
-                <div className='max-w-[1180px]  mx-auto px-4 sm:px-6 md:px-4 lg:px-0 '>
-                    <WhyUseUtshobSection></WhyUseUtshobSection>
+            {/* Why Utshob */}
+            <div className="my-12 bg-[#F3F4F6] sm:my-16">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-8 sm:px-6 sm:py-12 lg:px-0">
+                    <WhyUseUtshobSection />
                 </div>
             </div>
 
-
-            <div className='max-w-[1180px]  mx-auto px-4 sm:px-6 md:px-4 lg:px-0 py-[68px] '>
-                <Count></Count>
+            {/* Counter */}
+            <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
+                <Count />
             </div>
 
-
-            <div className='max-w-[1180px]  mx-auto px-4 sm:px-6 md:px-4 lg:px-0 py-[68px] '>
-                <HowUtshobWorksSection></HowUtshobWorksSection>
+            {/* How Utshob Works */}
+            <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
+                <HowUtshobWorksSection />
             </div>
 
-
-            <div className='bg-[#EDF8FF]'>
-                <div className='max-w-[1180px]  mx-auto px-4 sm:px-6 md:px-4 lg:px-0 py-[68px] ' ref={partnerRef}>
+            {/* Customer App Conversion */}
+            <div className="bg-[#EDF8FF]">
+                <div
+                    ref={partnerRef}
+                    className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0"
+                >
                     <AppConversionSection
                         title="Your Event Services, in One App"
                         des="Create service requests, receive quotations, compare providers and manage confirmed bookings through the Utshob app."
-                        imageUrl={bannar}
-                        button1={'Download Utshob'}
-                        button2={'Get Quotations'}
+                        button1="Download Utshob"
+                        button2="Get Quotations"
                     />
                 </div>
             </div>
 
-
-            <div className="flex justify-end gap-8  max-w-[1180px] mx-auto  ">
-
-                <div ref={howRef} className="py-10  sm:py-13 px-5">
-                    <QuestionAns title={'Frequently Asked Questions About Utshob'} faqs={faqs} />
-                </div>
-
+            {/* English FAQ */}
+            <div className="mx-auto w-full max-w-[1180px] px-4 py-10 sm:px-6 sm:py-13 lg:px-0">
+                <QuestionAns
+                    title="Frequently Asked Questions About Utshob"
+                    faqs={faqs}
+                />
             </div>
 
-
-            <div className=" bg-[#F3F4F6]  ">
-
-                <div ref={howRef} className="flex py-10 justify-end gap-8  max-w-[1180px] mx-auto  px-5 sm:py-13">
-                    <QuestionAns title={'Utshob.xyz নিয়ে সাধারণ প্রশ্ন'} faqs={faqsBn} en_Or_bn={'bn'} />
+            {/* Bangla FAQ */}
+            <div className="bg-[#F3F4F6]">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-10 sm:px-6 sm:py-13 lg:px-0">
+                    <QuestionAns
+                        title="Utshob.xyz নিয়ে সাধারণ প্রশ্ন"
+                        faqs={faqsBn}
+                        en_Or_bn="bn"
+                    />
                 </div>
-
             </div>
 
-
-            <div className=''>
-                <div className='max-w-[1180px]  mx-auto px-4 sm:px-6 md:px-4 lg:px-0 py-[68px] ' ref={partnerRef}>
+            {/* Partner App Conversion */}
+            <div>
+                <div
+                    ref={partnerRef}
+                    className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0"
+                >
                     <AppConversionSection
                         title="Grow Your Event Service Business with Utshob"
                         des="Receive relevant customer requests, submit your quotation and get the opportunity to be selected based on your offer and service profile."
-                        imageUrl={bannar2}
-                        button1={'Join as a Service Provider'}
-                        button2={'Open Partner App'}
+                        button1="Join as a Service Provider"
+                        button2="Open Partner App"
                     />
                 </div>
             </div>
 
-
-
-            <div className='bg-[#EDF8FF]'>
-                <div ref={customerRef} className='max-w-[1180px] py-16    mt-10  mx-auto px-5 sm:px-6 md:px-4 lg:px-0'>
-                    <CustomerCare></CustomerCare>
+            {/* Customer Care */}
+            <div className="bg-[#EDF8FF]">
+                <div
+                    ref={customerRef}
+                    className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0"
+                >
+                    <CustomerCare />
                 </div>
             </div>
-
         </div>
     );
 };
