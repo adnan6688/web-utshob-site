@@ -6,7 +6,7 @@ export default function Quotations() {
     return (
         <div className='py-[52px] flex flex-col gap-y-6'>
 
-            <div className='flex flex-col md:flex-row justify-between'>
+            <div className='flex flex-col gap-y-4 md:flex-row justify-between'>
 
 
                 <div className='md:w-[40%] flex flex-col gap-y-3'>
@@ -25,11 +25,18 @@ export default function Quotations() {
 
                         <span>Better Comparison</span>
                     </span>
-                    <h2 className='font-bold text-[#111318] leading-[46px] text-3xl tracking-[-0.4px]'>From One Requirement to Comparable Quotations</h2>
+
+                    <h2
+                        id="service-comparison-heading"
+                        className="font-bold text-[#111318] text-[24px] leading-[32px] sm:text-[28px] sm:leading-[38px] lg:text-[36px] lg:leading-[46px] tracking-[-0.4px]"
+                    >
+                        From One Requirement to Comparable Quotations
+                    </h2>
+
                 </div>
 
                 <div className='md:w-[40%] flex justify-center '>
-                    <p className='text-[#626773] leading-6 tracking-normal text-[16px]'>Utshob.xyz is an event services marketplace and event planning platform built around the Utshob app. Instead of contacting service providers one by one, you can submit your requirement and let relevant providers quote for the service you need.</p>
+                    <p className='text-[#626773] leading-6 tracking-normal text-[14px] sm:text-[16px]'>Utshob.xyz is an event services marketplace and event planning platform built around the Utshob app. Instead of contacting service providers one by one, you can submit your requirement and let relevant providers quote for the service you need.</p>
                 </div>
             </div>
 

@@ -140,10 +140,10 @@ export default function ServiceComparison() {
 
   return (
     <section className=" bg-[#EDF8FF]">
-      <div className=" rounded-2xl bg-[#FFFFFF] p-3 shadow-[0_8px_24px_rgba(31,65,91,0.10)] sm:p-5 lg:p-6">
+      <div className=" rounded-2xl bg-[#FFFFFF] p-4 shadow-[0_8px_24px_rgba(31,65,91,0.10)] sm:p-5 lg:p-6">
 
         {/* Main layout */}
-        <div className="grid grid-cols-1 gap-3 lg:grid-cols-[0.78fr_1.22fr] lg:gap-4">
+        <div className="grid grid-cols-1 gap-y-4 lg:grid-cols-[0.78fr_1.22fr] lg:gap-4">
 
           {/* Left: Service types */}
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1">
@@ -175,9 +175,9 @@ export default function ServiceComparison() {
                 <p className="mb-1 text-[10px] font-bold uppercase  leading-[14px] tracking-[7%] text-[#2D58C0]">
                   Compare before you choose
                 </p>
-                <h2 className="text-[17px] font-semibold leading-[22px] tracking-normal text-[#111318]">
+                <h3 className="text-[17px] font-semibold leading-[22px] tracking-normal text-[#111318]">
                   One brief. Three comparable responses.
-                </h2>
+                </h3>
               </div>
             </div>
 
@@ -248,12 +248,12 @@ export default function ServiceComparison() {
         </div>
 
         {/* Bottom information bar */}
-        <div className="mt-5 flex items-start gap-3 rounded-xl bg-[#EDF8FF] p-4 sm:items-center sm:p-5">
+        <div className="mt-5 flex items-start gap-3 rounded-xl bg-[#EDF8FF] p-4 sm:items-center ">
           <span className="flex size-12 shrink-0 items-center justify-center rounded-lg  bg-white text-[#4263EB]">
             <IoOptionsOutline size={24} />
           </span>
 
-          <p className="text-xs leading-5 tracking-[-0.2px] text-[#3F3F46] sm:text-sm">
+          <p className="text-xs leading-5 tracking-normal text-[#3F3F46] sm:text-[16px]">
             Before choosing, compare the price, what is included, what is
             excluded, provider ratings, reviews and portfolio where relevant.
           </p>

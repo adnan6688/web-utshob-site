@@ -12,12 +12,14 @@ import DeleteAccount from '../../Components/DeleteAccount/DeleteAccount';
 import question from '../../assets/QuestionAnwPic.png'
 import EventService from '../../Components/EventServiceSection/EventService';
 import Quotations from '../../Components/ComparableQoutations/Quotations';
+import DesignLedFeature from '../../Components/Designsection/DesignLedFeature';
 // import SendMsg from '../../Msg/sendMsg';
 
 const Home = () => {
 
 
     const { whyRef, customerRef, partnerRef, howRef, homeRef } = AuthHooks()
+    const designGalleryUrl = undefined;
 
 
     return (
@@ -25,12 +27,12 @@ const Home = () => {
 
 
             <div className='bg-secondary' ref={homeRef}>
-                <div className='max-w-[1280px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
+                <div className='max-w-[1180px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
                     <Bannar></Bannar>
                 </div>
             </div>
 
-            <div className='max-w-[1280px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
+            <div className='max-w-[1180px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0'>
 
                 {/* <div className='relative  overflow-hidden' >
                     <div>
@@ -44,17 +46,22 @@ const Home = () => {
 
 
             <div ref={whyRef} className='bg-[#EDF8FF]'>
-                <div className='sm:py-4 max-w-[1280px] mx-auto sm:px-6 md:px-4 lg:px-0'>
+                <div className='px-4 sm:py-4 max-w-[1180px] mx-auto sm:px-6 md:px-4 lg:px-0'>
                     <Quotations></Quotations>
                 </div>
             </div>
 
 
-            <div className='mt-1'>
+            <div className='max-w-[1180px]    mx-auto px-1 sm:px-6 md:px-4 lg:px-0 py-16'>
+                <DesignLedFeature designGalleryUrl={designGalleryUrl} />
+
+            </div>
+
+            {/* <div className='mt-1'>
                 <div className='border-t-1 border-[#CC0166] border-b-3 '>
                     <Count></Count>
                 </div>
-            </div>
+            </div> */}
 
 
             <div className='sm:mt-15  '>
@@ -64,7 +71,7 @@ const Home = () => {
 
 
 
-            <div className="flex justify-end gap-8  max-w-[1280px] mx-auto  ">
+            <div className="flex justify-end gap-8  max-w-[1180px] mx-auto  ">
                 <div className="flex w-[800px] px-2 sm:px-0 ">
 
 
@@ -99,7 +106,7 @@ const Home = () => {
                 <Partner></Partner>
             </div>
 
-            <div ref={customerRef} className='max-w-[1280px]  mt-10 mb-5 mx-auto px-4 sm:px-6 md:px-4 lg:px-0'>
+            <div ref={customerRef} className='max-w-[1180px]  mt-10 mb-5 mx-auto px-4 sm:px-6 md:px-4 lg:px-0'>
                 <CustomerCare></CustomerCare>
             </div>
 
