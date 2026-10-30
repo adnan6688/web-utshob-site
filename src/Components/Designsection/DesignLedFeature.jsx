@@ -82,7 +82,7 @@ function WorkflowCard({ number, title, description, children, pink = false }) {
         {title}
       </h3>
 
-      <p className=" text-[11px] leading-[17px] text-[#717784]">
+      <p className=" text-[12px] tracking-normal  leading-[140%] text-[#626773]">
         {description}
       </p>
 
@@ -149,9 +149,9 @@ function CompareQuotations() {
               Quotation {quotation.id}
             </span>
 
-            <span className="inline-flex shrink-0 items-center gap-1 text-[9px] font-medium text-[#E62E77]">
+            <span className="inline-flex shrink-0 items-center gap-2 leading-[140%] text-[10px] font-medium text-[#E62E77]">
               Compare scope
-              <FaArrowRight size={8} aria-hidden="true" />
+              <FaArrowRight size={10} aria-hidden="true" />
             </span>
           </div>
         ))}
@@ -171,7 +171,7 @@ function WorkflowArrow() {
   );
 }
 
-export default function DesignLedFeature({ designGalleryUrl }) {
+export default function DesignLedFeature() {
   return (
     <section
       id="design-led-feature"

@@ -18,34 +18,6 @@ import chooseVerifiedMobileIcon from '../../assets/web Images/Utshob unique serv
 import customerIconMobile from '../../assets/web Images/Utshob unique service/icon/Mobile/24 7 Customer Support.svg'
 
 
-// const icons = [
-//     {
-//         id: 1,
-//         title: "Save Extra Cost & Time",
-//         img: "https://i.ibb.co.com/MyvRYbft/Group-1171278065-1.png",
-//         image2: "https://i.ibb.co.com/9HS5Xcfj/Group-1171278065.png"
-//     },
-//     {
-//         id: 2,
-//         title: "Verified Service Providers",
-//         img: "https://i.ibb.co.com/cSxpN48d/Group-1171278068-1.png",
-//         image2: "https://i.ibb.co.com/vv4yzMLf/Group-1171278068.png"
-//     },
-//     {
-//         id: 3,
-//         title: "Choose Best Price",
-//         img: "https://i.ibb.co.com/mVBKnb1s/Group-1171278066-1.png",
-//         image2: "https://i.ibb.co.com/xKhvJ5x5/Group-1171278066.png"
-//     },
-//     {
-//         id: 4,
-//         title: "24/7 Customer Support",
-//         img: "https://i.ibb.co.com/Q7t4FdCR/Group-1171278067-1.png",
-//         image2: "https://i.ibb.co.com/Df7qTY3L/Group-1171278067.png"
-
-//     }
-// ];
-
 const WhyUthsob = () => {
 
 

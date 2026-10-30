@@ -1,49 +1,24 @@
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
-const QuestionAns = () => {
+const QuestionAns = ({ title, faqs = [], en_Or_bn }) => {
     const [openIndex, setOpenIndex] = useState(0);
 
-    const faqs = [
-        {
-            q: "Download the app and sign up",
-            a: "Start by downloading the Utshob.xyz app from your device’s playstore. Once installed, create your account by signing up with your  phone number.",
-        },
-        {
-            q: "Search and select the service you need",
-            a: "Browse through the wide range of available services — whether it’s  event decoration, Photography and videography or more. Use filters or search keywords to find exactly what you’re looking for.",
-        },
-        {
-            q: "Submit your request",
-            a: "After selecting your desired service, fill in the required details (like date, time, location, and service details) and submit your request instantly. The system will circulate to all suitable service providers of your desired categories.",
-        },
-        {
-            q: "Book service fit with your budget",
-            a: "You’ll see a lot of bids from service providers of your desired category. Choose the provider that best matches your budget without compromising on quality.",
-        },
-        {
-            q: "Service provider will take care rest of.",
-            a: "Once booked, the professional service provider will contact you to confirm details and handle everything , from preparation to execution , so you don’t have to worry.",
-        },
-        {
-            q: "Enjoy your special day with your favourite ones",
-            a: "Sit back, relax, and enjoy your day while the experts take care of the service. Whether it’s a Wedding, birthday, anniversary, or family gathering, Utshob.xyz helps make it memorable.",
-        },
-    ];
-
-
     return (
-        <div className="relative overflow-hidden ">
-            <div data-aos="zoom-out-right" className="my-5">
-                <h1 className="text-[20px] sm:text-3xl md:text-4xl font-semibold">How to use Utshob.xyz app</h1>
-                <h1 className="text-[10px] sm:text-[13px]">Easily book any service, anytime, directly from Utshob.xyz app</h1>
-            </div>
+        <div className="relative flex flex-col gap-y-3 overflow-hidden ">
+
+            <h1 className="text-[34px] font-bold leading-[120%] tracking-normal">
+                {title}
+            </h1>
             <div data-aos="zoom-out-left" className="">
 
-                <div className=" rounded-xl overflow-hidden  relative">
+                <div className="flex flex-col gap-y-3 rounded-xl overflow-hidden  relative">
                     {faqs.map((item, i) => (
                         <div
                             key={i}
-                            className=" last:border-none   relative "
+                            className={`relative last:border-none ${en_Or_bn === "bn"
+                                    ? "bg-[#FFFFFF] p-4 rounded-[14px]"
+                                    : ""
+                                }`}
                         >
                             <button
                                 className="w-full flex justify-between items-center py-4  font-semibold  transition-colors"
@@ -81,9 +56,6 @@ const QuestionAns = () => {
                         </div>
                     ))}
                 </div>
-
-               
-
 
             </div>
         </div>

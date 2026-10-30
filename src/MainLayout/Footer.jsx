@@ -19,7 +19,7 @@ const Footer = () => {
     };
 
     return (
-        <footer className="bg-base-200 border-t border-base-300 mt-10">
+        <footer className="bg-[#FFF1F6] border-t border-base-300 ">
             <div className=" max-w-[1280px] px-4 lg:px-0 mx-auto py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 text-sm">
 
 

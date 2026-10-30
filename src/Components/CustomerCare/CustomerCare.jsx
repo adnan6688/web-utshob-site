@@ -1,24 +1,16 @@
 import React from 'react';
 import { IoCallOutline } from "react-icons/io5";
+import Button from '../Shared/Button';
 const CustomerCare = () => {
     return (
         <div className='space-y-4'>
-            <h1 className='text-[20px] sm:text-3xl md:text-4xl lg:text-4xl font-semibold'>24/7 customer care service</h1>
-            <h1 className='text-[15px] sm:text-[17px]'>Contact with with Utshob.xyz’s support team</h1>
+            <h1 className='text-[20px] sm:text-3xl md:text-4xl lg:text-4xl font-semibold'>Need Help Using Utshob?</h1>
+            <h1 className='text-[15px]  text-[#626773]'>Our customer care team can help you understand how to create a request, compare quotations or manage a confirmed booking.</h1>
             <div>
 
                 <div className='flex gap-3'>
-
-                    <button className='sm:px-4  px-2 flex txt justify-center items-center gap-2 py-2 rounded-md border-2 border-rose-500'>
-
-                        <div className='flex justify-center items-center'>
-                            <IoCallOutline className='txt' />
-                        </div>
-                        01575336382</button>
-                    <button className='sm:px-6  px-2 flex justify-center text-[15px] items-center bg-primary text-white gap-2 py-2 rounded-lg'>
-
-
-                        Request Service </button>
+                    <Button className='sm:px-6  px-2 flex justify-center text-[15px] items-center bg-[#E62E77] text-white gap-2 py-2 rounded-lg'>
+                        Contact Customer Care</Button>
                 </div>
             </div>
         </div>
