@@ -9,8 +9,8 @@ import EventService from '../../Components/EventServiceSection/EventService';
 import Quotations from '../../Components/ComparableQoutations/Quotations';
 import DesignLedFeature from '../../Components/Designsection/DesignLedFeature';
 import PlanningSolutions from '../../Components/PlaningSolutions/PlaningSolutions';
-import WhyUseUtshobSection from '../../Components/WhyUthsob/WhyUtshobSection';
 import HowUtshobWorksSection from '../../Components/HowToWork/HowUtshobWorksSection';
+import WhyUseUtshobSection from '../../Components/WhyUthsob/WhyUtshobSection';
 const faqs = [
     {
         q: "What is Utshob.xyz?",
@@ -121,21 +121,39 @@ const Home = () => {
             </div>
 
             {/* Quotations */}
-            <div ref={whyRef} className="bg-[#EDF8FF]">
+            <div ref={whyRef} className="bg-[#EDF6F5]">
                 <div className="mx-auto w-full max-w-[1180px] px-4 py-8 sm:px-6 sm:py-12 lg:px-0">
                     <Quotations />
                 </div>
             </div>
 
             {/* Design */}
+
+            <div className='bg-[#F7F8FA]'>
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
+                    <DesignLedFeature />
+                </div>
+            </div>
+
+
+            <div className='bg-[#EDF6F5]'>
+                {/* Counter */}
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
+                    <Count />
+                </div>
+            </div>
+
+                        {/* How Utshob Works */}
             <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
-                <DesignLedFeature />
+                <HowUtshobWorksSection />
             </div>
 
             {/* Planning Solutions */}
             <div className="mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-0">
                 <PlanningSolutions />
             </div>
+
+
 
             {/* Why Utshob */}
             <div className="my-12 bg-[#F3F4F6] sm:my-16">
@@ -144,15 +162,9 @@ const Home = () => {
                 </div>
             </div>
 
-            {/* Counter */}
-            <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
-                <Count />
-            </div>
 
-            {/* How Utshob Works */}
-            <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0">
-                <HowUtshobWorksSection />
-            </div>
+
+
 
             {/* Customer App Conversion */}
             <div className="bg-[#EDF8FF]">

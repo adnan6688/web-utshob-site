@@ -29,7 +29,7 @@ const Refund = () => {
 
 
             <div className='sm:pt-30 pt-20 '>
-                <h1 className='text-2xl font-sans font-semibold'>Refund Policy</h1>
+                <h1 className='text-2xl  font-semibold'>Refund Policy</h1>
 
                
 

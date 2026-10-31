@@ -34,7 +34,7 @@ function ServiceCard({ icon, title, description, variant }) {
 
   return (
     <article
-      className={`flex min-w-0 flex-col gap-y-3 justify-center rounded-2xl p-[18px] sm:p-5 ${isPink ? "bg-[#FFF1F6]" : "bg-[#EDF8FF]"
+      className={`flex min-w-0 border border-[#D6E5E2] flex-col gap-y-3 justify-center rounded-2xl p-[18px] sm:p-5 ${isPink ? "bg-[#FFFFFF]" : "bg-[#F1F7F6]"
         }`}
     >
       <div className="mb-3 flex items-center gap-3">
@@ -156,12 +156,12 @@ export default function ServiceComparison() {
 
             {/* Heading */}
             <div className="mb-5 flex items-start gap-3">
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-[10px] bg-[#FFFFFF] text-[#4263EB]">
+              <span className="flex size-12 shrink-0 items-center justify-center rounded-[10px] bg-[#FFFFFF] text-[#367A70]">
                 <IoOptionsOutline size={24} />
               </span>
 
               <div className="flex flex-col gap-y-0.5">
-                <p className="mb-1 text-[10px] font-bold uppercase  leading-[14px] tracking-[7%] text-[#2D58C0]">
+                <p className="mb-1 text-[10px] font-bold uppercase  leading-[14px] tracking-[7%] text-[#367A70]">
                   Compare before you choose
                 </p>
                 <h3 className="text-[17px] font-semibold leading-[22px] tracking-normal text-[#111318]">
@@ -237,12 +237,12 @@ export default function ServiceComparison() {
         </div>
 
         {/* Bottom information bar */}
-        <div className="mt-5 flex items-start gap-3 rounded-xl bg-[#EDF8FF] p-4 sm:items-center ">
-          <span className="flex size-12 shrink-0 items-center justify-center rounded-lg  bg-white text-[#4263EB]">
+        <div className="mt-5 flex items-start gap-3 rounded-xl bg-[#367A70] p-4 sm:items-center ">
+          <span className="flex size-12 shrink-0 items-center justify-center rounded-lg  bg-white text-[#367A70]">
             <IoOptionsOutline size={24} />
           </span>
 
-          <p className="text-xs leading-5 tracking-normal text-[#3F3F46] sm:text-[16px]">
+          <p className="text-xs leading-5 tracking-normal text-white sm:text-[16px]">
             Before choosing, compare the price, what is included, what is
             excluded, provider ratings, reviews and portfolio where relevant.
           </p>

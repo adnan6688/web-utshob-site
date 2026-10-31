@@ -36,7 +36,7 @@ export const Count = () => {
                     {stats.map((stat, index) => (
                         <div
                             key={index}
-                            className="bg-[#F9FAFB] rounded-2xl sm:rounded-3xl p-8 sm:p-5 text-center flex flex-col items-center gap-y-2.5 justify-center border border-gray-100 shadow-[0_4px_18px_rgba(0,0,0,0.06)] transition-shadow duration-300 ease-in-out "
+                            className="bg-[#F9FAFB] rounded-2xl sm:rounded-[20px] p-8 sm:p-5 text-center flex flex-col items-center gap-y-2.5 justify-center border border-gray-100 shadow-[0_4px_18px_rgba(0,0,0,0.06)] transition-shadow duration-300 ease-in-out "
                         >
                             {/* Stat Number */}
                             <span className="text-4xl sm:text-[38px] font-bold text-[#E62E77]  leading-[145%] tracking-normal">
