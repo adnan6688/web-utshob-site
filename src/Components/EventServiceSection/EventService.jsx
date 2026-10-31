@@ -1,13 +1,17 @@
 import React from 'react'
 import EventServiceCard from './EventServiceCard'
-
+import decorImage from '../../assets/web Images/EventDecor/EventDecor.webp'
+import memories from '../../assets/web Images/Memories/memories.webp'
+import car from '../../assets/web Images/CarRental/car.webp'
+import cake from '../../assets/web Images/Cake/cake.webp'
+import bandparty from '../../assets/web Images/BandParty/bandParty.webp'
+import eventRantal from '../../assets/web Images/EventRental/evenRental.webp'
 
 const eventServices = [
     {
         id: 1,
         title: "Event Decoration",
-        middleText: "APPROVED MEDIA SLOT",
-        middleText2: "Real Utshob decoration work",
+        img : decorImage,
         bgColour: "#FFF1F6",
         description:
             "Wedding stages, holud stages, birthday decoration, wedding gates, walkways, photo booths, wedding cars and more.",
@@ -16,8 +20,7 @@ const eventServices = [
     {
         id: 2,
         title: "Photography & Videography",
-        middleText: "APPROVED MEDIA SLOT",
-        middleText2: "Real photography work",
+        img : memories,
         bgColour: "#EDF8FF",
         description:
             "Photography and video services for weddings, birthdays, corporate events, products and other occasions.",
@@ -26,8 +29,7 @@ const eventServices = [
     {
         id: 3,
         title: "Car Rental",
-        middleText: "APPROVED MEDIA SLOT",
-        middleText2: "Car rental / wedding vehicle",
+        img : car,
         bgColour: "#FFF1F6",
         description:
             "Sedan, Hiace, Noah, bus, minibus and luxury vehicle rental for events and transportation.",
@@ -36,8 +38,7 @@ const eventServices = [
     {
         id: 4,
         title: "Rides & Band Party",
-        middleText: "APPROVED MEDIA SLOT",
-        middleText2: "Horse carriage / band party",
+        img : bandparty,
         bgColour: "#FFF1F6",
         description:
             "Horse carriage, band party, palki, horse rental, dhuli and traditional event services.",
@@ -46,8 +47,7 @@ const eventServices = [
     {
         id: 5,
         title: "Cake",
-        middleText: "APPROVED MEDIA SLOT",
-        middleText2: "Real cake service",
+        img: cake,
         bgColour: "#FFF1F6",
         description:
             "Cakes for birthdays, holud, parties and other celebrations.",
@@ -56,8 +56,7 @@ const eventServices = [
     {
         id: 6,
         title: "Event Rental",
-        middleText: "APPROVED MEDIA SLOT",
-        middleText2: "Event equipment/support setup",
+        img : eventRantal,
         bgColour: "#FFF1F6",
         description:
             "Lighting, speakers, projectors, pandal, furniture, chefs, waiters, crockeries, cookware and other event support services.",
@@ -80,8 +79,7 @@ export default function EventService() {
                     <EventServiceCard
                         key={service.id}
                         title={service.title}
-                        middleText={service.middleText}
-                        middleText2={service.middleText2}
+                        img={service.img}
                         bgColour={service.bgColour}
                         description={service.description}
                         bottomText={service.bottomText}

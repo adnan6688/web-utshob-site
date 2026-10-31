@@ -7,31 +7,26 @@ const StepCard = ({
   description,
   variant,
 }) => {
-  // Card background styling based on variant
-  const cardBgClasses = {
-    white: "bg-white border border-gray-100",
-    pink: "bg-[#FFF0F5] border border-[#FFE4EE]",
-    blue: "bg-[#F0F7FF] border border-[#E0EEFF]",
-  };
+
   // Badge pill styling based on variant[cite: 3]
   const badgeClasses = {
     white: 'bg-[#E62E6B] text-white',
     pink: 'bg-[#E62E6B] text-white',
-    blue: 'bg-white text-gray-800 font-semibold border border-gray-200',
+    blue: 'bg-white text-gray-800  ',
   };
 
   return (
     <div
-      className={`p-5 rounded-2xl sm:rounded-[18px] flex flex-col justify-between
-    transition-[box-shadow,transform] duration-500 ease-out
-    shadow-[0_2px_16px_rgba(0,0,0,0.035)]
-    hover:shadow-[0_8px_30px_rgba(0,0,0,0.07)]
-    ${cardBgClasses[variant]}`}
+      className={`p-5 border border-[#D6E5E2] rounded-2xl sm:rounded-[18px] flex flex-col justify-between
+    transition-[box-shadow,transform] duration-300 ease-out
+    shadow-[0_4px_18px_rgba(0,0,0,0.08)]
+      ${stepNumber == 3 ? 'bg-[#F1F7F6]' : ''}
+    `}
     >
       <div className='flex flex-col gap-y-3'>
         {/* Step Number Badge */}
         <div
-          className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full   sm:text-sm font-bold flex items-center justify-center  ${badgeClasses[variant]}`}
+          className={`w-8 h-5 sm:w-8 sm:h-5 rounded-full   sm:text-sm font-semibold flex items-center justify-center  ${badgeClasses[variant]}`}
         >
           {stepNumber}
         </div>
@@ -54,8 +49,8 @@ export const HowUtshobWorksSection = () => {
   const steps = [
     {
       stepNumber: '01',
-      title: 'Choose What You Need',
-      description: 'Select the event service you want to arrange.',
+      title: 'Choose an Event Service',
+      description: 'Select the event service you need for any type of occasion.',
       variant: 'white',
     },
     {
@@ -74,39 +69,12 @@ export const HowUtshobWorksSection = () => {
     },
     {
       stepNumber: '04',
-      title: 'Compare Your Options',
+      title: 'Compare, Choose & Confirm',
       description:
-        'Compare: Price · Included Items · Excluded Items · Ratings · Reviews · Portfolio',
+        'Compare price, included and excluded items, ratings, reviews and portfolios—then choose and confirm the best-fit provider.',
       variant: 'white',
-    },
-    {
-      stepNumber: '05',
-      title: 'Choose a Provider',
-      description:
-        'Select the quotation and provider that best match your requirement.',
-      variant: 'blue',
-    },
-    {
-      stepNumber: '06',
-      title: 'Confirm Your Booking',
-      description:
-        'Confirm your selected service with the required token payment.',
-      variant: 'white',
-    },
-    {
-      stepNumber: '07',
-      title: 'Coordinate Directly',
-      description:
-        'After confirmation, communicate directly with your selected provider to coordinate the service.',
-      variant: 'pink',
-    },
-    {
-      stepNumber: '08',
-      title: 'Complete & Review',
-      description:
-        'After the service is completed, rate and review your experience.',
-      variant: 'white',
-    },
+    }
+
   ];
 
   return (

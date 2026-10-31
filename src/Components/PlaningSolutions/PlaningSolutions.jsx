@@ -19,7 +19,7 @@ const planningSolutions = [
     description:
       "Organize requirements for Holud, Wedding, Reception and other wedding programs.",
     cta: "Explore Wedding Planning",
-    background: "bg-[#FFF1F6]",
+    background: "bg-white",
     badge: "pink",
     route: "WEDDING_PLANNER",
   },
@@ -29,7 +29,7 @@ const planningSolutions = [
     description:
       "Bring together decoration, cake, photography and other birthday requirements.",
     cta: "Explore Birthday Planning",
-    background: "bg-[#EDF8FF]",
+    background: "bg-[#F1F7F6]",
     badge: "plain",
     route: "BIRTHDAY_PLANNER",
   },
@@ -45,14 +45,14 @@ const planningSolutions = [
   },
 ];
 
-function PlanningCard({ item, onExplore }) {
+function PlanningCard({ item }) {
   return (
    <article
-  className={`flex flex-col gap-y-3 rounded-[18px]  shadow-[0_6px_20px_rgba(17,24,39,0.08)] transition-shadow duration-300 ease-in-out hover:shadow-[0_10px_28px_rgba(17,24,39,0.12)] p-5 ${item.background}`}
+  className={`flex flex-col gap-y-3 rounded-[18px] border border-[#D6E5E2] shadow-[0_6px_20px_rgba(17,24,39,0.08)] transition-shadow duration-300 ease-in-out hover:shadow-[0_10px_28px_rgba(17,24,39,0.12)] p-5 ${item.background}`}
 >
       {/* Number */}
       <span
-        className={` inline-flex h-[17px] w-[25px] items-center justify-center rounded-full text-[9px] font-bold ${
+        className={` inline-flex w-8 h-5 sm:w-8 sm:h-5 items-center justify-center rounded-full  font-semibold ${
           item.badge === "pink"
             ? "bg-[#E62E77] text-white"
             : "text-[#111318]"
@@ -71,23 +71,11 @@ function PlanningCard({ item, onExplore }) {
         {item.description}
       </p>
 
-      {/* CTA */}
-      <div className="">
-        <Button
-          type="button"
-          onClick={() => onExplore?.(item.route)}
-          className=" justify-start items-center gap-x-2 rounded-md text-left  font-semibold leading-[145%] text-[#111318] hover:text-[#E62E77] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] text-[13px]"
-        >
-          <span>{item.cta}</span>
-          <FaArrowRight />
-
-        </Button>
-      </div>
     </article>
   );
 }
 
-export default function PlanningSolutions({ onExplore }) {
+export default function PlanningSolutions() {
   return (
     <section
       id="planning-solutions"
@@ -104,10 +92,8 @@ export default function PlanningSolutions({ onExplore }) {
         </h2>
 
         {/* Description */}
-        <p className=" font-normal leading-[145%] tracking-normal text-[#626773] text-[14px] ">
-          Explore planning solutions for weddings, birthdays, corporate events
-          and other occasions, and understand which services you may need for
-          each part of your event.
+        <p className=" font-normal leading-[145%] tracking-normal text-[#626773] text-[16px] ">
+         Explore planning solutions for weddings, birthdays, corporate events and other occasions, and understand which services you may need for each part of your event.
         </p>
 
         {/* Planner cards */}
@@ -116,7 +102,6 @@ export default function PlanningSolutions({ onExplore }) {
             <PlanningCard
               key={item.id}
               item={item}
-              onExplore={onExplore}
             />
           ))}
         </div>

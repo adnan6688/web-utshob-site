@@ -1,6 +1,10 @@
 
 import { FaArrowRight } from "react-icons/fa";
 import Button from "../Shared/Button";
+import logoIcon from '../../assets/apple-touch-icon.png'
+import { HiOutlinePhotograph } from "react-icons/hi";
+import { FiUpload } from "react-icons/fi";
+
 
 const featureSteps = [
   {
@@ -48,7 +52,7 @@ function NumberBadge({ number, variant = "pink" }) {
 function FeatureCard({ step }) {
   return (
     <article
-      className={`flex flex-col gap-y-3 rounded-[18px] shadow-[0_4px_16px_rgba(17,24,39,0.06)] p-[17px] sm:p-5 ${step.background}`}
+      className={`flex flex-col gap-y-3 border border-[#D6E5E2] rounded-[18px] shadow-[0_6px_22px_rgba(17,24,39,0.10)] p-[17px] sm:p-5 transition-shadow duration-300 hover:shadow-[0_10px_30px_rgba(17,24,39,0.14)] ${step.background}`}
     >
       <div className="">
         <NumberBadge
@@ -71,7 +75,7 @@ function FeatureCard({ step }) {
 function WorkflowCard({ number, title, description, children, pink = false }) {
   return (
     <article
-      className={`flex  flex-col gap-y-2.5 rounded-[18px] border border-[#C7CAD1]  shadow-[0_8px_18px_rgba(31,41,55,0.08)] p-[18px] ${pink ? "bg-[#FFF1F6]" : "bg-white"
+      className={`flex  flex-col gap-y-2.5 rounded-[18px] border border-[#C7CAD1]  shadow-[0_8px_18px_rgba(31,41,55,0.08)] p-[18px] ${pink ? "bg-[#F7F8FA]" : "bg-white"
         }`}
     >
       <div className="mb-[10px]">
@@ -103,7 +107,7 @@ function BrowseDesigns() {
           (design, index) => (
             <div
               key={design}
-              className={`flex min-h-[48px] items-center justify-center rounded-[9px] px-1 text-center text-[9px] font-medium text-[#111318] ${index === 1 ? "bg-[#FFF1F6]" : "bg-[#EDF8FF]"
+              className={`flex min-h-[48px] items-center justify-center rounded-[9px] px-1 text-center text-[9px] font-medium text-[#111318] ${index === 1 ? "bg-[#FFF1F6]" : "bg-[#F1F7F6]"
                 }`}
             >
               {design}
@@ -123,10 +127,15 @@ function SelectDesign() {
       description="Choose an existing design or upload your own reference."
       pink
     >
-      <div className="flex min-h-[48px] items-center justify-center rounded-[9px] border border-[#C7CAD1] bg-white px-3 text-center">
-        <span className="text-[10px] font-medium text-[#111318]">
-          Selected design / your reference
-        </span>
+      <div className="flex  justify-between rounded-[9px] border border-[#C7CAD1] bg-white p-2">
+        <div className="flex gap-x-2 p-2.5 items-center bg-[#FFF1F6] rounded-[10px]">
+          <HiOutlinePhotograph size={19} className="text-[#DF266F]"></HiOutlinePhotograph>
+          <span className="text-[11px] font-semibold leading-[135%] tracking-normal">Select design</span>
+        </div>
+        <div className="flex gap-x-2 items-center p-2.5 text-[#DF266F] border border-[#DF266F] rounded-[10px]">
+          <FiUpload size={19} className="text-[#DF266F]"></FiUpload>
+          <span className="text-[11px] font-semibold leading-[135%] tracking-normal">Upload reference</span>
+        </div>
       </div>
     </WorkflowCard>
   );
@@ -176,7 +185,7 @@ export default function DesignLedFeature() {
     <section
       id="design-led-feature"
       aria-labelledby="design-led-heading"
-      className="w-full bg-[#FFFFFF]"
+      className="w-full"
     >
       <div className="flex flex-col gap-y-[22px]">
 
@@ -197,13 +206,14 @@ export default function DesignLedFeature() {
 
 
         {/* CTA */}
-        <div className="">
+        <div className="flex justify-center items-center">
           <Button
             type="button"
+            img={logoIcon}
             onClick={() => {
               // TODO: Connect the approved DESIGN_GALLERY route
             }}
-            className="min-h-[48px] w-full rounded-[9px] bg-[#E62E77] px-[26px] py-3 text-center text-[13px] font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] sm:w-auto"
+            className=" rounded-[9px] bg-[#E62E77] px-3.5 flex gap-x-2 py-3 text-center text-[13px] font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] sm:w-auto"
           >
             Explore Designs in the Utshob App
           </Button>
@@ -212,7 +222,7 @@ export default function DesignLedFeature() {
 
 
         {/* Bottom Workflow */}
-        <div className="grid grid-cols-1 items-stretch gap-[14px]  lg:grid-cols-[minmax(0,1fr)_18px_minmax(0,1fr)_18px_minmax(0,1fr)] p-6">
+        <div className="grid grid-cols-1 items-stretch gap-[14px] bg-[#FFFFFF] rounded-[22px] border border-[#D6E5E2]  lg:grid-cols-[minmax(0,1fr)_18px_minmax(0,1fr)_18px_minmax(0,1fr)] p-6">
 
           <BrowseDesigns />
 

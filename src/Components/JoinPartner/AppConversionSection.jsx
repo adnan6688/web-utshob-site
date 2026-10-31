@@ -1,5 +1,7 @@
 import { APP_DOWNLOAD_URL, REQUEST_HOME } from '../../constants/seoHome';
-import mobile from '../../assets/web Images/Hero image/final-image.png';
+import mobile from '../../assets/web Images/Hero image/heroimage.webp';
+import icon from '../../assets/icon.webp'
+import Button from '../Shared/Button';
 
 export const AppConversionSection = ({
   appDownloadUrl = APP_DOWNLOAD_URL,
@@ -29,16 +31,13 @@ export const AppConversionSection = ({
           </p>
 
           <div className="mt-2 flex flex-col items-center justify-center gap-4 sm:flex-row sm:justify-start sm:gap-5">
-            {button1 && (
-              <a
-                href={button1Url || appDownloadUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex w-full items-center justify-center rounded-[10px] bg-[#E62E77] px-7 py-3.5 text-base font-semibold text-white shadow-sm transition-colors hover:bg-[#D0235B] hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] sm:w-auto"
-              >
-                {button1}
-              </a>
-            )}
+            <Button
+              img={icon}
+              onClick={() => window.open(button1Url || appDownloadUrl, '_blank', 'noopener,noreferrer')}
+              className=" rounded-[10px] px-4 py-2 flex gap-x-2 bg-[#E62E77] text-base font-semibold text-white shadow-sm transition-all duration-300 hover:bg-[#D0235B] hover:shadow-md"
+            >
+              {button1}
+            </Button>
 
             {button2 && (
               <a
