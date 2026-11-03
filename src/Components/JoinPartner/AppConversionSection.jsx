@@ -2,7 +2,8 @@ import { APP_DOWNLOAD_URL, REQUEST_HOME } from '../../constants/seoHome';
 import mobile from '../../assets/web Images/Hero image/heroimage.webp';
 import icon from '../../assets/icon.webp'
 import Button from '../Shared/Button';
-
+import QRCard from '../QRCard/QRCard';
+import appicon from '../../assets/partner.webp'
 export const AppConversionSection = ({
   appDownloadUrl = APP_DOWNLOAD_URL,
   requestHomeUrl = REQUEST_HOME,
@@ -11,6 +12,7 @@ export const AppConversionSection = ({
   button1,
   button2,
   button1Url,
+  app = '',
   button2Url,
   imageAlt = 'Utshob app for event service requests and quotations',
 }) => {
@@ -21,7 +23,7 @@ export const AppConversionSection = ({
     >
       <div className="flex flex-col items-center justify-between gap-8 lg:flex-row lg:gap-16">
         {/* Content */}
-        <div className="flex w-full flex-col gap-y-3 lg:flex-1">
+        <div className="flex w-full flex-col gap-y-[14px] lg:flex-2 ">
           <h2 className="text-3xl font-bold leading-[145%] tracking-normal text-[#111318] sm:text-[38px]">
             {title}
           </h2>
@@ -32,9 +34,12 @@ export const AppConversionSection = ({
 
           <div className="mt-2 flex flex-col items-center justify-center gap-4 sm:flex-row sm:justify-start sm:gap-5">
             <Button
-              img={icon}
+              img={app == 'partner' ? appicon : icon}
               onClick={() => window.open(button1Url || appDownloadUrl, '_blank', 'noopener,noreferrer')}
-              className=" rounded-[10px] px-4 py-2 flex gap-x-2 bg-[#E62E77] text-base font-semibold text-white shadow-sm transition-all duration-300 hover:bg-[#D0235B] hover:shadow-md"
+              className={`rounded-[10px] px-4 py-2 flex gap-x-2 text-base font-semibold text-white shadow-sm transition-all duration-300 hover:shadow-md ${app === "partner"
+                ? "bg-[#367A70] hover:bg-[#2D685F]"
+                : "bg-[#E62E77] hover:bg-[#D0235B]"
+                }`}
             >
               {button1}
             </Button>
@@ -47,6 +52,25 @@ export const AppConversionSection = ({
                 {button2}
               </a>
             )}
+          </div>
+
+          <div>
+            <QRCard
+
+              label="Customer APP"
+              title="Scan to download"
+              androidText="Android available now"
+              iosText="iOS coming soon"
+              actionText=""
+              contentWidth="60%"
+              colors={{
+                background: "#FFF1F6",
+                border: "#E8D1DB",
+                accent: "#CC0166",
+                title: "#171717",
+                description: "#6B7280",
+              }}
+            />
           </div>
         </div>
 

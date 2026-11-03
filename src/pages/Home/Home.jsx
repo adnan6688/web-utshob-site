@@ -156,7 +156,7 @@ const Home = () => {
 
 
             {/* Why Utshob */}
-            <div className="my-12 bg-[#F3F4F6] sm:my-16">
+            <div className="mt-12 bg-[#F3F4F6] sm:mt-16">
                 <div className="mx-auto w-full max-w-[1180px] px-4 py-8 sm:px-6 sm:py-12 lg:px-0">
                     <WhyUseUtshobSection />
                 </div>
@@ -167,7 +167,7 @@ const Home = () => {
 
 
             {/* Customer App Conversion */}
-            <div className="bg-[#EDF8FF]">
+            <div className="bg-[#EDF8FF] ">
                 <div
                     ref={partnerRef}
                     className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0"
@@ -176,7 +176,6 @@ const Home = () => {
                         title="Your Event Services, in One App"
                         des="Create service requests, receive quotations, compare providers and manage confirmed bookings through the Utshob app."
                         button1="Download Utshob"
-                        button2="Get Quotations"
                     />
                 </div>
             </div>
@@ -186,6 +185,7 @@ const Home = () => {
                 <QuestionAns
                     title="Frequently Asked Questions About Utshob"
                     faqs={faqs}
+                    limit={8}
                 />
             </div>
 
@@ -196,6 +196,7 @@ const Home = () => {
                         title="Utshob.xyz নিয়ে সাধারণ প্রশ্ন"
                         faqs={faqsBn}
                         en_Or_bn="bn"
+                        limit={5}
                     />
                 </div>
             </div>
@@ -211,6 +212,7 @@ const Home = () => {
                         des="Receive relevant customer requests, submit your quotation and get the opportunity to be selected based on your offer and service profile."
                         button1="Join as a Service Provider"
                         button2="Open Partner App"
+                        app='partner'
                     />
                 </div>
             </div>
