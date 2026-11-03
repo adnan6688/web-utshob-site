@@ -4,6 +4,7 @@ import icon from '../../assets/icon.webp'
 import Button from '../Shared/Button';
 import QRCard from '../QRCard/QRCard';
 import appicon from '../../assets/partner.webp'
+
 export const AppConversionSection = ({
   appDownloadUrl = APP_DOWNLOAD_URL,
   requestHomeUrl = REQUEST_HOME,
@@ -47,9 +48,17 @@ export const AppConversionSection = ({
             {button2 && (
               <a
                 href={button2Url || requestHomeUrl}
-                className="inline-flex w-full items-center justify-center rounded-[10px] border border-[#E62E6B] bg-white px-7 py-3.5 text-base font-semibold text-[#E62E6B] shadow-sm transition-colors hover:bg-pink-50 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-3 rounded-[10px] border border-[#367A70] bg-white px-4 py-2.5 text-base font-semibold text-[#367A70] shadow-sm transition-all hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 sm:w-auto"
               >
-                {button2}
+                {app === 'partner' && (
+                  <img
+                    src={appicon}
+                    alt="Partner"
+                    className="h-8 w-8 rounded-full object-cover"
+                  />
+                )}
+
+                <span>{button2}</span>
               </a>
             )}
           </div>
@@ -64,9 +73,9 @@ export const AppConversionSection = ({
               actionText=""
               contentWidth="60%"
               colors={{
-                background: "#FFF1F6",
-                border: "#E8D1DB",
-                accent: "#CC0166",
+                background: app == 'partner' ? '#E8F7F5' : "#FFF1F6",
+                border: app == 'partner' ? '#367A70' : "#E8D1DB",
+                accent: app == "partner" ? '#1C4F4A' : "#CC0166",
                 title: "#171717",
                 description: "#6B7280",
               }}

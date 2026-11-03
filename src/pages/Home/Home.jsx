@@ -218,7 +218,7 @@ const Home = () => {
             </div>
 
             {/* Customer Care */}
-            <div className="bg-[#EDF8FF]">
+            <div className="bg-[#EDF6F5]">
                 <div
                     ref={customerRef}
                     className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 lg:px-0"

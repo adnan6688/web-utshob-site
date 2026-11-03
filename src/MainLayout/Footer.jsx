@@ -1,96 +1,174 @@
 import React from 'react';
+import logo from '../assets/logo-utsab (1).png'
+
+import { FaFacebookF, FaLinkedinIn, FaInstagram, FaYoutube, FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
+
+
+import { BsQrCode } from "react-icons/bs";
 
 const Footer = () => {
     return (
-
-        <footer className="w-full overflow-hidden bg-[#FFF1F6] px-5 py-8 text-gray-700 sm:py-16">
-            <div className="mx-auto max-w-[1180px] flex flex-col gap-y-[18px]">
-
-                {/* Brand / Logo */}
-                <div className="text-left ">
-                    <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl">
-                        Utshob.xyz
-                    </h2>
+        <footer className="bg-[#EEF3F2] text-[#4a5568]">
+            <div className="max-w-[1180px] mx-auto space-y-5 px-4 md:px-0 py-16">
+                {/* Top Section: Logo & Links */}
+                <div>
+                    <div className="col-span-1">
+                        <img
+                            src={logo}
+                            alt="Utshob Logo"
+                            className="h-12 w-auto object-contain mb-4"
+                        />
+                    </div>
                 </div>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    {/* Logo Brand */}
 
-                {/* Navigation Links */}
-                <div className="flex flex-col justify-between gap-8 sm:flex-row sm:items-start sm:gap-10 md:gap-16 lg:gap-24">
 
                     {/* Event Services */}
-                    <div className="min-w-0  flex flex-col gap-y-2 flex-1">
-                        <h3 className=" flex flex-col space-y-2 text-[15px] text-[#111318] leading-[145%] tracking-normal font-semibold">
-                            Event Services
-                        </h3>
-
-                        <ul className="flex flex-col space-y-2 text-sm text-[#111318] leading-[145%] tracking-normal">
-                            {[
-                                "Event Decoration",
-                                "Photography & Videography",
-                                "Car Rental",
-                                "Rides & Band Party",
-                                "Cake",
-                                "Event Rental & Support",
-                            ].map((item) => (
-                                <li key={item}>
-                                    <a
-                                        href="#"
-                                        className="inline-block break-words  text-[13px]  leading-[145%] tracking-normal text-[#626773]"
-                                    >
-                                        {item}
-                                    </a>
-                                </li>
-                            ))}
+                    <div>
+                        <h3 className="font-bold text-gray-900 mb-4 text-base">Event Services</h3>
+                        <ul className="space-y-2.5 text-sm text-gray-600">
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Event Decoration</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Photography & Videography</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Car Rental</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Rides & Band Party</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Cake</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Event Rental & Support</a></li>
                         </ul>
                     </div>
 
                     {/* Planning Solutions */}
-                    <div className="min-w-0  flex flex-col gap-y-2 flex-1">
-                        <h3 className="flex flex-col space-y-2 text-[15px] text-[#111318] leading-[145%] tracking-normal font-semibold">
-                            Planning Solutions
-                        </h3>
-
-                        <ul className="flex flex-col space-y-2 text-sm text-gray-600">
-                            {[
-                                "Event Planner",
-                                "Wedding Planner",
-                                "Birthday Party Planner",
-                                "Corporate Event Management",
-                            ].map((item) => (
-                                <li key={item}>
-                                    <a
-                                        href="#"
-                                        className="inline-block break-words  text-[13px]  leading-[145%] tracking-normal text-[#626773]"
-                                    >
-                                        {item}
-                                    </a>
-                                </li>
-                            ))}
+                    <div>
+                        <h3 className="font-bold text-gray-900 mb-4 text-base">Planning Solutions</h3>
+                        <ul className="space-y-2.5 text-sm text-gray-600">
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Event Planner</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Wedding Planner</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Birthday Party Planner</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Corporate Event Management</a></li>
                         </ul>
                     </div>
 
+                    {/* Company & Support */}
+                    <div>
+                        <h3 className="font-bold text-gray-900 mb-4 text-base">Company & Support</h3>
+                        <ul className="space-y-2.5 text-sm text-gray-600">
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">About Utshob</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">How Utshob Works</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Cancellation & Refund</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Customer Care</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Privacy Policy</a></li>
+                            <li><a href="#" className="hover:text-[#e91e63] transition-colors">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
                 </div>
 
-                {/* Bottom Copyright Section */}
-                <div className=" flex flex-col items-start gap-2 border-t border-pink-200/60 pt-5 text-xs leading-5 text-gray-500  sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-3 sm:gap-y-1 sm:pt-6">
-                    <span>
-                        © {new Date().getFullYear()} Utsab Platform Limited
-                    </span>
+                {/* Middle Section: Download Apps & Contact Box */}
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-[#FFFFFF] p-6 md:p-8 rounded-3xl border border-gray-100 shadow-[0_4px_20px_rgba(0,0,0,0.06)]">
+                    {/* App Download Area */}
+                    <div className="lg:col-span-8 space-y-6">
+                        <div>
+                            <h2 className="text-2xl font-semibold text-[#111318]">Download the Utshob apps</h2>
+                            <p className="text-[#626773] text-sm mt-1">
+                                Scan the right QR code. Android is available now; iOS links will be added after launch.
+                            </p>
+                        </div>
 
-                    <span className="hidden sm:inline">•</span>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            {/* Customer App Card */}
+                            <div className="border border-[#f8b4d9] bg-[#fff5f9] rounded-2xl p-[14px] flex items-center gap-4">
 
-                    <a
-                        href="https://www.utshob.xyz"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="break-all transition-colors hover:text-gray-900 hover:underline"
-                    >
+                                <BsQrCode className='w-20 h-20 p-1 rounded-lg  object-cover'></BsQrCode>
+                                <div className='bg-white flex-1 px-1'>
+                                    <h4 className="font-bold text-gray-900 text-base">Customer App</h4>
+                                    <p className="text-[#e91e63] font-semibold text-sm">Android available</p>
+                                    <p className="text-gray-400 text-xs mt-1">iOS — Coming soon</p>
+                                    <p className="text-gray-400 text-xs">Scan to download</p>
+                                </div>
+                            </div>
+
+                            {/* Partner App Card */}
+                            <div className="border border-[#bfe0db] bg-[#f4faf8] rounded-2xl p-4 flex items-center gap-4">
+                                <BsQrCode className='w-20 h-20 p-1 rounded-lg  object-cover'></BsQrCode>
+                                <div className='bg-white flex-1 p-2'>
+                                    <h4 className="font-bold text-gray-900 text-base">Partner App</h4>
+                                    <p className="text-[#2ca58d] font-semibold text-sm">Android available</p>
+                                    <p className="text-gray-400 text-xs mt-1">iOS — Coming soon</p>
+                                    <p className="text-gray-400 text-xs">Scan to download</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Contact & Follow Box */}
+                    <div className="lg:col-span-4 bg-[#f4faf8] border border-[#d1e8e2] rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <h3 className="font-bold text-gray-900 text-lg mb-3">Contact & Follow</h3>
+
+                            <div className="space-y-2 mb-4">
+                                <a
+                                    href="tel:+8801575336382"
+                                    className="flex items-center gap-2 text-[#2ca58d] font-bold text-base hover:underline"
+                                >
+                                    <FaPhoneAlt className="text-sm" />
+                                    +88 01575 336382
+                                </a>
+
+                                <a
+                                    href="mailto:info@utshob.xyz"
+                                    className="flex items-center gap-2 text-gray-500 text-sm hover:underline"
+                                >
+                                    <FaEnvelope className="text-xs" />
+                                    info@utshob.xyz
+                                </a>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p className="text-xs font-semibold text-gray-700 mb-3">Follow Utshob</p>
+                            <div className="flex gap-2">
+                                <a
+                                    href="#"
+                                    aria-label="Facebook"
+                                    className="w-9 h-9 bg-white text-[#1877f2] rounded-full flex items-center justify-center border hover:shadow-md transition-all text-sm"
+                                >
+                                    <FaFacebookF />
+                                </a>
+                                <a
+                                    href="#"
+                                    aria-label="LinkedIn"
+                                    className="w-9 h-9 bg-white text-[#0a66c2] rounded-full flex items-center justify-center border hover:shadow-md transition-all text-sm"
+                                >
+                                    <FaLinkedinIn />
+                                </a>
+                                <a
+                                    href="#"
+                                    aria-label="Instagram"
+                                    className="w-9 h-9 bg-white text-[#e4405f] rounded-full flex items-center justify-center border hover:shadow-md transition-all text-sm"
+                                >
+                                    <FaInstagram />
+                                </a>
+                                <a
+                                    href="#"
+                                    aria-label="YouTube"
+                                    className="w-9 h-9 bg-white text-[#ff0000] rounded-full flex items-center justify-center border hover:shadow-md transition-all text-sm"
+                                >
+                                    <FaYoutube />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Bottom Copyright */}
+                <div className="pt-4 border-t border-gray-200 text-xs text-gray-500 flex flex-col sm:flex-row gap-2  items-center">
+                    <p>© 2026 Utsab Platform Limited</p>
+                    <p className="text-gray-400">•</p>
+                    <a href="https://www.utshob.xyz" target="_blank" rel="noreferrer" className="hover:underline">
                         www.utshob.xyz
                     </a>
                 </div>
-
             </div>
         </footer>
-
     );
 };
 
