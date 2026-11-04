@@ -79,7 +79,7 @@ function QuotationCard({ quotation, selected, onSelect }) {
       type="button"
       onClick={onSelect}
       aria-pressed={selected}
-      className={`flex w-full cursor-pointer flex-col gap-y-2.5 rounded-xl border-2 bg-white p-3 text-left transition-all duration-200 sm:p-[14px] ${selected
+      className={`flex w-full cursor-pointer flex-col gap-y-2.5 rounded-xl border bg-white p-3 text-left transition-all duration-200 sm:p-[14px] ${selected
         ? "border-[#E62E77]"
         : "border-[#C7CAD1] hover:border-[#E62E77]/50"
         }`}

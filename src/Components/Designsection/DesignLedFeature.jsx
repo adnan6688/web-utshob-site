@@ -39,7 +39,7 @@ const quotations = [
 function NumberBadge({ number, variant = "pink" }) {
   return (
     <span
-      className={`inline-flex px-2.5 py-[5px] tracking-normal leading-[100%] shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${variant === "pink"
+      className={`inline-flex px-2.5 py-[6px] tracking-normal leading-[100%] shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${variant === "pink"
         ? "bg-[#E62E77] text-white"
         : "bg-transparent text-[#111318]"
         }`}
@@ -127,12 +127,12 @@ function SelectDesign() {
       description="Choose an existing design or upload your own reference."
       pink
     >
-      <div className="flex  justify-between rounded-[9px] border border-[#C7CAD1] bg-white p-2">
-        <div className="flex gap-x-2 p-2.5 items-center bg-[#FFF1F6] rounded-[10px]">
+      <div className="flex flex-col gap-y-2 sm:flex-row sm:gap-y-0 justify-between rounded-[9px] border border-[#C7CAD1] bg-white p-2">
+        <div className="flex gap-x-2 p-2.5 justify-center sm:justify-start items-center bg-[#FFF1F6] rounded-[10px]">
           <HiOutlinePhotograph size={19} className="text-[#DF266F]"></HiOutlinePhotograph>
           <span className="text-[11px] font-semibold leading-[135%] tracking-normal">Select design</span>
         </div>
-        <div className="flex gap-x-2 items-center p-2.5 text-[#DF266F] border border-[#DF266F] rounded-[10px]">
+        <div className="flex gap-x-2 items-center justify-center sm:justify-start  p-2.5 text-[#DF266F] border border-[#DF266F] rounded-[10px]">
           <FiUpload size={19} className="text-[#DF266F]"></FiUpload>
           <span className="text-[11px] font-semibold leading-[135%] tracking-normal">Upload reference</span>
         </div>
@@ -192,7 +192,7 @@ export default function DesignLedFeature() {
         {/* Section Heading */}
         <h2
           id="design-led-heading"
-          className="text-[24px] font-bold leading-[145%] tracking-normal text-[#111318] sm:text-[38px] "
+          className="text-[30px] font-bold leading-[145%] tracking-normal text-[#111318] sm:text-[38px] "
         >
           Choose a Design or Bring Your Own Idea
         </h2>
@@ -213,7 +213,7 @@ export default function DesignLedFeature() {
             onClick={() => {
               // TODO: Connect the approved DESIGN_GALLERY route
             }}
-            className=" rounded-[9px] bg-[#E62E77] px-3.5 flex gap-x-2 py-3 text-center text-[13px] font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] sm:w-auto"
+            className="w-[80%] sm:w-auto rounded-[9px] bg-[#E62E77] px-3.5 flex gap-x-2 py-3 text-center text-[13px] font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] "
           >
             Explore Designs in the Utshob App
           </Button>

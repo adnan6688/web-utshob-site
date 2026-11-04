@@ -1,5 +1,12 @@
 import React, { useState } from "react";
 
+export const meta = () => [
+    { title: 'Delete account | Utshob.xyz' },
+    { name: 'description', content: 'Submit a delete account request for your Utshob profile. Review the steps and support information for account removal.' },
+    { name: 'robots', content: 'index, follow' },
+    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/delete-account' },
+];
+
 const DeleteAccount = () => {
     const [reason, setReason] = useState("");
     const [phone, setPhone] = useState("");

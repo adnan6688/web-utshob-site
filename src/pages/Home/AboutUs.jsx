@@ -1,27 +1,14 @@
 
-import React, { useEffect, useState } from 'react';
-import Loader from '../../Components/Loader/Loader';
+import React from 'react';
+
+export const meta = () => [
+    { title: 'About us | Utshob.xyz: Event Planning Platform Bangladesh' },
+    { name: 'description', content: 'Learn about Utshob\'s mission to revolutionize event planning in Bangladesh. Discover how we connect you with verified, high-quality vendors for stress-free weddings and corporate events.' },
+    { name: 'robots', content: 'index, follow' },
+    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/about-us' },
+];
 
 const AboutUs = () => {
-
-    const [loading, setLoading] = useState(true)
-    useEffect(() => {
-
-
-        setInterval(() => {
-            setLoading(false)
-
-        }, 1000);
-
-
-    }, [])
-
-
-    if (loading) {
-        return <div className='pt-30 flex justify-center items-center'>
-            <Loader></Loader>
-        </div>
-    }
     return (
         <div className='relative overflow-hidden max-w-[1280px] mx-auto'>
 

@@ -1,4 +1,4 @@
-;
+
 import Bannar from '../../Components/Hero/Bannar';
 import Count from '../../Components/Counter/Count';
 import { AppConversionSection } from '../../Components/JoinPartner/AppConversionSection';
@@ -101,15 +101,16 @@ const faqsBn = [
         a: "হ্যাঁ। Provider select করে booking confirm হওয়ার পর event coordination-এর জন্য selected provider-এর সাথে সরাসরি যোগাযোগ করা যায়।",
     },
 ];
+
 const Home = () => {
 
     const { whyRef, customerRef, partnerRef, homeRef } = AuthHooks()
 
 
     return (
-        <div>
+        <div className=' '>
             {/* Hero */}
-            <div className="bg-secondary" ref={homeRef}>
+            <div className="bg-[#F7F8FA]" ref={homeRef}>
                 <div className="mx-auto w-full max-w-[1180px] px-4 sm:px-6 lg:px-0">
                     <Bannar />
                 </div>
@@ -193,7 +194,7 @@ const Home = () => {
             <div className="bg-[#F3F4F6]">
                 <div className="mx-auto w-full max-w-[1180px] px-4 py-10 sm:px-6 sm:py-13 lg:px-0">
                     <QuestionAns
-                        title="Utshob.xyz নিয়ে সাধারণ প্রশ্ন"
+                        title="Utshob.xyz নিয়ে বিভিন্ন প্রশ্নোত্তর"
                         faqs={faqsBn}
                         en_Or_bn="bn"
                         limit={5}

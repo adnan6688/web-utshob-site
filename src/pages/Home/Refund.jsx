@@ -1,28 +1,14 @@
 
-import React, { useEffect, useState } from 'react';
-import Loader from '../../Components/Loader/Loader';
+import React from 'react';
+
+export const meta = () => [
+    { title: 'Cancellation and refund | Utshob.xyz: Event Planning Platform Bangladesh' },
+    { name: 'description', content: 'View the Utshob Refund Policy details regarding bookings, and service cancellations. Learn about the process for requesting a refund.' },
+    { name: 'robots', content: 'index, follow' },
+    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/refund' },
+];
 
 const Refund = () => {
-
-    const [loading, setLoading] = useState(true)
-    useEffect(() => {
-
-
-        setInterval(() => {
-            setLoading(false)
-
-        }, 1000);
-
-
-    }, [])
-
-
-    if (loading) {
-        return <div className='pt-30 flex justify-center items-center'>
-            <Loader></Loader>
-        </div>
-    }
-
     return (
         <div className='max-w-[1280px] mx-auto'>
 

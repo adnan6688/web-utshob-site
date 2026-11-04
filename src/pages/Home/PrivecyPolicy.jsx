@@ -1,29 +1,13 @@
-import React, { useEffect, useState } from 'react';
-import Loader from '../../Components/Loader/Loader';
+import React from 'react';
+
+export const meta = () => [
+    { title: 'Privacy policy | Utshob.xyz: Event Planning Platform Bangladesh' },
+    { name: 'description', content: 'Review the official Utshob.xyz Privacy Policy. Learn how we collect, use, and protect your personal information when you use our event planning and vendor booking services in Bangladesh.' },
+    { name: 'robots', content: 'index, follow' },
+    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/privacy-policy' },
+];
 
 const PrivecyPolicy = () => {
-
-
-    const [loading, setLoading] = useState(true)
-    useEffect(() => {
-
-
-        setInterval(() => {
-            setLoading(false)
-
-        }, 1000);
-
-
-    }, [])
-
-
-    if (loading) {
-        return <div className='pt-30 flex justify-center items-center'>
-            <Loader></Loader>
-        </div>
-    }
-
-
     return (
         <div className='max-w-[1280px] mx-auto pt-20 px-2 sm:px-0'>
 

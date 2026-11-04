@@ -1,7 +1,6 @@
-import React, { useEffect, useState } from 'react';
 
 
-export const Count = () => {
+const Count = () => {
     const stats = [
         {
             value: '800+',
@@ -23,8 +22,8 @@ export const Count = () => {
                 {/* Section Header */}
                 <div className="flex flex-col gap-y-4">
                     {/* Exact H2 Heading matching SEO & AEO Hand-off specs */}
-                    <h2 className="text-3xl sm:text-[38px] font-bold text-[#111318] tracking-normal leading-[145%]">
-                        Growing with Events Across Bangladesh
+                    <h2 className="text-[28px] text-wrap sm:text-[38px] font-bold text-[#111318] tracking-normal leading-[145%]">
+                        Growing Across Bangladesh
                     </h2>
                     <p className="text-base sm:text-[15px] text-[#626773] leading-[145%]">
                         Built from real event-service experience and a growing network of service providers.
@@ -40,7 +39,7 @@ export const Count = () => {
                         >
                             {/* Stat Number */}
                             <span className="text-4xl sm:text-[38px] font-bold text-[#E62E77]  leading-[145%] tracking-normal">
-                                <CountUp value={stat.value} duration={2000} />
+                                {stat.value}
                             </span>
 
                             {/* Stat Label */}
@@ -57,35 +56,4 @@ export const Count = () => {
 
 
 
-
-function CountUp({ value, duration = 2000 }) {
-    const target = Number(String(value).replace(/,/g, "").replace(/\D/g, ""));
-    const [count, setCount] = useState(0);
-
-    useEffect(() => {
-        let startTime;
-
-        const animate = (timestamp) => {
-            if (!startTime) startTime = timestamp;
-
-            const progress = Math.min((timestamp - startTime) / duration, 1);
-            const easedProgress = 1 - Math.pow(1 - progress, 3);
-
-            setCount(Math.floor(easedProgress * target));
-
-            if (progress < 1) {
-                requestAnimationFrame(animate);
-            }
-        };
-
-        const animationId = requestAnimationFrame(animate);
-
-        return () => cancelAnimationFrame(animationId);
-    }, [target, duration]);
-
-    return <>
-        {count.toLocaleString("en-US")}
-        {String(value).includes("+") && "+"}
-    </>
-}
 export default Count;

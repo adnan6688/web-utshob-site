@@ -26,7 +26,7 @@ export default function EventServiceCard({
             </div>
 
 
-            <h1 className="text-[#626773] text-[13px] leading-[145%] tracking-normal">{description}</h1>
+            <h1 className="text-[#626773] text-[14px] leading-[145%] tracking-normal">{description}</h1>
 
 
             <div className="group flex items-center gap-2 text-[#111318] hover:text-[#DF266F] cursor-pointer transition-colors duration-300 ease-in-out">

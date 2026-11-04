@@ -32,9 +32,9 @@ const Authprovider = ({ children }) => {
         howRef
     }
     return (
-        <AuthContext value={info} >
+        <AuthContext.Provider value={info}>
             {children}
-        </AuthContext>
+        </AuthContext.Provider>
     );
 };
 

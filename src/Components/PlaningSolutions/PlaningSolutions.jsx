@@ -80,13 +80,13 @@ export default function PlanningSolutions() {
     <section
       id="planning-solutions"
       aria-labelledby="planning-solutions-heading"
-      className="w-full bg-white"
+      className="w-full bg-white px-2 sm:px-0"
     >
       <div className="flex flex-col gap-y-[22px]">
         {/* Heading */}
         <h2
           id="planning-solutions-heading"
-          className=" text-[28px] sm:text-[37px] font-bold leading-[145%] tracking-normal text-[#111318]"
+          className=" text-[30px]  sm:text-[37px] font-bold leading-[145%]  [word-spacing:9px] tracking-normal sm:[word-spacing:0px] text-[#111318]"
         >
           Planning an Entire Event?
         </h2>

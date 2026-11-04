@@ -1,3 +1,13 @@
 import { createContext } from "react";
 
-export const AuthContext = createContext()
+const defaultAuthContext = {
+  scroll: () => {},
+  homeRef: { current: null },
+  serviceRef: { current: null },
+  whyRef: { current: null },
+  partnerRef: { current: null },
+  customerRef: { current: null },
+  howRef: { current: null },
+};
+
+export const AuthContext = createContext(defaultAuthContext);

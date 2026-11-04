@@ -63,7 +63,7 @@ export const AppConversionSection = ({
             )}
           </div>
 
-          <div>
+          <div className=' hidden sm:block'>
             <QRCard
 
               label="Customer APP"

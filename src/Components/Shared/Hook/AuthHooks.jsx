@@ -2,12 +2,20 @@ import React, { useContext } from 'react';
 import { AuthContext } from '../../../Context/AuthContext';
 
 const AuthHooks = () => {
+    const value = useContext(AuthContext);
 
+    if (!value) {
+        return {
+            scroll: () => {},
+            homeRef: { current: null },
+            serviceRef: { current: null },
+            whyRef: { current: null },
+            partnerRef: { current: null },
+            customerRef: { current: null },
+            howRef: { current: null },
+        };
+    }
 
-
-    
-
-    const value = useContext(AuthContext)
     return value;
 };
 

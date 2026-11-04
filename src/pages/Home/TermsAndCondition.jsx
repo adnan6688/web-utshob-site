@@ -1,28 +1,13 @@
-import React, { useEffect, useState } from 'react';
-import Loader from '../../Components/Loader/Loader';
+import React from 'react';
+
+export const meta = () => [
+    { title: 'Terms of use | Utshob.xyz: Event Planning Platform Bangladesh' },
+    { name: 'description', content: 'Read the official Terms and Conditions for using the Utshob Event Management platform. Details on service agreements, vendor responsibilities, and user rights.' },
+    { name: 'robots', content: 'index, follow' },
+    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/terms-and-conditions' },
+];
 
 const TermsAndCondition = () => {
-
-    const [loading, setLoading] = useState(true)
-    useEffect(() => {
-
-
-        setInterval(() => {
-            setLoading(false)
-
-        }, 1000);
-
-
-    }, [])
-
-
-    if (loading) {
-        return <div className='pt-30 flex justify-center items-center'>
-            <Loader></Loader>
-        </div>
-    }
-
-
     return (
         <div className='max-w-[1280px] mx-auto' >
 
