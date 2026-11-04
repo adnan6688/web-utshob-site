@@ -1,69 +1,88 @@
+
 import React from "react";
-import { FaApple, FaArrowRight, FaGooglePlay } from "react-icons/fa";
+import { FaArrowRight } from "react-icons/fa";
 
-
-import bannar from '../../assets/web Images/Hero image/heroimage.webp'
+import bannar from "../../assets/web Images/Hero image/heroimage.webp";
+import logoIcon from "../../assets/apple-touch-icon.png";
 import Button from "../Shared/Button";
-import logoIcon from '../../assets/apple-touch-icon.png'
 
 const Bannar = () => {
-    return (
-        <div className="flex relative overflow-hidden mt-10 flex-col md:flex-row justify-between items-center py-20 gap-12">
+  return (
+    <section
+      aria-labelledby="hero-heading"
+      className="relative mt-10 flex flex-col items-center justify-between gap-12 overflow-hidden py-20 md:flex-row"
+    >
+      {/* Hero Content */}
+      <div
+        data-aos="fade-right"
+        className="w-full space-y-[14px] px-3 text-start sm:px-0 sm:text-left md:w-[65%]"
+      >
+        <p className="text-[12px] font-semibold leading-[145%] tracking-normal">
+          Event App মানে Utshob.xyz
+        </p>
 
+        <h1
+          id="hero-heading"
+          className="font-inter text-[40px] font-bold leading-snug tracking-normal text-[#111318] md:text-2xl lg:text-[56px] lg:leading-[115%]"
+        >
+          Find Event Services Across Bangladesh
+        </h1>
 
-            <div data-aos="fade-right" className="w-full px-3 sm:px-0 md:w-[65%] text-start  sm:text-left space-y-[14px]">
+        <p className="w-[90%] font-noto text-[18px] font-normal leading-normal tracking-normal text-[#626773] md:w-[75%] lg:leading-[150%]">
+          From decoration and photography to car rental, cake, sound, lighting
+          and rentals—submit one requirement, receive quotations and compare
+          before you book.
+        </p>
 
-                <h1 className="font-semibold text-[12px] leading-[145%] tracking-normal">
-                    Event App মানে Utshob.xyz
-                </h1>
+        {/* Booking Steps */}
+        <div className="flex flex-wrap items-center gap-2 font-inter text-[16px] font-semibold tracking-normal text-[#111318]">
+          <span>One Request</span>
+          <FaArrowRight className="shrink-0" aria-hidden="true" />
 
-                <h1 className="font-inter text-[40px] md:text-2xl lg:text-[56px] font-bold text-[#111318] leading-snug lg:leading-[115%] tracking-normal">
-                    Find Event Services Across Bangladesh
-                </h1>
-                <p className="font-noto w-[90%] md:w-[75%] text-[18px] font-normal text-[#626773] leading-normal lg:leading-[150%] tracking-normal">
-                    From decoration and photography to car rental, cake, sound, lighting and rentals—submit one requirement, receive quotations and compare before you book.
-                </p>
+          <span>Multiple Quotations</span>
+          <FaArrowRight className="shrink-0" aria-hidden="true" />
 
-                <div className="flex flex-wrap items-center gap-2 font-inter text-[16px] font-semibold tracking-normal text-[#111318]">
-                    <span>One Request</span>
-                    <FaArrowRight className="shrink-0" />
-                    <span>Multiple Quotations</span>
-                    <FaArrowRight className="shrink-0" />
-                    <span>Compare</span>
-                    <FaArrowRight className="shrink-0" />
-                    <span>Book</span>
-                </div>
+          <span>Compare</span>
+          <FaArrowRight className="shrink-0" aria-hidden="true" />
 
-                <h1 className="font-noto font-semibold text-[20px] leading-[145%] tracking-normal">
-                    সারাদেশে ইভেন্ট সার্ভিস খুঁজুন, তুলনা করুন ও বুক করুন।
-                </h1>
-
-
-                <div className="flex  sm:flex-row flex-col gap-y-3 sm:gap-x-3">
-                    <Button img={logoIcon} className="text-[14px] flex gap-x-2 leading-[145%] tracking-normal font-semibold sm:px-4 py-2 rounded-[10px] bg-[#E62E77] text-white">
-                        Get Quotations in App
-                    </Button>
-
-                    <Button className="text-[14px]  border-[1px] border-[#E62E77] leading-[145%] tracking-normal font-semibold sm:px-4 py-3 rounded-[10px] bg-[#FFFFFF] text-[#111318]">
-                        Explore Event Services
-                    </Button>
-                </div>
-
-            </div>
-
-
-            <div data-aos="fade-left" className=" sm:block md:w-[35%]">
-                <div className="w-[80%]  mx-auto md:mx-0 sm:w-[70%] md:w-full    flex justify-center">
-                    <img
-                        src={bannar}
-                        alt="Banner"
-                        className="w-full sm:w-[80%] md:w-full lg:w-[250px] lg:h-2/3 "
-                    />
-                </div>
-            </div>
-
+          <span>Book</span>
         </div>
-    );
+
+        <p className="font-noto text-[20px] font-semibold leading-[145%] tracking-normal">
+          সারাদেশে ইভেন্ট সার্ভিস খুঁজুন, তুলনা করুন ও বুক করুন।
+        </p>
+
+        {/* CTA Buttons */}
+        <div className="flex flex-col gap-y-3 sm:flex-row sm:gap-x-3">
+          <Button
+            img={logoIcon}
+            className="flex gap-x-2 rounded-[10px] bg-[#E62E77] py-2 text-[14px] font-semibold leading-[145%] tracking-normal text-white sm:px-4"
+          >
+            Get Quotations in App
+          </Button>
+
+          <Button className="rounded-[10px] border border-[#E62E77] bg-white py-3 text-[14px] font-semibold leading-[145%] tracking-normal text-[#111318] sm:px-4">
+            Explore Event Services
+          </Button>
+        </div>
+      </div>
+
+      {/* Hero Image */}
+      <div data-aos="fade-left" className="sm:block md:w-[35%]">
+        <div className="mx-auto flex w-[80%] justify-center sm:w-[70%] md:mx-0 md:w-full">
+          <img
+            src={bannar}
+            alt="Utshob event services banner"
+            width="500"
+            height="500"
+            fetchPriority="high"
+            decoding="async"
+            className="w-full sm:w-[80%] md:w-full lg:h-2/3 lg:w-[250px]"
+          />
+        </div>
+      </div>
+    </section>
+  );
 };
 
 export default Bannar;
