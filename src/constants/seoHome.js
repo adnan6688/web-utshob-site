@@ -9,7 +9,7 @@ export const CATEGORY_ROUTE = (categoryKey) => {
   const routes = {
     'event-decoration': '/',
     'photography-videography': '/',
-    'car-rental': '/car-rental',
+    'car-rental': '/',
     'rides-band-party': '/',
     'cake': '/',
     'event-rental-support': '/',
