@@ -13,7 +13,7 @@ export const serviceHeroData = {
       "Compare",
       "Book",
     ],
-    image: "/images/event-decoration-hero.webp",
+    image: "/images/event/eventDecorHero.webp",
     imageAlt: "Utshob event decoration services",
     primaryButton: {
       text: "Get Multiple Quotations",

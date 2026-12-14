@@ -2,7 +2,6 @@
 import React from 'react';
 
 const EventDecorServiceCard = ({
-  tag,
   title,
   description,
   image,
@@ -21,12 +20,6 @@ const EventDecorServiceCard = ({
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
         />
-
-        {tag && (
-          <span className="absolute top-3 left-3 text-[9px] tracking-normalr uppercase font-semibold text-[#59606C]   bg-white/90 px-2.5 py-1 rounded-full">
-            {tag}
-          </span>
-        )}
       </div>
 
       {/* Content Area */}
@@ -37,7 +30,7 @@ const EventDecorServiceCard = ({
             {title}
           </h3>
 
-          <p className="text-xs text-[#59606C]   leading-[17px] mb-6">
+          <p className="text-[12px] text-[#59606C]   leading-[17px] mb-6">
             {description}
           </p>
         </div>

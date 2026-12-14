@@ -1,14 +1,43 @@
 import React from 'react';
 
 const EventDecorWork = () => {
+
     const projects = [
-        { title: 'Wedding Stage projects', bgColor: 'bg-[#FFF0F5]' }, // Light pink
-        { title: 'Holud & Mehendi projects', bgColor: 'bg-[#F0F8FF]' }, // Light blue
-        { title: 'Birthday Decoration projects', bgColor: 'bg-[#FFF0F5]' }, // Light pink
-        { title: 'Basor Ghor projects', bgColor: 'bg-[#F0F8FF]' }, // Light blue
-        { title: 'Wedding Car projects', bgColor: 'bg-[#FFF0F5]' }, // Light pink
-        { title: 'Gate & Walkway projects', bgColor: 'bg-[#F0F8FF]' }, // Light blue
-        { title: 'Photo Booth projects', bgColor: 'bg-[#FFF0F5]' }, // Light pink
+        {
+            image: '/images/event/hall.webp',
+            alt: 'Beautiful wedding hall decoration with elegant floral stage setup in Bangladesh',
+            bgColor: 'bg-[#FFF0F5]',
+        },
+        {
+            image: '/images/event/rooftoopHolud.webp',
+            alt: 'Rooftop holud ceremony decoration with colorful flowers and traditional Bengali event styling',
+            bgColor: 'bg-[#F0F8FF]',
+        },
+        {
+            image: '/images/event/workBedyBirthday.webp',
+            alt: 'Creative birthday party decoration with beautiful event backdrop and festive setup',
+            bgColor: 'bg-[#FFF0F5]',
+        },
+        {
+            image: '/images/event/workBedDecor.webp',
+            alt: 'Elegant bedroom decoration with romantic floral arrangements and beautiful lighting',
+            bgColor: 'bg-[#F0F8FF]',
+        },
+        {
+            image: '/images/event/workCardecor.webp',
+            alt: 'Wedding car decoration with beautiful flowers and elegant bridal car styling',
+            bgColor: 'bg-[#F0F8FF]',
+        },
+        {
+            image: '/images/event/workCarpet.webp',
+            alt: 'Beautiful event carpet decoration with elegant wedding venue styling',
+            bgColor: 'bg-[#F0F8FF]',
+        },
+        {
+            image: '/images/event/workPhoto.webp',
+            alt: 'Professional event photography capturing beautiful wedding and celebration moments',
+            bgColor: 'bg-[#F0F8FF]',
+        },
     ];
 
     return (
@@ -32,15 +61,21 @@ const EventDecorWork = () => {
                     {projects.map((project, index) => (
                         <div
                             key={index}
-                            className={`${project.bgColor} rounded-2xl  px-6 py-15 flex items-center justify-center text-center cursor-pointer
-                                shadow-[0_2px_10px_rgba(0,0,0,0.02)]
-                                hover:shadow-[0_10px_30px_rgba(0,0,0,0.10)]
-                                hover:-translate-y-1
-                                transition-all duration-500 ease-in-out`}
+                            className={`${project.bgColor} rounded-2xl overflow-hidden
+            shadow-[0_2px_10px_rgba(0,0,0,0.02)]
+            hover:shadow-[0_10px_30px_rgba(0,0,0,0.10)]
+            hover:-translate-y-1
+            transition-all duration-500 ease-in-out`}
                         >
-                            <span className="text-[#5E6878] font-semibold text-sm">
-                                {project.title}
-                            </span>
+                            <img
+                                src={project.image}
+                                alt={project.alt}
+                                loading="lazy"
+                                decoding="async"
+                                width="600"
+                                height="450"
+                                className="w-full aspect-[4/3] object-cover"
+                            />
                         </div>
                     ))}
                 </div>

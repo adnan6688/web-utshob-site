@@ -7,98 +7,98 @@ import EventDecorServiceCard from './EventDecorServiceCard';
 const servicesData = [
   {
     id: 1,
-    tag: 'REAL WORK',
+     
     title: 'Wedding Stage Decoration',
     description: 'Find simple, floral, modern, premium or customized wedding stage setups based on your venue, preferred style and budget.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/stageDecor.webp',
     imageAlt: 'Wedding stage decoration',
   },
   {
     id: 2,
-    tag: 'REAL WORK',
+     
     title: 'Holud Stage Decoration',
     description: 'Explore colourful, traditional, floral, rooftop, home-based and customized setups for gaye holud.',
-    image: "/images/event/wedding-stage.png",
+    image: "/images/event/holud.webp",
     imageAlt: 'Holud stage decoration',
   },
   {
     id: 3,
-    tag: 'REAL WORK',
+     
     title: 'Birthday Decoration',
     description: 'Find balloon decoration, themed setups and home or venue-based birthday decoration for children and adults.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/birthday.webp',
     imageAlt: 'Birthday decoration',
   },
   {
     id: 4,
-    tag: 'REAL WORK',
+     
     title: 'Basor Ghor Decoration',
     description: 'Explore simple, floral, romantic and customized basor ghor and wedding room decoration.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/bedDecor.webp',
     imageAlt: 'Basor ghor decoration',
   },
   {
     id: 5,
-    tag: 'REAL WORK',
+     
     title: 'Wedding Car Decoration',
     description: 'Compare simple floral, premium floral and customized decoration options for different types of wedding cars.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/carDecor.webp',
     imageAlt: 'Wedding car decoration',
   },
   {
     id: 6,
-    tag: 'REAL WORK',
+     
     title: 'Wedding Gate Decoration',
     description: 'Find simple, floral, traditional, modern or customized entrance decoration for your wedding venue.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/entrygate.webp',
     imageAlt: 'Wedding gate decoration',
   },
   {
     id: 7,
-    tag: 'REAL WORK',
+     
     title: 'Wedding Walkway Decoration',
     description: 'Explore bridal walkway and wedding aisle decoration for indoor and outdoor venues.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/carpet.webp',
     imageAlt: 'Wedding walkway decoration',
   },
   {
     id: 8,
-    tag: 'REAL WORK',
+     
     title: 'Head Table Decoration',
     description: 'Find simple, floral, premium and customized head table setups for weddings and receptions.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/stage.webp',
     imageAlt: 'Wedding head table decoration',
   },
   {
     id: 9,
-    tag: 'REAL WORK',
+     
     title: 'Mehendi Stage Decoration',
     description: 'Explore colourful, floral, simple, rooftop and home-based mehendi stage setups.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/mehedi.webp',
     imageAlt: 'Mehendi stage decoration',
   },
   {
     id: 10,
-    tag: 'REAL WORK',
+     
     title: 'Kunjo Decoration',
     description: 'Find floral, traditional and customized kunjo decoration for Bengali wedding ceremonies.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/kunjo.webp',
     imageAlt: 'Kunjo decoration',
   },
   {
     id: 11,
-    tag: 'REAL WORK',
+     
     title: 'Photo Booth Rental',
     description: 'Compare photo booth options for weddings, birthdays, parties and other events.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/photo.webp',
     imageAlt: 'Event photo booth',
   },
   {
     id: 12,
-    tag: 'REAL WORK',
+     
     title: '360 Photo Booth Rental',
     description: 'Find 360 photo booth options with different setup styles, durations and available features.',
-    image: '/images/event/wedding-stage.png',
+    image: '/images/event/circlephoto.webp',
     imageAlt: '360 photo booth rental',
   },
 ];
@@ -124,7 +124,6 @@ const EventServicesSection = () => {
           {servicesData.map((service) => (
             <EventDecorServiceCard
               key={service.id}
-              tag={service.tag}
               title={service.title}
               description={service.description}
               bgType={service.bgType}

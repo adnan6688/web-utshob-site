@@ -37,14 +37,15 @@ const EventDecorPartnerApp = () => {
 
                             {/* Google Play */}
                             <a
-                                href="#google-play"
+                                href="https://play.google.com/store/apps/details?id=xyz.utshob.partner"
+                                target='_blank'
                                 aria-label="Get Utshob on Google Play"
                                 className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] hover:bg-black transition-colors"
                             >
                                 <IoLogoGooglePlaystore className="text-2xl text-[#34A853] shrink-0" />
 
                                 <div className="flex flex-col text-left leading-none">
-                                    <span className="text-[9px] text-[#5C6370] uppercase">
+                                    <span className="text-[9px] text-white uppercase">
                                         GET IT ON
                                     </span>
                                     <span className="text-sm font-semibold mt-1">
@@ -54,7 +55,7 @@ const EventDecorPartnerApp = () => {
                             </a>
 
                             {/* App Store */}
-                            <a
+                            {/* <a
                                 href="#app-store"
                                 aria-label="Download Utshob on the App Store"
                                 className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] hover:bg-black transition-colors"
@@ -69,7 +70,7 @@ const EventDecorPartnerApp = () => {
                                         App Store
                                     </span>
                                 </div>
-                            </a>
+                            </a> */}
 
                         </div>
                     </div>

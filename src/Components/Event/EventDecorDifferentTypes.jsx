@@ -6,7 +6,7 @@ const EventDecorDifferentTypes = () => {
         {
             title: 'Wedding & Reception',
             bgColor: 'bg-[#FFF0F5]',
-            image: '/images/event/wedding-stage.png',
+            image: '/images/event/weddigHall.webp',
             imageAlt: 'Wedding and reception decoration',
             paragraphs: [
                 'Wedding event decoration',
@@ -16,7 +16,7 @@ const EventDecorDifferentTypes = () => {
         {
             title: 'Gaye Holud & Mehendi',
             bgColor: 'bg-[#F0F8FF]',
-            image: '/images/event/wedding-stage.png',
+            image: '/images/event/holudMehedi.webp',
             imageAlt: 'Gaye holud and mehendi decoration',
             paragraphs: [
                 'Choose colourful, floral, traditional or customized decoration for halls, rooftops or home events.'
@@ -25,7 +25,7 @@ const EventDecorDifferentTypes = () => {
         {
             title: 'Birthday',
             bgColor: 'bg-[#FFF0F5]',
-            image: '/images/event/wedding-stage.png',
+            image: '/images/event/birthday2.webp',
             imageAlt: 'Birthday event decoration',
             paragraphs: [
                 'Request balloon decoration, themed backdrops, photo areas and customized birthday setups based on age, venue and theme.'
@@ -34,7 +34,7 @@ const EventDecorDifferentTypes = () => {
         {
             title: 'Home & Rooftop Events',
             bgColor: 'bg-[#F0F8FF]',
-            image: '/images/event/wedding-stage.png',
+            image: '/images/event/rooftop.webp',
             imageAlt: 'Home and rooftop event decoration',
             paragraphs: [
                 'Smaller venues can also be decorated with customized layouts based on the available space.'

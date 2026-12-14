@@ -41,7 +41,10 @@ const EventDecorYourChoice = () => {
                         </Button>
 
                         <Button
-                            className="w-full text-[14px] sm:w-auto px-6 py-3.5 bg-white border-2 border-[#E62E77] text-[#E62E77] hover:bg-pink-50 rounded-lg"
+                            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-full sm:w-auto px-6 py-3.5 text-[14px] bg-white border-2 border-[#E62E77] text-[#E62E77] hover:bg-pink-50 rounded-lg"
                         >
                             Open Utshob App
                         </Button>
@@ -75,14 +78,15 @@ const EventDecorYourChoice = () => {
 
                         {/* Google Play */}
                         <a
-                            href="#google-play"
+                            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                            target='_blank'
                             aria-label="Get Utshob on Google Play"
                             className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] hover:bg-black transition-colors"
                         >
                             <IoLogoGooglePlaystore className="text-2xl text-[#34A853] shrink-0" />
 
                             <div className="flex flex-col text-left leading-none">
-                                <span className="text-[9px] text-[#5C6370] uppercase">
+                                <span className="text-[9px] text-white uppercase">
                                     GET IT ON
                                 </span>
                                 <span className="text-sm font-semibold mt-1">
@@ -92,7 +96,7 @@ const EventDecorYourChoice = () => {
                         </a>
 
                         {/* App Store */}
-                        <a
+                        {/* <a
                             href="#app-store"
                             aria-label="Download Utshob on the App Store"
                             className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] hover:bg-black transition-colors"
@@ -100,14 +104,14 @@ const EventDecorYourChoice = () => {
                             <BsApple className="text-2xl text-white shrink-0" />
 
                             <div className="flex flex-col text-left leading-none">
-                                <span className="text-[9px] text-[#5C6370]">
+                                <span className="text-[9px] text-white">
                                     Download on the
                                 </span>
                                 <span className="text-sm font-semibold mt-1">
                                     App Store
                                 </span>
                             </div>
-                        </a>
+                        </a> */}
 
                     </div>
                 </div>

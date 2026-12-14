@@ -65,8 +65,12 @@ export default function EventDecor() {
         </div>
       </div>
 
-      <div className={`${sectionClass} my-10`}>
-        <EventDecorWork></EventDecorWork>
+
+
+      <div className='bg-[#F5F6F8]'>
+        <div className={`${sectionClass} py-10 `}>
+          <EventDecorWork></EventDecorWork>
+        </div>
       </div>
 
       <div className='bg-[#EDF8FF] py-5'>
@@ -118,7 +122,7 @@ export default function EventDecor() {
         </div>
       </div>
 
-      <div  className={`${sectionClass} py-20  `}>
+      <div className={`${sectionClass} py-20  `}>
         <NeedHelp></NeedHelp>
       </div>
 

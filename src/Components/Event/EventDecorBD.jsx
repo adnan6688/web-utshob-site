@@ -49,7 +49,7 @@ const EventDecorBD = () => {
                                 <div className="w-[30px] h-[30px] rounded-full bg-[#FFF0F5] flex items-center justify-center text-[11px] font-semibold text-[#F02678] mb-3">
                                     1
                                 </div>
-                                <p className="text-[12px] font-semibold leading-[1.4] text-[#171B20]">
+                                <p className="text-[13px] font-semibold leading-[1.4] text-[#171B20]">
                                     Define Your<br />Requirement
                                 </p>
                             </div>
@@ -62,7 +62,7 @@ const EventDecorBD = () => {
                                 <div className="w-[30px] h-[30px] rounded-full bg-[#FFF0F5] flex items-center justify-center text-[11px] font-semibold text-[#F02678] mb-3">
                                     2
                                 </div>
-                                <p className="text-[12px] font-semibold leading-[1.4] text-[#171B20]">
+                                <p className="text-[13px] font-semibold leading-[1.4] text-[#171B20]">
                                     Relevant<br />Partners Bid
                                 </p>
                             </div>
@@ -75,7 +75,7 @@ const EventDecorBD = () => {
                                 <div className="w-[30px] h-[30px] rounded-full bg-[#E92D79] flex items-center justify-center text-[11px] font-semibold text-white mb-3">
                                     3
                                 </div>
-                                <p className="flex flex-wrap items-center gap-x-1 text-[12px] font-semibold leading-[1.4] text-[#171B20]">
+                                <p className="flex flex-wrap items-center gap-x-1 text-[13px] font-semibold leading-[1.4] text-[#171B20]">
                                     Compare <FaArrowRight className="text-[10px]" />
                                     <span className="w-full">Book</span>
                                 </p>

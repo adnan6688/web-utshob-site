@@ -1,16 +1,16 @@
 
-import React, { useState } from 'react';
+import React from 'react';
 import { FaArrowRight } from "react-icons/fa6";
 
 const EventDecorCompleteEvent = ({
     title = "Complete Your Event in One App",
-    buttonText = "Explore All Event Services",
+    // buttonText = "Explore All Event Services",
     services = [
         {
             id: 1,
             title: "Photography & Videography",
             description: "Find photography and videography services for weddings, birthdays, corporate events and other occasions.",
-            image: "/images/event/wedding-stage.png",
+            image: "/images/photo/memories.webp",
             imageAlt: "Photography and videography services",
             placeholderBg: "bg-[#FFF0F5]",
         },
@@ -18,7 +18,7 @@ const EventDecorCompleteEvent = ({
             id: 2,
             title: "Car Rental",
             description: "Find vehicles for wedding and event transportation.",
-            image: "/images/event/wedding-stage.png",
+            image: "/images/car/car.webp",
             imageAlt: "Wedding and event car rental",
             placeholderBg: "bg-[#F0F8FF]",
         },
@@ -26,7 +26,7 @@ const EventDecorCompleteEvent = ({
             id: 3,
             title: "Cake",
             description: "Explore cakes for birthdays, holud and other celebrations.",
-            image: "/images/event/wedding-stage.png",
+            image: "/images/cake/cake.webp",
             imageAlt: "Event and birthday cakes",
             placeholderBg: "bg-[#FFF0F5]",
         },
@@ -34,7 +34,7 @@ const EventDecorCompleteEvent = ({
             id: 4,
             title: "Rides & Band Party",
             description: "Find horse carriage, palki, band party and other traditional event services.",
-            image: "/images/event/wedding-stage.png",
+            image: "/images/band/bandParty.webp",
             imageAlt: "Rides and band party services",
             placeholderBg: "bg-[#F0F8FF]",
         },
@@ -42,7 +42,7 @@ const EventDecorCompleteEvent = ({
             id: 5,
             title: "Event Rental & Support",
             description: "Find lighting, sound systems, projectors, furniture, pandal and other event support services.",
-            image: "/images/event/wedding-stage.png",
+            image: "/images/event/evenRental.webp",
             imageAlt: "Event rental and support services",
             placeholderBg: "bg-[#FFF0F5]",
         },
@@ -91,11 +91,11 @@ const EventDecorCompleteEvent = ({
 
     const initialDisplayCount = 5;
 
-    const [showAll, setShowAll] = useState(false);
+    // const [showAll, setShowAll] = useState(false);
 
-    const displayedServices = showAll
-        ? services
-        : services.slice(0, initialDisplayCount);
+    // const displayedServices = showAll
+    //     ? services
+    //     : services.slice(0, initialDisplayCount);
 
     return (
         <section className="w-full">
@@ -109,7 +109,7 @@ const EventDecorCompleteEvent = ({
             {/* Services Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 mb-10">
 
-                {displayedServices.map((service) => (
+                {services.slice(0, 5).map((service) => (
                     <div
                         key={service.id}
                         className="
@@ -124,8 +124,9 @@ const EventDecorCompleteEvent = ({
                     >
                         <div>
                             {/* Service Image */}
+                            {/* Service Image */}
                             <div
-                                className={`w-full h-36 ${service.placeholderBg} rounded-xl mb-4 overflow-hidden`}
+                                className={`w-full aspect-[2/1] ${service.placeholderBg} rounded-xl mb-4 overflow-hidden`}
                             >
                                 <img
                                     src={service.image}
@@ -170,18 +171,7 @@ const EventDecorCompleteEvent = ({
 
             {/* Show More / Less Button */}
             {services.length > initialDisplayCount && (
-                <div>
-                    <button
-                        type="button"
-                        onClick={() => setShowAll(prev => !prev)}
-                        aria-expanded={showAll}
-                        className="border-2 border-[#E62E77] text-[#E62E77] hover:bg-[#FFF0F5] font-semibold py-3 px-6 rounded-xl transition-all duration-300 text-sm shadow-sm cursor-pointer"
-                    >
-                        {showAll
-                            ? "Show Less Services"
-                            : buttonText}
-                    </button>
-                </div>
+                ""
             )}
 
         </section>
