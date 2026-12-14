@@ -1,7 +1,8 @@
+
 const robotsContent = `User-agent: *
 Allow: /
 
-Sitemap: https://www.utshob.xyz/sitemap.xml
+Sitemap: https://utshob.xyz/sitemap.xml
 `;
 
 export async function loader({ request }) {

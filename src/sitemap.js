@@ -1,10 +1,9 @@
+
 import { allSitemapRoutes } from './config/routeDefinitions';
 
-const SITE_URL = 'https://www.utshob.xyz';
+const SITE_URL = 'https://utshob.xyz';
 
-const EXCLUDED_ROUTES = [
-    // এখানে প্রয়োজন হলে private বা non-indexable route বাদ দেবে
-];
+const EXCLUDED_ROUTES = [];
 
 function escapeXml(value) {
     return String(value)
@@ -15,20 +14,29 @@ function escapeXml(value) {
         .replace(/'/g, '&apos;');
 }
 
+function normalizePath(path) {
+    const cleanedPath = String(path)
+        .trim()
+        .replace(/^\/+|\/+$/g, '');
+
+    return cleanedPath ? `/${cleanedPath}` : '/';
+}
+
 function generateSitemap() {
-    const uniqueRoutes = [...new Set(allSitemapRoutes)];
+    const uniqueRoutes = [
+        ...new Set(allSitemapRoutes.map(normalizePath)),
+    ];
 
     const urls = uniqueRoutes
         .filter((path) => !EXCLUDED_ROUTES.includes(path))
         .map((path) => {
             const loc = `${SITE_URL}${path}`;
 
-            return `
-    <url>
+            return `    <url>
         <loc>${escapeXml(loc)}</loc>
     </url>`;
         })
-        .join('');
+        .join('\n');
 
     return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
