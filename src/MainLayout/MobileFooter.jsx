@@ -1,28 +1,45 @@
-import logo from '../assets/apple-touch-icon.png'
+
+import logo from '../assets/apple-touch-icon.png';
 
 const MobileFooter = () => {
     return (
-        <div className='block sm:hidden shadow h-[35px] px-1'>
-            <div className="">
-                <div className="flex justify-between px-1 py-3 bg-white ">
-                    <div className="flex gap-2">
+        <div className="block sm:hidden px-1 shadow">
+            <div className="flex items-center justify-between gap-2 bg-white px-2 py-2">
 
-                        <div className="flex justify-center items-center">
-                            <img className="w-[36px] rounded-lg" src={logo} alt="Utshob app logo" width="180" height="180" loading="lazy" decoding="async" />
-                        </div>
-                        <div>
-                            <p className="text-[16px] font-semibold">Download App</p>
-                            <p className="text-[9px] font-semibold">2,000+ Event Services provided all over Bangladesh</p>
-                        </div>
+                {/* App Information */}
+                <div className="flex min-w-0 items-center gap-2">
+                    <img
+                        className="w-[36px] shrink-0 rounded-lg"
+                        src={logo}
+                        alt="Utshob app logo"
+                        width="180"
+                        height="180"
+                        loading="lazy"
+                        decoding="async"
+                    />
+
+                    <div className="min-w-0">
+                        <p className="text-[16px] font-semibold">
+                            Download App
+                        </p>
+
+                        <p className="text-[9px] font-semibold">
+                            2,000+ Event Services provided all over Bangladesh
+                        </p>
                     </div>
-
-                    <div className="flex items-center">
-                        <a target="_blank" href="https://play.google.com/store/apps/details?id=xyz.Utshob&pli=1">
-                            <button className="txt w-[85px] mt-1 text-[11px] px-1 py-1 border-2 rounded-md ">Download</button></a>
-
-                    </div>
-
                 </div>
+
+                {/* Download Link */}
+                <a
+                    href="https://play.google.com/store/apps/details?id=xyz.Utshob&pli=1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Download Utshob app from Google Play Store"
+                    className="mt-1 inline-flex w-[85px] shrink-0 items-center justify-center rounded-md border-2 px-1 py-1 text-[11px] font-semibold transition-colors hover:bg-[#FFF1F6] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E62E77]"
+                >
+                    Download
+                </a>
+
             </div>
         </div>
     );

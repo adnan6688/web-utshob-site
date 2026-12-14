@@ -4,7 +4,6 @@ import partnerbarCode from '../assets/web Images/Barcode/partnerQr.webp'
 
 import { FaFacebookF, FaLinkedinIn, FaInstagram, FaYoutube, FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
 import AuthHooks from '../Components/Shared/Hook/AuthHooks';
-import { useNavigate } from 'react-router';
 
 
 

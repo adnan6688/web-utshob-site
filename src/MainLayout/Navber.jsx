@@ -25,22 +25,28 @@ const Navbar = () => {
         setMobileMenuOpen(false);
     };
 
+    const closeMobileMenu = () => {
+        setMobileMenuOpen(false);
+    };
+
     const renderMenuItems = (mobile = false) =>
         menuItems.map((item) => {
-            const className = `${mobile
-                ? "block w-full cursor-pointer font-medium  rounded-lg px-4 py-3"
-                : "cursor-pointer whitespace-nowrap"
-                } ${activeMenu === item.path ? "font-semibold" : "text-[#5E6878] "
-                } transition-colors duration-200`;
+            const className = `${
+                mobile
+                    ? "block w-full rounded-lg px-4 py-3 text-left font-medium"
+                    : "whitespace-nowrap"
+            } ${
+                activeMenu === item.path
+                    ? "font-semibold"
+                    : "text-[#5E6878]"
+            } transition-colors duration-200`;
 
             if (item.label !== "Event Services" && location.pathname !== "/") {
                 return (
                     <Link
                         key={item.label}
                         to="/"
-                        onClick={() => {
-                            setMobileMenuOpen(false);
-                        }}
+                        onClick={closeMobileMenu}
                         className={className}
                     >
                         {item.label}
@@ -61,24 +67,21 @@ const Navbar = () => {
         });
 
     return (
-        <header
-            className="fixed left-0 top-0 z-50 w-full border-b border-white/30 bg-white/80 shadow-sm backdrop-blur-xl px-0 lg:px-3 xl:px-0"
-        >
-            <div className="mx-auto max-w-[1180px] px-3 sm:px-4  lg:px-0">
+        <header className="fixed left-0 top-0 z-50 w-full border-b border-white/30 bg-white/80 px-0 shadow-sm backdrop-blur-xl lg:px-3 xl:px-0">
+            <div className="mx-auto max-w-[1180px] px-3 sm:px-4 lg:px-0">
                 <div className="flex h-16 items-center justify-between gap-3">
 
                     {/* Logo */}
                     <Link
                         to="/"
+                        aria-label="Utshob homepage"
                         className="shrink-0"
-                        onClick={() => {
-                            setMobileMenuOpen(false);
-                        }}
+                        onClick={closeMobileMenu}
                     >
                         <img
                             className="w-[70px] sm:w-[85px] lg:w-[90px]"
                             src={logo}
-                            alt="Utshob Logo"
+                            alt="Utshob"
                             width="507"
                             height="255"
                             decoding="async"
@@ -86,11 +89,14 @@ const Navbar = () => {
                     </Link>
 
                     {/* Desktop Navigation */}
-                    <nav className="hidden text-sm font-medium items-center gap-3 lg:flex xl:gap-4">
+                    <nav
+                        aria-label="Primary navigation"
+                        className="hidden items-center gap-3 text-sm font-medium lg:flex xl:gap-4"
+                    >
                         {renderMenuItems()}
                     </nav>
 
-                    {/* Right Side Actions */}
+                    {/* Right Actions */}
                     <div className="flex shrink-0 items-center gap-2">
                         <a
                             target="_blank"
@@ -103,30 +109,36 @@ const Navbar = () => {
 
                         <button
                             type="button"
-                            onClick={() => {
-                                setMobileMenuOpen(!mobileMenuOpen);
-                            }}
+                            onClick={() => setMobileMenuOpen((prev) => !prev)}
                             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
                             aria-expanded={mobileMenuOpen}
+                            aria-controls="mobile-navigation"
                             className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-[10px] border border-[#E62E77] bg-white text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6] active:scale-95 lg:hidden"
                         >
                             {mobileMenuOpen ? (
-                                <FiX size={21} />
+                                <FiX size={21} aria-hidden="true" />
                             ) : (
-                                <FiMenu size={21} />
+                                <FiMenu size={21} aria-hidden="true" />
                             )}
                         </button>
                     </div>
                 </div>
 
-                {/* Mobile & Tablet Dropdown */}
+                {/* Mobile Navigation */}
                 <div
-                    className={`overflow-hidden transition-all duration-300 ease-in-out lg:hidden ${mobileMenuOpen
-                        ? "max-h-[620px] pb-2 opacity-100"
-                        : "max-h-0 pb-0 opacity-0"
-                        }`}
+                    id="mobile-navigation"
+                    aria-hidden={!mobileMenuOpen}
+                    inert={!mobileMenuOpen}
+                    className={`overflow-hidden transition-all duration-300 ease-in-out lg:hidden ${
+                        mobileMenuOpen
+                            ? "max-h-[620px] pb-2 opacity-100"
+                            : "max-h-0 pb-0 opacity-0"
+                    }`}
                 >
-                    <nav className="flex flex-col text-sm font-medium gap-1 border-t border-[#E2E6EB] pt-2">
+                    <nav
+                        aria-label="Mobile navigation"
+                        className="flex flex-col gap-1 border-t border-[#E2E6EB] pt-2 text-sm font-medium"
+                    >
                         {renderMenuItems(true)}
                     </nav>
                 </div>
