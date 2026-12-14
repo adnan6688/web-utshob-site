@@ -1,12 +1,26 @@
-import logo from '../assets/logo-utsab (1).png'
+import logo from '../assets/logo-utsab (1).webp'
 import customerBarCode from '../assets/web Images/Barcode/customerQr.webp'
 import partnerbarCode from '../assets/web Images/Barcode/partnerQr.webp'
 
 import { FaFacebookF, FaLinkedinIn, FaInstagram, FaYoutube, FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
+import AuthHooks from '../Components/Shared/Hook/AuthHooks';
+import { useNavigate } from 'react-router';
 
 
 
 const Footer = () => {
+
+
+    const { scroll, customerRef } = AuthHooks()
+
+    const handleClick = () => {
+        if (window.location.pathname !== "/") {
+            window.location.href = "/#customer-care";
+        } else {
+            scroll(customerRef);
+        }
+    };
+
     return (
         <footer className="bg-[#EEF3F2] text-[#4a5568]">
             <div className="max-w-[1180px] mx-auto space-y-5 px-4 md:px-6 xl:px-0 pt-5 sm:pt-10 pb-4 sm:py-16">
@@ -59,7 +73,15 @@ const Footer = () => {
                             <li><a href="/about-us" className="hover:text-[#E62E77] transition-colors">About Utshob</a></li>
                             <li><a href="/#how-utshob-works" className="hover:text-[#E62E77] transition-colors">How Utshob Works</a></li>
                             <li><a href="/refund" className="hover:text-[#E62E77] transition-colors">Cancellation & Refund</a></li>
-                            <li><a href="/#customer-care" className="hover:text-[#E62E77] transition-colors">Customer Care</a></li>
+                            <li>
+                                <button
+                                    type="button"
+                                    onClick={() => handleClick(customerRef)}
+                                    className="hover:text-[#E62E77] transition-colors cursor-pointer"
+                                >
+                                    Customer Care
+                                </button>
+                            </li>
                             <li><a href="/privacy-policy" className="hover:text-[#E62E77] transition-colors">Privacy Policy</a></li>
                             <li><a href="/terms-and-conditions" className="hover:text-[#E62E77] transition-colors">Terms & Conditions</a></li>
                         </ul>

@@ -1,11 +1,6 @@
 import React from 'react';
 
-export const meta = () => [
-    { title: 'Terms of use | Utshob.xyz: Event Planning Platform Bangladesh' },
-    { name: 'description', content: 'Read the official Terms and Conditions for using the Utshob Event Management platform. Details on service agreements, vendor responsibilities, and user rights.' },
-    { name: 'robots', content: 'index, follow' },
-    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/terms-and-conditions' },
-];
+
 
 const TermsAndCondition = () => {
     return (
@@ -191,7 +186,7 @@ const TermsAndCondition = () => {
                     <ul className="list-disc list-inside space-y-2">
                         <li>For questions, concerns, or notices:</li>
                         <li>Utsab Platform Limited (Utshob)</li>
-                        <li>Email: utshobplatform@utshob.xyz</li>
+                        <li>Email: admin@utshob.xyz</li>
                         <li>Website: utshob.xyz</li>
                     </ul>
                 </section>
