@@ -4,7 +4,7 @@ import logo from '../assets/apple-touch-icon.png';
 const MobileFooter = () => {
     return (
         <div className="block sm:hidden px-1 shadow">
-            <div className="flex items-center justify-between gap-2 bg-white px-2 py-2">
+            <div className="flex items-center justify-between gap-2 bg-white px-0 py-2">
 
                 {/* App Information */}
                 <div className="flex min-w-0 items-center gap-2">

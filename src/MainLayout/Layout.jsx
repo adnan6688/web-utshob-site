@@ -28,7 +28,7 @@ const Layout = () => {
 
             <Footer />
 
-            <div className="fixed bottom-6 left-0 right-0 z-40 md:hidden">
+            <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden">
                 <MobileFooter />
             </div>
 
