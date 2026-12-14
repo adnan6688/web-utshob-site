@@ -112,7 +112,7 @@ const EventDecorationHowWork = () => {
 
                 {/* Action Button */}
                 <div>
-                    <button className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm">
+                    <button className="bg-[#E62E77] w-full sm:w-fit hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm">
                         Start Your Decoration Request
                     </button>
                 </div>

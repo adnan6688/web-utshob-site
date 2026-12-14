@@ -23,14 +23,14 @@ const EventDecorServiceCard = ({
       </div>
 
       {/* Content Area */}
-      <div className="p-5 flex flex-col justify-between flex-grow">
+      <div className="p-2 sm:p-5 flex flex-col justify-between flex-grow">
 
         <div>
-          <h3 className="text-[15px] font-semibold text-[#111318] mb-2 leading-snug">
+          <h3 className="text-[12px]  sm:text-[15px] font-semibold text-[#111318] mb-2 leading-snug">
             {title}
           </h3>
 
-          <p className="text-[12px] text-[#59606C]   leading-[17px] mb-6">
+          <p className="text-[12px] text-[#59606C]   leading-[17px] mb-3 sm:mb-6">
             {description}
           </p>
         </div>

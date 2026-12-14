@@ -78,7 +78,7 @@ const ServiceHero = ({
                                     <Link
                                         to={primaryButton.href}
                                         onClick={onPrimaryClick}
-                                        className="inline-flex min-h-11 items-center justify-center rounded-lg bg-[#E62E77] px-4 py-3 font-semibold text-white transition-all duration-300 hover:bg-[#CC0166] hover:shadow-md"
+                                        className="inline-flex min-h-11 items-center justify-center rounded-lg bg-[#E62E77] w-full sm:w-fit px-4 py-3 font-semibold text-white transition-all duration-300 hover:bg-[#CC0166] hover:shadow-md"
                                     >
                                         {primaryButton.text}
                                     </Link>
@@ -88,7 +88,7 @@ const ServiceHero = ({
                                     <Link
                                         to={secondaryButton.href}
                                         onClick={onSecondaryClick}
-                                        className="inline-flex min-h-11 items-center justify-center rounded-lg border border-[#E62E77] bg-white px-4 py-3 font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6]"
+                                        className="inline-flex min-h-11 items-center justify-center rounded-lg border w-full sm:w-fit border-[#E62E77] bg-white px-4 py-3 font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6]"
                                     >
                                         {secondaryButton.text}
                                     </Link>

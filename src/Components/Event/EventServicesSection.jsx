@@ -107,7 +107,7 @@ const servicesData = [
 
 const EventServicesSection = () => {
   return (
-    <section className="bg-[#F8F9FA] px-4 lg:px-0">
+    <section className="bg-[#F8F9FA] px-0 sm:px-4 lg:px-0">
       <div className="">
         {/* Section Header */}
         <div className="mb-8">
@@ -120,7 +120,7 @@ const EventServicesSection = () => {
         </div>
 
         {/* Cards Grid Grid (4 Columns on Desktop) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-6">
           {servicesData.map((service) => (
             <EventDecorServiceCard
               key={service.id}

@@ -57,7 +57,7 @@ const EventDecorWork = () => {
                 </div>
 
                 {/* Portfolio Cards Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
+                <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-12">
                     {projects.map((project, index) => (
                         <div
                             key={index}
@@ -82,7 +82,7 @@ const EventDecorWork = () => {
 
                 {/* Outlined Action Button */}
                 <div>
-                    <button className="border-2 border-[#E62E77] text-[#E62E77] hover:bg-[#FFF0F5] font-semibold py-3 px-6 rounded-lg transition-colors">
+                    <button className="border-2 w-full sm:w-fit border-[#E62E77] text-[#E62E77] hover:bg-[#FFF0F5] font-semibold py-3 px-6 rounded-lg transition-colors">
                         Request a Similar Setup
                     </button>
                 </div>

@@ -51,15 +51,16 @@ const EventDecorDifferentTypes = () => {
                     Decoration for Different Types of Events
                 </h2>
 
+
                 {/* Cards Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
                     {eventTypes.map((event, index) => (
                         <div
                             key={index}
-                            className={`${event.bgColor} rounded-2xl p-5 flex flex-col items-start min-h-[420px] shadow-sm`}
+                            className={`${event.bgColor} flex gap-x-3 sm:gap-x-0 flex-row items-start rounded-2xl p-3 shadow-sm sm:min-h-[420px] sm:flex-col sm:p-5`}
                         >
-                            {/* Image Container / Visual Placeholder */}
-                            <div className="w-full h-44 bg-white rounded-xl mb-6 overflow-hidden">
+                            {/* Image */}
+                            <div className="h-[120px] w-[110px] shrink-0 overflow-hidden rounded-xl bg-white sm:mb-6 sm:h-44 sm:w-full">
                                 <img
                                     src={event.image}
                                     alt={event.imageAlt || event.title}
@@ -67,24 +68,28 @@ const EventDecorDifferentTypes = () => {
                                     height="600"
                                     loading="lazy"
                                     decoding="async"
-                                    className="w-full h-full object-cover"
+                                    className="h-full w-full object-cover"
                                 />
                             </div>
 
-                            {/* Title */}
-                            <h3 className="text-[16px] leading-[23px] tracking-normal font-bold text-[#111318] mb-3">
-                                {event.title}
-                            </h3>
+                            {/* Content */}
+                            <div className="min-w-0 flex-1 sm:w-full">
+                                {/* Title */}
+                                <h3 className="mb-2 text-[15px] font-bold leading-[23px] tracking-normal text-[#111318] sm:mb-3 sm:text-[16px]">
+                                    {event.title}
+                                </h3>
 
-                            {/* Description Content */}
-                            <div className="space-y-3 text-[#59606C]   text-xs sm:text-sm leading[145%]">
-                                {event.paragraphs.map((paragraph, pIdx) => (
-                                    <p key={pIdx}>{paragraph}</p>
-                                ))}
+                                {/* Description */}
+                                <div className="space-y-2 text-xs leading-[1.45] text-[#59606C] sm:space-y-3 sm:text-sm">
+                                    {event.paragraphs.map((paragraph, pIdx) => (
+                                        <p key={pIdx}>{paragraph}</p>
+                                    ))}
+                                </div>
                             </div>
                         </div>
                     ))}
                 </div>
+
             </div>
         </section>
     );

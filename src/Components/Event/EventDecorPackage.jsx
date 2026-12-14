@@ -21,7 +21,7 @@ const EventDecorPackage = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10 items-stretch">
 
                     {/* Card 01 */}
-                    <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB]  flex flex-col justify-between min-h-[360px]">
+                    <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB]  flex flex-col justify-between sm:min-h-[360px]">
                         <div>
                             <div className="flex items-center gap-4 mb-6">
                                 <span className="w-9 h-9 bg-[#FFF1F6] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-xs">
@@ -51,7 +51,7 @@ const EventDecorPackage = () => {
                     </div>
 
                     {/* Card 02 (Highlighted Pink Card) */}
-                    <div className="bg-[#FFF0F5] rounded-2xl p-8 border border-pink-100 flex flex-col justify-between min-h-[360px]">
+                    <div className="bg-[#FFF0F5] rounded-2xl p-8 border border-pink-100 flex flex-col justify-between sm:min-h-[360px]">
                         <div>
                             <div className="flex items-center gap-4 mb-6">
                                 <span className="w-9 h-9 bg-[#E62E77] text-white rounded-full flex items-center justify-center font-bold text-xs">
@@ -96,7 +96,7 @@ const EventDecorPackage = () => {
                     </div>
 
                     {/* Card 03 */}
-                    <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB] s flex flex-col justify-between min-h-[360px]">
+                    <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB] s flex flex-col justify-between sm:min-h-[360px]">
                         <div>
                             <div className="flex items-center gap-4 mb-6">
                                 <span className="w-9 h-9 bg-[#FFF0F5] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-xs">
@@ -133,7 +133,7 @@ const EventDecorPackage = () => {
 
                 {/* Action Button */}
                 <div>
-                    <button className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg hover:cursor-pointer transition-colors shadow-sm">
+                    <button className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg w-full sm:w-fit hover:cursor-pointer transition-colors shadow-sm">
                         Build Your Event Request
                     </button>
                 </div>

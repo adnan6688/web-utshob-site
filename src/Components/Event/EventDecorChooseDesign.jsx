@@ -48,7 +48,7 @@ const EventDecorChooseDesign = () => {
           {steps.map((step, index) => (
             <div
               key={index}
-              className="bg-white rounded-[14px] p-8  border border-[#E2E6EB] flex flex-col items-start min-h-[320px]"
+              className="bg-white rounded-[14px] p-8  border border-[#E2E6EB] flex flex-col items-start sm:min-h-[320px]"
             >
               {/* Header with badge number and title */}
               <div className="flex items-center gap-4 mb-6">
@@ -72,7 +72,7 @@ const EventDecorChooseDesign = () => {
 
         {/* Action Button */}
         <div>
-          <button className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm">
+          <button className="bg-[#E62E77] w-full sm:w-fit hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm">
             Explore Designs in the Utshob App
           </button>
         </div>

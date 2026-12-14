@@ -1,6 +1,5 @@
 import React from "react";
-import { FaArrowRight } from "react-icons/fa6";
-
+import { FaArrowRight, FaArrowDown } from "react-icons/fa";
 
 const EventDecorBD = () => {
     return (
@@ -36,54 +35,67 @@ const EventDecorBD = () => {
 
 
                     {/* Right Request Flow Card */}
-                    <div className="w-full md:w-[390px] shrink-0 min-h-[198px] rounded-[15px] border border-[#E2E5E9] bg-white px-5 sm:px-[21px] py-5 shadow-[0_4px_20px_rgba(17,19,24,0.04)]">
+                    <div className="rounded-[28px] w-full sm:w-fit border border-[#E2E7ED] bg-white p-6 sm:p-9">
 
-                        <p className="text-[10px] font-bold text-[#F02678] mb-6">
+                        <h3 className="mb-8 text-[14px] font-bold text-[#F02678]">
                             YOUR REQUEST FLOW
-                        </p>
+                        </h3>
 
-                        <div className="flex items-start justify-between gap-2">
+                        <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between md:gap-2">
 
                             {/* Step 1 */}
-                            <div className="flex flex-col items-start flex-1">
-                                <div className="w-[30px] h-[30px] rounded-full bg-[#FFF0F5] flex items-center justify-center text-[11px] font-semibold text-[#F02678] mb-3">
+                            <div className="flex flex-row items-center gap-5 md:flex-1 md:flex-col md:items-start md:gap-0">
+
+                                <div className="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-[20px] font-semibold text-[#F02678] md:mb-3">
                                     1
                                 </div>
-                                <p className="text-[13px] font-semibold leading-[1.4] text-[#171B20]">
-                                    Define Your<br />Requirement
+
+                                <p className="text-[12px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
+                                    Define Your Requirement
                                 </p>
+
                             </div>
 
                             {/* Arrow 1 */}
-                            <FaArrowRight className="mt-[9px] shrink-0 text-[#B5C0CE] text-[14px]" />
+                            <div className="ml-[22px] flex h-3 items-center text-[#B5C0CE] md:ml-0 md:mt-[20px] md:h-auto">
+                                <FaArrowRight className="rotate-90 text-[14px] transition-transform duration-200 md:rotate-0" />
+                            </div>
 
                             {/* Step 2 */}
-                            <div className="flex flex-col items-start flex-1">
-                                <div className="w-[30px] h-[30px] rounded-full bg-[#FFF0F5] flex items-center justify-center text-[11px] font-semibold text-[#F02678] mb-3">
+                            <div className="flex flex-row items-center gap-5 md:flex-1 md:flex-col md:items-start md:gap-0">
+
+                                <div className="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-[20px] font-semibold text-[#F02678] md:mb-3">
                                     2
                                 </div>
-                                <p className="text-[13px] font-semibold leading-[1.4] text-[#171B20]">
-                                    Relevant<br />Partners Bid
+
+                                <p className="text-[12px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
+                                    Relevant Partners Bid
                                 </p>
+
                             </div>
 
                             {/* Arrow 2 */}
-                            <FaArrowRight className="mt-[9px] shrink-0 text-[#B5C0CE] text-[14px]" />
+                            <div className="ml-[22px] flex h-3 items-center text-[#B5C0CE] md:ml-0 md:mt-[20px] md:h-auto">
+                                <FaArrowRight className="rotate-90 text-[14px] transition-transform duration-200 md:rotate-0" />
+                            </div>
 
                             {/* Step 3 */}
-                            <div className="flex flex-col items-start flex-1">
-                                <div className="w-[30px] h-[30px] rounded-full bg-[#E92D79] flex items-center justify-center text-[11px] font-semibold text-white mb-3">
+                            <div className="flex flex-row items-center gap-5 md:flex-1 md:flex-col md:items-start md:gap-0">
+
+                                <div className="flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full bg-[#E92D79] text-[20px] font-semibold text-white md:mb-3">
                                     3
                                 </div>
-                                <p className="flex flex-wrap items-center gap-x-1 text-[13px] font-semibold leading-[1.4] text-[#171B20]">
-                                    Compare <FaArrowRight className="text-[10px]" />
-                                    <span className="w-full">Book</span>
+
+                                <p className="flex flex-wrap items-center gap-x-2 text-[12px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
+                                    Compare
+                                    <FaArrowRight className="text-[12px]" />
+                                    <span>Book</span>
                                 </p>
+
                             </div>
 
                         </div>
                     </div>
-
 
                 </div>
             </div>

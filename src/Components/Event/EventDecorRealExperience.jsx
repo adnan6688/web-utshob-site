@@ -96,24 +96,26 @@ const StatItem = ({
     const { count, ref } = useCounter(end, duration);
 
     return (
-        <div ref={ref} className="flex flex-col items-start gap-y-2">
+        <div ref={ref} className="flex flex-row gap-x-3  bg-[#F5F6F8] sm:bg-white p-3 sm:p-0 sm:flex-col items-start gap-y-2">
 
             {/* Animated Number */}
-            <h3 className="mb-2 text-2xl font-bold tracking-normal text-[#E62E77]">
+            <h3 className="mb-2 text-xl sm:text-2xl font-bold tracking-normal text-[#E62E77]">
                 {count.toLocaleString()}{suffix}
             </h3>
 
-            {/* Title */}
-            <h4 className="mb-1 text-[12px] font-semibold leading-[18px] text-[#111318]">
-                {title}
-            </h4>
+            <div>
+                {/* Title */}
+                <h4 className="mb-1 text-[12px] font-semibold leading-[18px] text-[#111318]">
+                    {title}
+                </h4>
 
-            {/* Description */}
-            {description && (
-                <p className="text-[11px] leading-[16px] text-[#5E6878]">
-                    {description}
-                </p>
-            )}
+                {/* Description */}
+                {description && (
+                    <p className="text-[11px] leading-[16px] text-[#5E6878]">
+                        {description}
+                    </p>
+                )}
+            </div>
         </div>
     );
 };
