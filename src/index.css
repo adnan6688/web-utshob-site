@@ -1,10 +1,6 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-
 @import "tailwindcss";
-@plugin "daisyui";
+
 
 :root {
   --primary-color: #CC0166;
@@ -15,7 +11,9 @@
   --font-noto: "Noto Sans", sans-serif;
 }
 
-html, body, #root {
+html,
+body,
+#root {
   width: 100%;
   overflow-x: hidden;
 }
@@ -44,7 +42,6 @@ svg {
   font-family: var(--font-noto);
 }
 
-/* Custom background colors */
 .bg-primary {
   background-color: var(--primary-color);
 }
@@ -57,7 +54,6 @@ svg {
   background-color: var(--third-color);
 }
 
-/* Custom text colors */
 .txt {
   color: var(--primary-color);
 }
@@ -71,20 +67,20 @@ svg {
 }
 
 @keyframes serviceSlideUp {
-    from {
-        opacity: 0;
-        transform: translateY(35px);
-    }
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .service-card-animation {
-        animation: none !important;
-        transition: none !important;
-    }
+  .service-card-animation {
+    animation: none !important;
+    transition: none !important;
+  }
 }

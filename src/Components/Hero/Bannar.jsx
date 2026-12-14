@@ -1,10 +1,10 @@
 
 import { FaArrowRight } from "react-icons/fa";
 
-import bannar from "../../assets/web Images/Hero image/heroimage.png";
+import bannar from "../../assets/web Images/Hero image/heroimage.webp";
 import logoIcon from "../../assets/apple-touch-icon.png";
 import Button from "../Shared/Button";
-import { APP_DOWNLOAD_URL, REQUEST_HOME } from '../../constants/seoHome';
+import { APP_DOWNLOAD_URL } from '../../constants/seoHome';
 
 const Bannar = () => {
   return (
@@ -54,31 +54,31 @@ const Bannar = () => {
           <Button
             img={logoIcon}
             onClick={() => window.open(APP_DOWNLOAD_URL, '_blank', 'noopener,noreferrer')}
-            className="flex gap-x-2 rounded-[10px] bg-[#E62E77] py-2 text-[14px] font-semibold leading-[145%] tracking-normal text-white sm:px-4"
+            className="flex gap-x-2 rounded-[10px] bg-[#E62E77] py-2 text-[14px] font-semibold leading-[145%] w-full sm:w-auto tracking-normal text-white sm:px-4"
           >
             Get Quotations in App
           </Button>
 
-          <a
-            href="/#event-services"
-            className="inline-flex items-center justify-center rounded-[10px] border border-[#E62E77] bg-white px-4 py-3 text-[14px] font-semibold leading-[145%] tracking-normal text-[#111318] transition-colors hover:bg-[#FFF1F6] sm:px-4"
+          <Button
+
+            className="inline-flex w-full items-center justify-center rounded-[10px] border border-[#E62E77] bg-white px-4 py-3 text-[14px] font-semibold leading-[145%] tracking-normal text-[#111318] transition-colors hover:bg-[#FFF1F6] sm:w-auto"
           >
             Explore Event Services
-          </a>
+          </Button>
         </div>
       </div>
 
       <div data-aos="fade-left" className="sm:block md:w-[35%]">
         <div className="mx-auto flex w-[80%] justify-center sm:w-[70%] md:mx-0 md:w-full">
-            <img
-              src={bannar}
-              alt="Utshob app showing event service quotations and provider comparison across Bangladesh"
-              width="548"
-              height="1080"
-              fetchPriority="high"
-              loading="eager"
-              decoding="async"
-              className="w-full sm:w-[80%] md:w-full lg:h-2/3 lg:w-[250px]"
+          <img
+            src={bannar}
+            alt="Utshob app showing event service quotations and provider comparison across Bangladesh"
+            width="548"
+            height="1080"
+            fetchPriority="high"
+            loading="eager"
+            decoding="async"
+            className="w-full sm:w-[80%] md:w-full lg:h-2/3 lg:w-[250px]"
           />
         </div>
       </div>

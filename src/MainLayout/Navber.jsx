@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
 import { Link, useLocation } from "react-router";
-import logo from "../assets/logo-utsab (1).png";
+import logo from "../assets/logo-utsab (1).webp";
 import AuthHooks from "../Components/Shared/Hook/AuthHooks";
 
 const Navbar = () => {
@@ -28,9 +28,9 @@ const Navbar = () => {
     const renderMenuItems = (mobile = false) =>
         menuItems.map((item) => {
             const className = `${mobile
-                ? "block w-full cursor-pointer rounded-lg px-4 py-3"
+                ? "block w-full cursor-pointer font-medium  rounded-lg px-4 py-3"
                 : "cursor-pointer whitespace-nowrap"
-                } ${activeMenu === item.path ? "" : "text-[#5E6878]"
+                } ${activeMenu === item.path ? "font-semibold" : "text-[#5E6878] "
                 } transition-colors duration-200`;
 
             if (item.label !== "Event Services" && location.pathname !== "/") {

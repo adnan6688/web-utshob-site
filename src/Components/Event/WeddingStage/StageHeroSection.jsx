@@ -2,7 +2,7 @@ import React from 'react';
 import { Sparkles } from 'lucide-react';
 import { FaArrowRight } from "react-icons/fa6";
 import Button from '../../Shared/Button';
-import Path from '../../Shared/Path';
+
 
 const StageHeroSection = ({
     title = "Wedding Stage Decoration",
