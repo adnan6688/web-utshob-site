@@ -15,7 +15,7 @@ const Button = ({
   const content = (
     <>
       {img && (
-        <span className="flex items-center justify-center rounded-full border-4 border-white">
+        <span className="flex items-center justify-center  rounded-full border-4 border-white">
           <img
             src={img}
             alt=""
