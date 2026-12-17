@@ -35,7 +35,7 @@ const EventsPoweredByUtshob = ({
 
   return (
     <section className={`w-full bg-white ${className}`}>
-      <div className="w-full">
+      <div className="w-full flex flex-col gap-y-2">
 
         {/* Section Title */}
         {title && (
