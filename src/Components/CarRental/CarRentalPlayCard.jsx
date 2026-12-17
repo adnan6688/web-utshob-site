@@ -128,7 +128,7 @@ export default function CarRentalPlayCard() {
       <div>
         <button
           type="button"
-          className="bg-[#D61F68] hover:bg-pink-700 text-white font-medium text-xs sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
+          className="bg-[#D61F68] w-full sm:w-fit hover:bg-pink-700 text-white font-medium text-xs sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
         >
           Build Your Car Rental Requirement
         </button>
