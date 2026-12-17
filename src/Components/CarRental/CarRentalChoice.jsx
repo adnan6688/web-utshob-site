@@ -19,9 +19,9 @@ const CarRentalChoice = () => {
                         CUSTOMER APP
                     </span>
 
-                    <h1 className="text-3xl  font-bold text-[#1F1F1F] leading-[42px] tracking-normal">
-                       Find the Right Car for the Trip You Actually Need
-                    </h1>
+                    <h2 className="text-3xl  font-bold text-[#1F1F1F] leading-[42px] tracking-normal">
+                        Find the Right Car for the Trip You Actually Need
+                    </h2>
 
                     <p className="text-[16px] text-[#59606C] ">
                         Do not limit your choice to unrelated rate cards or generic fixed rental packages.
@@ -80,33 +80,24 @@ const CarRentalChoice = () => {
                         >
                             <IoLogoGooglePlaystore className="text-2xl text-[#34A853] shrink-0" />
 
-                            <div className="flex flex-col text-left leading-none">
-                                <span className="text-[9px] text-[#5C6370] uppercase">
+                            <a
+                                href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Download Utshob on Google Play"
+                                className="flex flex-col text-left leading-none"
+                            >
+                                <span className="text-[9px] text-white uppercase">
                                     GET IT ON
                                 </span>
+
                                 <span className="text-sm font-semibold mt-1">
                                     Google Play
                                 </span>
-                            </div>
+                            </a>
                         </a>
 
-                        {/* App Store */}
-                        <a
-                            href="#app-store"
-                            aria-label="Download Utshob on the App Store"
-                            className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] hover:bg-black transition-colors"
-                        >
-                            <BsApple className="text-2xl text-white shrink-0" />
 
-                            <div className="flex flex-col text-left leading-none">
-                                <span className="text-[9px] text-[#5C6370]">
-                                    Download on the
-                                </span>
-                                <span className="text-sm font-semibold mt-1">
-                                    App Store
-                                </span>
-                            </div>
-                        </a>
 
                     </div>
                 </div>

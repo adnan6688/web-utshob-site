@@ -7,9 +7,10 @@ export const homeRoutes = [
     { path: 'terms-and-conditions', file: './pages/Home/TermsAndCondition.jsx', id: 'terms-and-conditions' },
     { path: 'about-us', file: './pages/Home/AboutUs.jsx', id: 'about-us' },
 
-
     // Category Routes
     { path: 'event-decoration', file: './pages/Category/EventDecor.jsx', id: 'event-decor' },
+    { path: 'car-rental', file: './pages/Category/CarRental/CarRentalCategory.jsx', id: 'car_rental' },
+    { path: 'photography-videography', file: './pages/Category/Photograpy/PhotograpyPage.jsx', id: 'photography-videography' },
 
 ];
 

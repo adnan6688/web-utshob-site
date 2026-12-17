@@ -127,7 +127,7 @@ export default function CarRentalCategory() {
                 </div>
             </div>
 
-            <div className={`${sectionClass} my-10`}>
+            <div className={`${sectionClass} my-5`}>
                 <CarRentalServices></CarRentalServices>
             </div>
 
@@ -138,13 +138,13 @@ export default function CarRentalCategory() {
                     <ExploreTripProcess></ExploreTripProcess>
                 </div>
 
-                <div className={`${sectionClass} my-10`}>
+                <div className={`${sectionClass} my-5`}>
                     <CarRentalRequirment></CarRentalRequirment>
                 </div>
             </div>
 
 
-            <div className={`${sectionClass} my-10`}>
+            <div className={`${sectionClass} my-5`}>
                 <CarRentalVehicleTrip></CarRentalVehicleTrip>
             </div>
 
@@ -156,36 +156,36 @@ export default function CarRentalCategory() {
                 <CarRentalCompare></CarRentalCompare>
             </div>
 
-            <div className={`${sectionClass} my-10 sm:my-20`}>
+            <div className={`${sectionClass} my-5    sm:my-20`}>
                 <CarRentalExploreOptions></CarRentalExploreOptions>
             </div>
 
-            <div className="bg-[#EDF8FF] py-10  my-10 ">
+            <div className="bg-[#EDF8FF] py-10    my-5 ">
                 <div className={`${sectionClass}`}>
                     <CarRentalBookingProcessSection></CarRentalBookingProcessSection>
                 </div>
             </div>
-            <div className={`${sectionClass} my-10`}>
+            <div className={`${sectionClass} my-5`}>
                 <CarRentalChooseVehicle></CarRentalChooseVehicle>
             </div>
-            <div className="bg-[#FFF1F6] my-10 py-10">
+            <div className="bg-[#FFF1F6]   my-5 py-10">
                 <div className={`${sectionClass} `}>
                     <WhyFindCarRental></WhyFindCarRental>
                 </div>
 
             </div>
 
-            <div className={`${sectionClass} sm:my-16 my-10 `}>
+            <div className={`${sectionClass} sm:my-16 my-5 `}>
                 <EventDecorRealExperience></EventDecorRealExperience>
             </div>
 
-            <div className={`${sectionClass} sm:my-16 my-10 `}>
-                <QuestionAns faqs={carRentalFAQs} limit={8} title={'Frequently Asked Questions About Car Rental'} en_Or_bn={'en'} ></QuestionAns>
+            <div className={`${sectionClass} sm:my-16 my-5 `}>
+                <QuestionAns faqs={carRentalFAQs} limit={10} title={'Frequently Asked Questions About Car Rental'} en_Or_bn={'en'} ></QuestionAns>
             </div>
 
 
-            <div className={`${sectionClass} sm:my-16 my-10 `}>
-                <QuestionAns faqs={carRentalFAQsBn} limit={8} title={'গাড়ি ভাড়া নিয়ে সাধারণ প্রশ্ন'} en_Or_bn={'en'} ></QuestionAns>
+            <div className={`${sectionClass} sm:my-16 my-5 `}>
+                <QuestionAns faqs={carRentalFAQsBn} limit={10} title={'গাড়ি ভাড়া নিয়ে সাধারণ প্রশ্ন'} en_Or_bn={'en'} ></QuestionAns>
             </div>
 
             <div className="bg-[#FFF1F6] sm:mt-16 mt-10 py-10 ">

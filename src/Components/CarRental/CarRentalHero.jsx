@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { FaArrowRight } from 'react-icons/fa6';
-import gari from '../../assets/web Images/CarRental/marcedezBand.jpg';
+import gari from '../../../public/images/car/car-rental-hero.webp';
 import Button from '../Shared/Button';
 
 const DEFAULT_DATA = {
@@ -89,7 +89,7 @@ export default function CarRentalHero({ data = {} }) {
                                 key={`${button.label}-${index}`}
                                 type="button"
                                 onClick={button.onClick}
-                                className={`rounded-xl px-5 py-3 text-xs font-semibold transition-all duration-300 sm:text-sm ${button.variant === 'primary'
+                                className={`rounded-xl px-5 py-3 w-full sm:w-fit text-xs font-semibold transition-all duration-300 sm:text-sm ${button.variant === 'primary'
                                         ? 'bg-[#E62E77] text-white shadow-sm'
                                         : 'border border-rose-300 bg-white text-[#E62E77]'
                                     }`}
