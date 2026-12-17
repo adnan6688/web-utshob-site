@@ -763,7 +763,7 @@ export default function PhotograpyPage() {
     return (
         <div id='photography-videography'>
 
-            <div className={`${sectionClass}`}>
+            <div className={`${sectionClass} my-10`}>
                 <CarRentalHero data={PHOTOGRAPHY_HERO_DATA}></CarRentalHero>
             </div>
 
