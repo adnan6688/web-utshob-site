@@ -24,7 +24,7 @@ export default function EventDecor() {
   const [selectedCategory] = useState('Event Decoration');
   const selectedData = serviceHeroData[selectedCategory];
   const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';
-  const spacedSectionClass = `${sectionClass} `;
+
 
   return (
     <div id='event-decoration' className=''>
@@ -59,7 +59,7 @@ export default function EventDecor() {
         <div className={`${sectionClass}  my-2 sm:my-5 `}>
           <EventDecorPackage></EventDecorPackage>
         </div>
-        <div className={`${sectionClass}  my-2 sm:my-5 `}>
+        <div className={`${sectionClass}   mb-4 `}>
           <EventCompare></EventCompare>
         </div>
       </div>
