@@ -65,41 +65,25 @@ const SERVICE_TO_ROUTE = {
 
 const EVENT_SERVICES = {
     "Event Decoration": [
-        { name: "Wedding Stage Decoration" },
-        { name: "Holud Stage Decoration" },
-        { name: "Birthday Decoration" },
-        { name: "Basor Ghor Decoration" },
-        { name: "Wedding Car Decoration" },
-        { name: "Photo Booth Rental" },
-        { name: "360 Photo Booth Rental" },
-        { name: "Wedding Gate Decoration" },
-        { name: "Wedding Walkway Decoration" },
-        { name: "Head Table Decoration" },
-        { name: "Mehendi Stage Decoration" },
-        { name: "Kunjo Decoration" },
+        {
+            name: "Wedding Stage Decoration", children: [
+                { name: "Wedding Stage Decoration" }
+            ]
+        },
     ],
 
     "Photography & Videography": [
-        { name: "Wedding Shoot" },
+        {
+            name: "Wedding Shoot", children: [
+                { name: "Wedding Shoot" }
+            ]
+        },
         {
             name: "Wedding Photography",
             children: [
                 { name: "Wedding Photography" },
             ],
         },
-        { name: "Wedding Videography" },
-        { name: "Wedding Photo & Video Package" },
-        { name: "Pre-Wedding Photography" },
-        { name: "Post-Wedding Shoot" },
-        { name: "Cinematic Wedding Film" },
-        { name: "Engagement Photography" },
-        { name: "Baby & Kids" },
-        { name: "Newborn Photoshoot" },
-        { name: "Kids Photoshoot" },
-        { name: "Product Photography" },
-        { name: "Birthday Photoshoot" },
-        { name: "Corporate Photography" },
-        { name: "Lifestyle Photography" },
     ],
 
     "Car Rental": [
@@ -109,7 +93,7 @@ const EVENT_SERVICES = {
                 { name: "Decorated Wedding Car" },
             ],
         },
-        { name: "Bus Rental", children: [{ name: "Noah Rental" } , {name : "Micro Bus Rental"}] },
+        { name: "Bus Rental", children: [{ name: "Noah Rental" }, { name: "Micro Bus Rental" }] },
     ],
 
     // "Palki, Rides & Bands": [
@@ -261,8 +245,8 @@ export default function Megamenu({
             onFocus={onHover}
             onClick={onClick}
             className={`group flex w-full items-center justify-between gap-2 rounded-lg border px-3 py-3 text-left text-[13px] font-semibold transition-all duration-200 ${active
-                    ? "border-[#E62E77] bg-[#FFF1F6] text-[#E62E77]"
-                    : "border-[#C7CAD1] bg-white text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                ? "border-[#E62E77] bg-[#FFF1F6] text-[#E62E77]"
+                : "border-[#C7CAD1] bg-white text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
                 }`}
         >
             <span>{service.name}</span>
@@ -343,8 +327,8 @@ export default function Megamenu({
                                         handleMobileCategory(category)
                                     }
                                     className={`flex items-center justify-between rounded-xl border px-3 py-3 text-left text-sm font-medium transition ${activeCategory === category
-                                            ? "border-[#E62E77] bg-[#FFF1F6] text-[#E62E77]"
-                                            : "border-[#E5E7EB] text-[#111318]"
+                                        ? "border-[#E62E77] bg-[#FFF1F6] text-[#E62E77]"
+                                        : "border-[#E5E7EB] text-[#111318]"
                                         }`}
                                 >
                                     {category}
@@ -437,8 +421,8 @@ export default function Megamenu({
                             handleCategoryHover(category)
                         }
                         className={`flex items-center justify-between gap-2 rounded-lg border p-3 text-left text-[12px] font-medium transition-all duration-200 ${activeCategory === category
-                                ? "border-[#E62E77] bg-[#E62E77] text-white shadow-sm"
-                                : "border-[#C7CAD1] bg-white text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                            ? "border-[#E62E77] bg-[#E62E77] text-white shadow-sm"
+                            : "border-[#C7CAD1] bg-white text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
                             }`}
                     >
                         <span>{category}</span>

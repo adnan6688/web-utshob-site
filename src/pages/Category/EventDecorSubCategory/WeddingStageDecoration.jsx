@@ -15,6 +15,7 @@ import Count from '../../../Components/Counter/Count';
 import WeddingStageRelativeService from '../../../Components/Event/WeddingStage/WeddingStageRelativeService';
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import Path from '../../../Components/Shared/Path';
+import WeddingDesignGallery from './WeddingDesignGallery';
 
 const weddingStageFAQs = [
     {
@@ -54,6 +55,42 @@ const weddingStageFAQsBn = [
     }
 ];
 
+
+
+
+const weddingDesigns = [
+    {
+        id: 1,
+        title: "Simple wedding stage",
+        image: "/images/wedding_stage/tow_chairdecor.webp",
+    },
+    {
+        id: 2,
+        title: "Floral wedding stage",
+        image: "/images/wedding_stage/floral_weddding.webp",
+    },
+    {
+        id: 3,
+        title: "Premium wedding stage",
+        image: "/images/wedding_stage/premium.webp",
+    },
+    {
+        id: 4,
+        title: "Indoor wedding stage",
+        image: "/images/wedding_stage/inddor.webp",
+    },
+    {
+        id: 5,
+        title: "Custom wedding stage",
+        image: "/images/wedding_stage/custome.webp",
+    },
+    {
+        id: 6,
+        title: "Selected real wedding stage",
+        image: "/images/wedding_stage/indoorpremium.webp",
+    },
+];
+
 export default function WeddingStageDecoration() {
     const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';
     return (
@@ -63,7 +100,7 @@ export default function WeddingStageDecoration() {
             <div className={`mx-auto w-full max-w-[1180px]`}>
                 <Path from={'Home'} to={' Event Decoration / Wedding Stage Decoration'} />
             </div>
-            <div id="" className={`${sectionClass} my-2 sm:my-10`}>
+            <div id="" className={`${sectionClass} my-2 sm:mt-2 sm:mb-7`}>
                 <StageHeroSection></StageHeroSection>
             </div>
 
@@ -77,8 +114,17 @@ export default function WeddingStageDecoration() {
             <div className={`${sectionClass} py-2 sm:py-10 `}>
                 <EventDecorChooseDesign></EventDecorChooseDesign>
             </div>
-            <div className={`${sectionClass}  sm:py-10 `}>
+            <div className={`${sectionClass}  sm:py-5 `}>
                 <WeddingStageOptions></WeddingStageOptions>
+            </div>
+
+            <div className={`${sectionClass}  sm:py-10 `}>
+                <WeddingDesignGallery
+                    title="Explore Selected Wedding Stage Designs"
+                    subtitle="Selected real Utshob work. Each image keeps a visible caption below the photo and can open in a larger preview."
+                    designs={weddingDesigns}
+                    accentColor="#E62E77"
+                />
             </div>
 
             <div className="bg-[#FFF1F6] my-3 sm:my-5">
