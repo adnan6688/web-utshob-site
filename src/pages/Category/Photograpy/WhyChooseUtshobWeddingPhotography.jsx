@@ -40,11 +40,11 @@ const WhyChooseUtshobWeddingPhotography = ({
 
                 {/* Header */}
                 <div className="mb-4">
-                    <h2 className="text-xl font-extrabold leading-tight tracking-tight text-[#171C24] sm:text-2xl lg:text-[26px]">
+                    <h2 className="text-xl font-extrabold leading-normal tracking-tight text-[#171C24] sm:text-2xl lg:text-[26px]">
                         {title}
                     </h2>
 
-                    <p className="mt-2 text-xs font-medium text-[#E62E77] sm:text-sm">
+                    <p className="mt-2 text-sm font-medium text-[#E62E77] sm:text-sm">
                         {subtitle}
                     </p>
                 </div>
@@ -60,11 +60,11 @@ const WhyChooseUtshobWeddingPhotography = ({
                             {/* Number + Title */}
                             <div className="flex items-start gap-2.5">
 
-                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-[10px] font-bold text-[#E62E77] transition-colors duration-200 group-hover:bg-[#E62E77] group-hover:text-white">
+                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-[12px] font-bold text-[#E62E77] transition-colors duration-200 group-hover:bg-[#E62E77] group-hover:text-white">
                                     {feature.number}
                                 </span>
 
-                                <h3 className="pt-0.5 text-xs font-bold leading-[17px] text-[#252932]">
+                                <h3 className="pt-0.5 text-sm font-bold leading-[17px] text-[#252932]">
                                     {feature.title}
                                 </h3>
                             </div>
@@ -81,11 +81,11 @@ const WhyChooseUtshobWeddingPhotography = ({
                 {/* Bottom Message */}
                 <div className="mt-3 rounded-2xl border border-[#EBD5DF] bg-white px-4 py-3.5 sm:px-5">
 
-                    <p className="text-xs font-medium text-[#303640] sm:text-sm">
+                    <p className="text-sm font-medium text-[#303640] sm:text-sm">
                         {messageTitle}
                     </p>
 
-                    <p className="mt-1 text-xs font-medium text-[#E62E77] sm:text-sm">
+                    <p className="mt-1 text-sm font-medium text-[#E62E77] sm:text-sm">
                         {messageSubtitle}
                     </p>
 

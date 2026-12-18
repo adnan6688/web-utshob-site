@@ -32,7 +32,7 @@ export default function ExploreOurMicroBus({ cards = DEFAULT_EXPLORE_CARDS }) {
             </h2>
 
             {/* Description */}
-            <p className="text-xs sm:text-sm text-gray-600 leading[145%] mb-6 max-w-3xl">
+            <p className="text-sm sm:text-sm text-gray-600 leading[145%] mb-6 max-w-3xl">
               {card.description}
             </p>
 
@@ -41,7 +41,7 @@ export default function ExploreOurMicroBus({ cards = DEFAULT_EXPLORE_CARDS }) {
               <button
                 type="button"
                 onClick={card.buttonAction}
-                className="bg-pink-600 hover:bg-pink-700 text-white font-medium text-xs sm:text-sm px-6 py-3 rounded-xl shadow-md transition-all duration-200"
+                className="bg-pink-600 hover:bg-pink-700 text-white font-medium text-sm sm:text-sm px-6 py-3 rounded-xl shadow-md transition-all duration-200"
               >
                 {card.buttonText}
               </button>

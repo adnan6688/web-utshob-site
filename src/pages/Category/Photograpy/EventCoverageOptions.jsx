@@ -64,7 +64,7 @@ export default function EventCoverageOptions({
 
         {/* Section Header */}
         <div className="mb-7 sm:mb-9">
-          <h2 className="text-xl font-bold leading-tight text-[#17191D] sm:text-2xl lg:text-[28px]">
+          <h2 className="text-xl font-bold leading-normal text-[#17191D] sm:text-2xl lg:text-[28px]">
             {title}
           </h2>
 

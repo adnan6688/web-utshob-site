@@ -41,7 +41,7 @@ export default function WeddingStageConsider() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                 </svg>
               </div>
-              <span className="text-xs font-medium text-[#111318]">{item}</span>
+              <span className="text-sm font-medium text-[#111318]">{item}</span>
             </div>
           ))}
         </div>

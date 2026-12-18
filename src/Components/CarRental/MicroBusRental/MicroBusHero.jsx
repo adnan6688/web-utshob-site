@@ -49,7 +49,7 @@ export default function MicroBusHero({
       {/* Hero Content */}
       <div className={`mb-8 text-left ${styles.header || ''}`}>
         <h1
-          className={`mb-4 text-2xl font-bold leading-tight tracking-normal text-[#111318] sm:text-3xl ${styles.title || ''}`}
+          className={`mb-4 text-2xl font-bold leading-normal tracking-normal text-[#111318] sm:text-3xl ${styles.title || ''}`}
         >
           {data.title}
         </h1>
@@ -67,7 +67,7 @@ export default function MicroBusHero({
           <button
             type="button"
             onClick={data.cta.onClick}
-            className={`rounded-xl bg-pink-600 px-6 py-3.5 text-xs font-semibold text-white shadow-md transition-colors duration-200 hover:bg-pink-700 sm:text-sm ${styles.button || ''}`}
+            className={`rounded-xl bg-pink-600 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-colors duration-200 hover:bg-pink-700 sm:text-sm ${styles.button || ''}`}
           >
             {data.cta.text}
           </button>
@@ -80,7 +80,7 @@ export default function MicroBusHero({
       >
         <div className="mb-3">
           <span
-            className={`inline-block rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-[10px] font-bold uppercase tracking-normal text-pink-600 sm:text-xs ${styles.badge || ''}`}
+            className={`inline-block rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-[12px] font-bold uppercase tracking-normal text-pink-600 sm:text-sm ${styles.badge || ''}`}
           >
             {data.asset.badge}
           </span>
@@ -93,7 +93,7 @@ export default function MicroBusHero({
         </h3>
 
         <p
-          className={`text-xs leading-5 text-[#5C6370] ${styles.disclaimer || ''}`}
+          className={`text-sm leading-5 text-[#5C6370] ${styles.disclaimer || ''}`}
         >
           {data.asset.disclaimer}
         </p>

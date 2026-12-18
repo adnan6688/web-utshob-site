@@ -19,7 +19,7 @@ const EventAppIntro = ({
 
                 {/* Header */}
                 <div className="mb-5">
-                    <span className="mb-2 inline-block text-[10px] font-bold uppercase tracking-wider text-[#E62E77]">
+                    <span className="mb-2 inline-block text-[12px] font-bold uppercase tracking-wider text-[#E62E77]">
                         UTSHOB.XYZ
                     </span>
 
@@ -54,7 +54,7 @@ const EventAppIntro = ({
                         <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2">
                             {steps.map((step, index) => (
                                 <React.Fragment key={step}>
-                                    <span className="text-xs font-semibold text-[#E62E77] sm:text-sm">
+                                    <span className="text-sm font-semibold text-[#E62E77] sm:text-sm">
                                         {step}
                                     </span>
 

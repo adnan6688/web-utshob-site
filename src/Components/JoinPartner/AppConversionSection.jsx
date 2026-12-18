@@ -46,7 +46,7 @@ export const AppConversionSection = ({
                 onClick={() =>
                   window.open(button1Url || appDownloadUrl, '_blank', 'noopener,noreferrer')
                 }
-                className={`flex  min-w-0 items-center justify-center  rounded-[10px] px-2 py-2 text-sm font-semibold text-white shadow-sm  sm:text-xs md:px-4 md:text-base ${app === 'partner'
+                className={`flex  min-w-0 items-center justify-center  rounded-[10px] px-2 py-2 text-sm font-semibold text-white shadow-sm  sm:text-sm md:px-4 md:text-base ${app === 'partner'
                   ? 'bg-[#367A70] w-full gap-x-1 hover:bg-[#2D685F]'
                   : 'bg-[#E62E77] gap-x-3 w-full sm:w-auto hover:bg-[#D0235B]'
                   }`}
@@ -60,7 +60,7 @@ export const AppConversionSection = ({
                   target="_blank"
                   rel="noopener noreferrer"
                   href={button2Url || requestHomeUrl}
-                  className="flex w-full min-w-0 items-center justify-center gap-1 rounded-[10px] border border-[#367A70] bg-white px-2 py-2 text-center text-sm sm:text-xs font-semibold text-[#367A70] shadow-sm md:px-4 md:text-base"
+                  className="flex w-full min-w-0 items-center justify-center gap-1 rounded-[10px] border border-[#367A70] bg-white px-2 py-2 text-center text-sm sm:text-sm font-semibold text-[#367A70] shadow-sm md:px-4 md:text-base"
                 >
                   {app === 'partner' && (
                     <img

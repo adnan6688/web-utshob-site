@@ -19,7 +19,7 @@ const HowitWorks = () => {
             </h2>
 
             {/* Subtitle / Flow Text */}
-            <p className="text-slate-500 text-xs md:text-sm mb-8 flex flex-wrap items-center gap-1.5 leading-relaxed font-normal">
+            <p className="text-slate-500 text-sm md:text-sm mb-8 flex flex-wrap items-center gap-1.5 leading-relaxed font-normal">
                 <span>Define Car + Decoration + Timing</span>
                 <BsArrowRight size={14} className="text-slate-400 shrink-0" />
 
@@ -42,7 +42,7 @@ const HowitWorks = () => {
                         key={index}
                         className="bg-white px-5 py-4 rounded-2xl  border border-slate-100 flex-1 min-w-[160px] max-w-[210px] text-left flex items-center min-h-[72px]"
                     >
-                        <span className="text-xs md:text-sm font-semibold text-slate-800 leading-tight">
+                        <span className="text-sm md:text-sm font-semibold text-slate-800 leading-normal">
                             {step}
                         </span>
                     </div>

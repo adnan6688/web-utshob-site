@@ -93,7 +93,7 @@ const EventDecoratorConsider = ({
 
                 {/* Footer Note */}
                 {footerNote && (
-                    <p className="text-[#59606C] text-xs sm:text-sm">
+                    <p className="text-[#59606C] text-sm sm:text-sm">
                         {footerNote}
                     </p>
                 )}

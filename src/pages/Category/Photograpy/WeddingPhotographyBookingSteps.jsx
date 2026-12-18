@@ -54,7 +54,7 @@ const WeddingPhotographyBookingSteps = ({
                     </h2>
 
                     {badge && (
-                        <span className="w-fit shrink-0 rounded-full bg-white px-4 py-2 text-center text-[10px] font-medium leading-tight text-[#E62E77] shadow-sm">
+                        <span className="w-fit shrink-0 rounded-full bg-white px-4 py-2 text-center text-[12px] font-medium leading-normal text-[#E62E77] shadow-sm">
                             {badge}
                         </span>
                     )}
@@ -71,7 +71,7 @@ const WeddingPhotographyBookingSteps = ({
                             {/* Step Heading */}
                             <div className="mb-2 flex items-start gap-2.5">
 
-                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-xs font-bold text-[#E62E77] transition-colors duration-200 group-hover:bg-[#E62E77] group-hover:text-white">
+                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-sm font-bold text-[#E62E77] transition-colors duration-200 group-hover:bg-[#E62E77] group-hover:text-white">
                                     {index + 1}
                                 </span>
 

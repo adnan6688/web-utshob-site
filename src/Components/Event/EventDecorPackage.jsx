@@ -24,7 +24,7 @@ const EventDecorPackage = () => {
                     <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB]  flex flex-col justify-between sm:min-h-[360px]">
                         <div>
                             <div className="flex items-center gap-4 mb-6">
-                                <span className="w-9 h-9 bg-[#FFF1F6] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-xs">
+                                <span className="w-9 h-9 bg-[#FFF1F6] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-sm">
                                     01
                                 </span>
                                 <h3 className="text-xl font-bold text-[#111318]">
@@ -41,7 +41,7 @@ const EventDecorPackage = () => {
                                 </p>
 
                                 {/* Gray Tag Box */}
-                                <p className="bg-[#F5F6F8] rounded-xl p-4 text-xs text-[#59606C]">
+                                <p className="bg-[#F5F6F8] rounded-xl p-4 text-sm text-[#59606C]">
                                     Stage · Birthday · Car decoration
                                 </p>
                             </div>
@@ -54,7 +54,7 @@ const EventDecorPackage = () => {
                     <div className="bg-[#FFF0F5] rounded-2xl p-8 border border-pink-100 flex flex-col justify-between sm:min-h-[360px]">
                         <div>
                             <div className="flex items-center gap-4 mb-6">
-                                <span className="w-9 h-9 bg-[#E62E77] text-white rounded-full flex items-center justify-center font-bold text-xs">
+                                <span className="w-9 h-9 bg-[#E62E77] text-white rounded-full flex items-center justify-center font-bold text-sm">
                                     02
                                 </span>
                                 <h3 className="text-xl font-bold text-[#111318]">
@@ -74,7 +74,7 @@ const EventDecorPackage = () => {
                                 </p>
 
                                 {/* White Formula Box with Pink Text */}
-                                <p className="bg-white rounded-xl p-3 text-xs font-semibold text-[#E62E77] leading[145%] flex flex-wrap items-center gap-x-2 gap-y-2">
+                                <p className="bg-white rounded-xl p-3 text-sm font-semibold text-[#E62E77] leading[145%] flex flex-wrap items-center gap-x-2 gap-y-2">
                                     <span>Wedding Stage</span>
                                     <FaPlus className="shrink-0 text-[9px]" />
 
@@ -99,7 +99,7 @@ const EventDecorPackage = () => {
                     <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB] s flex flex-col justify-between sm:min-h-[360px]">
                         <div>
                             <div className="flex items-center gap-4 mb-6">
-                                <span className="w-9 h-9 bg-[#FFF0F5] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-xs">
+                                <span className="w-9 h-9 bg-[#FFF0F5] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-sm">
                                     03
                                 </span>
                                 <h3 className="text-xl font-bold text-[#111318] leading-snug">
@@ -111,7 +111,7 @@ const EventDecorPackage = () => {
                                 <p>
                                     If your event includes several programs, you can create separate requirements for each date.
                                 </p>
-                                <p className="text-xs text-[#59606C]">
+                                <p className="text-sm text-[#59606C]">
                                     For example:
                                 </p>
                                 <p>

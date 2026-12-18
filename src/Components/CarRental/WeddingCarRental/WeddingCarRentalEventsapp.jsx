@@ -18,7 +18,7 @@ export default function WeddingCarRentalEventsapp() {
                     <div>
                         {/* Top Tag */}
                         <div className="mb-2">
-                            <span className="inline-block bg-pink-50 text-pink-600 text-[10px] font-bold tracking-normal uppercase px-3 py-1 rounded-full border border-pink-100">
+                            <span className="inline-block bg-pink-50 text-pink-600 text-[12px] font-bold tracking-normal uppercase px-3 py-1 rounded-full border border-pink-100">
                                 UTSHOB.XYZ
                             </span>
                         </div>
@@ -35,7 +35,7 @@ export default function WeddingCarRentalEventsapp() {
                         <p className="text-sm sm:text-base  text-[#5E6878] mb-2">
                             Wedding transportation is rarely just one car.
                         </p>
-                        <p className="text-xs sm:text-sm text-[#5E6878] leading[145%] mb-2">
+                        <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mb-2">
                             Relevant partners can bid against the requirement and propose vehicles they can actually provide.
                         </p>
                     </div>
@@ -69,7 +69,7 @@ export default function WeddingCarRentalEventsapp() {
                         </h2>
 
                         {/* Subtext Flow */}
-                        <p className="text-xs sm:text-sm text-[#5E6878] leading[145%] mb-8">
+                        <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mb-8">
                             Define Your Wedding Transport Requirement → Relevant Partners Bid → Compare → Book
                         </p>
                     </div>
@@ -81,10 +81,10 @@ export default function WeddingCarRentalEventsapp() {
                                 key={step.number}
                                 className="bg-[#FFF1F6] rounded-2xl p-4 flex flex-col justify-between min-h-[96px] border border-pink-100/50"
                             >
-                                <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white text-[10px] font-semibold text-pink-600 mb-2">
+                                <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white text-[12px] font-semibold text-pink-600 mb-2">
                                     {step.number}
                                 </span>
-                                <span className="text-xs font-semibold text-[#111318] leading-[145%] ">
+                                <span className="text-sm font-semibold text-[#111318] leading-[145%] ">
                                     {step.title}
                                 </span>
                             </div>

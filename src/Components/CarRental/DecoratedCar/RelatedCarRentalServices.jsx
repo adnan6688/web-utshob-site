@@ -16,7 +16,7 @@ const RelatedCarRentalServices = () => {
             </h2>
 
             {/* Subtitle / Inline Links */}
-            <p className="text-slate-500 text-xs md:text-sm mb-8 leading-relaxed">
+            <p className="text-slate-500 text-sm md:text-sm mb-8 leading-relaxed">
                 Wedding Car Rental · Noah Car Rental · Micro Bus Rental
             </p>
 
@@ -32,7 +32,7 @@ const RelatedCarRentalServices = () => {
                         </h3>
                         <a
                             href={service.link}
-                            className="text-xs font-semibold text-pink-500 flex items-center gap-1 group-hover:gap-1.5 transition-all"
+                            className="text-sm font-semibold text-pink-500 flex items-center gap-1 group-hover:gap-1.5 transition-all"
                         >
                             Explore
                             <BsArrowRight size={14} />

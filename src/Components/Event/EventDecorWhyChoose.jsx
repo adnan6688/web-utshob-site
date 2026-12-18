@@ -57,7 +57,7 @@ const EventDecorWhyChoose = ({
               <h3 className="text-[15px] font-bold text-[#111318] mb-3 leading-[22px] tracking-normal">
                 {card.title}
               </h3>
-              <p className="text-[#59606C] text-[12px] leading-[18px]">
+              <p className="text-[#59606C] text-[14px] leading-[23px]">
                 {card.description}
               </p>
             </div>

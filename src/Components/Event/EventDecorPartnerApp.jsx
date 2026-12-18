@@ -16,7 +16,7 @@ const EventDecorPartnerApp = () => {
                     <div className="w-full md:w-[70%] flex flex-col items-start justify-center gap-4 lg:gap-5">
 
                         {/* Tag */}
-                        <span className="text-[10px] sm:text-xs font-bold uppercase tracking-normal text-[#E62E77]">
+                        <span className="text-[12px] sm:text-sm font-bold uppercase tracking-normal text-[#E62E77]">
                             FOR SERVICE PROVIDERS
                         </span>
 

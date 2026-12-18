@@ -28,7 +28,7 @@ const GroomCarDecoratioins = () => {
       key={index}
       className="bg-white px-5 py-4 rounded-xl border border-slate-100 text-center flex items-center justify-center min-h-[70px]"
     >
-      <span className="text-xs md:text-sm font-semibold text-slate-700 leading-snug">
+      <span className="text-sm md:text-sm font-semibold text-slate-700 leading-snug">
         {item}
       </span>
     </div>

@@ -99,7 +99,7 @@ export default function CarRentalEventApp({ data = {} }) {
                         {/* Request Flow Card */}
                         <div className="w-full min-h-[198px] rounded-[15px] border border-[#E2E5E9] bg-white px-5 sm:px-[21px] py-5 shadow-[0_4px_20px_rgba(17,19,24,0.04)]">
 
-                            <p className="text-[10px] font-bold text-[#F02678] mb-6">
+                            <p className="text-[12px] font-bold text-[#F02678] mb-6">
                                 {requestFlowTitle}
                             </p>
 
@@ -122,7 +122,7 @@ export default function CarRentalEventApp({ data = {} }) {
                                             {step.highlight ? (
                                                 <p className="flex flex-wrap items-center gap-x-1 text-[12px] font-semibold leading-[1.4] text-[#171B20]">
                                                     {step.title}
-                                                    <FaArrowRight className="text-[10px]" />
+                                                    <FaArrowRight className="text-[12px]" />
                                                     <span className="w-full">
                                                         {step.subtitle}
                                                     </span>
@@ -150,7 +150,7 @@ export default function CarRentalEventApp({ data = {} }) {
                         {/* Compare Card */}
                         <div className="w-full rounded-[15px] border border-[#E2E5E9] bg-white px-5 sm:px-[21px] py-5 shadow-[0_4px_20px_rgba(17,19,24,0.04)]">
 
-                            <p className="text-[10px] font-bold text-[#F02678] mb-3">
+                            <p className="text-[12px] font-bold text-[#F02678] mb-3">
                                 {compareTitle}
                             </p>
 

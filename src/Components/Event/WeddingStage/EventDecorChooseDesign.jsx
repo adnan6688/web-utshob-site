@@ -11,10 +11,10 @@ const EventDecorChooseDesign = () => {
           Choose a Design or Upload Your Own
         </h2>
         <div className="flex flex-col items-center sm:flex-row  sm:items-start sm:gap-2 mt-2">
-          <span className="bg-[#FFF1F6] text-[#E91E63] text-[10px] sm:text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-normal">
+          <span className="bg-[#FFF1F6] text-[#E91E63] text-[12px] sm:text-sm font-semibold px-2.5 py-1 rounded-full uppercase tracking-normal">
             IN THE UTSHOB APP
           </span>
-          <span className="text-[10px] sm:text-[13px] text-[#667085] leading-[19px]">
+          <span className="text-[12px] sm:text-[13px] text-[#667085] leading-[19px]">
             These are two ways to define the design before providers bid.
           </span>
         </div>
@@ -69,7 +69,7 @@ const EventDecorChooseDesign = () => {
 
               {/* Tag overlay */}
               <div className="mt-3">
-                <span className="inline-block bg-white border border-pink-200 text-[#E91E63] text-xs font-semibold px-3 py-1 rounded-full shadow-sm">
+                <span className="inline-block bg-white border border-pink-200 text-[#E91E63] text-sm font-semibold px-3 py-1 rounded-full shadow-sm">
                   Design collection in app
                 </span>
               </div>
@@ -96,7 +96,7 @@ const EventDecorChooseDesign = () => {
               <p className="text-sm font-semibold text-[#111318] mb-2">
                 Your reference image
               </p>
-              <span className="inline-block bg-white border border-pink-200 text-[#E91E63] text-xs  px-3 py-1 rounded-full  uppercase tracking-normal">
+              <span className="inline-block bg-white border border-pink-200 text-[#E91E63] text-sm  px-3 py-1 rounded-full  uppercase tracking-normal">
                 UPLOAD IN UTSHOB APP
               </span>
             </div>
@@ -118,7 +118,7 @@ const EventDecorChooseDesign = () => {
 
       {/* Bottom Footer Note */}
       <div className="mt-6 bg-slate-100/70 rounded-xl p-4 text-center">
-        <p className="text-xs sm:text-sm  leading-[21px] text-[#111318]">
+        <p className="text-sm sm:text-sm  leading-[21px] text-[#111318]">
           Relevant providers can review the same design and requirement before submitting their bids.
         </p>
       </div>

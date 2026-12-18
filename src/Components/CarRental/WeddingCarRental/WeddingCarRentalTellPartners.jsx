@@ -26,7 +26,7 @@ export default function WeddingCarRentalTellPartners() {
         <p className="text-[#5E6878] text-sm sm:text-base leading-[145%] mb-2">
           Wedding transportation is rarely just one car.
         </p>
-        <p className="text-[#5E6878] text-xs sm:text-base">
+        <p className="text-[#5E6878] text-sm sm:text-base">
           Depending on your plan, specify:
         </p>
       </div>
@@ -42,7 +42,7 @@ export default function WeddingCarRentalTellPartners() {
             <span className="w-2 h-2 rounded-full bg-pink-600 shrink-0" />
             
             {/* Requirement Text */}
-            <span className="text-xs sm:text-sm font-semibold text-[#111318] leading-snug">
+            <span className="text-sm sm:text-sm font-semibold text-[#111318] leading-snug">
               {item}
             </span>
           </div>
@@ -51,7 +51,7 @@ export default function WeddingCarRentalTellPartners() {
 
       {/* Bottom Highlight Box */}
       <div className="bg-[#FFF1F6] rounded-2xl p-5 text-left">
-        <p className="text-xs sm:text-[18px] font-semibold text-[#111318]">
+        <p className="text-sm sm:text-[18px] font-semibold text-[#111318]">
           Each program can have a different vehicle, date, route and timing.
         </p>
       </div>

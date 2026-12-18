@@ -18,7 +18,7 @@ export default function CarRentalExploreOptions() {
     <section className="w-full   bg-white text-[#111318]">
       {/* Header Section */}
       <div className="mb-8 text-left">
-        <span className="text-xs tracking-normalr uppercase font-semibold text-pink-600 block mb-2">
+        <span className="text-sm tracking-normalr uppercase font-semibold text-pink-600 block mb-2">
           VEHICLE OPTIONS & PROOF
         </span>
         <h2 className="text-xl sm:text-4xl font-bold text-[#111318] mb-3 tracking-normal">
@@ -59,19 +59,19 @@ export default function CarRentalExploreOptions() {
                 <ImageIcon className="w-4 h-4" />
               </div>
               <div>
-                <h3 className="text-[10px] font-bold tracking-normalr text-pink-600 uppercase block">
+                <h3 className="text-[12px] font-bold tracking-normalr text-pink-600 uppercase block">
                   WEBSITE IMAGE RULE
                 </h3>
-                <h3 className="text-base font-bold text-[#111318] leading-tight">
+                <h3 className="text-base font-bold text-[#111318] leading-normal">
                   Representative on the Website
                 </h3>
               </div>
             </div>
-            <p className="text-xs sm:text-sm text-[#5E6878] leading[145%] mb-6">
+            <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mb-6">
               A category image must not be presented as "this exact car is available" unless it is the actual vehicle proposed for that requirement.
             </p>
           </div>
-          <p className="text-xs font-bold text-[#111318]">
+          <p className="text-sm font-bold text-[#111318]">
             Shows vehicle type · Does not promise exact availability
           </p>
         </div>
@@ -84,26 +84,26 @@ export default function CarRentalExploreOptions() {
                 <ShieldCheck className="w-4 h-4" />
               </div>
               <div>
-                <span className="text-[10px] font-bold tracking-normalr text-pink-600 uppercase block">
+                <span className="text-[12px] font-bold tracking-normalr text-pink-600 uppercase block">
                   PARTNER BID PROOF
                 </span>
-                <h3 className="text-base font-bold text-[#111318] leading-tight">
+                <h3 className="text-base font-bold text-[#111318] leading-normal">
                   Review the Actual Proposed Vehicle
                 </h3>
               </div>
             </div>
-            <p className="text-xs sm:text-sm text-[#5E6878] leading[145%] mb-6">
+            <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mb-6">
               Before confirming, review the actual vehicle proposed by the partner in the Utshob app.
             </p>
           </div>
-          <p className="text-xs font-bold text-[#111318]">
+          <p className="text-sm font-bold text-[#111318]">
             Actual vehicle · Model · Exterior/interior photos · Capacity · Quotation
           </p>
         </div>
       </div>
 
       {/* Subtext Notice */}
-      <p className="text-xs sm:text-sm font-semibold text-[#111318] mb-8">
+      <p className="text-sm sm:text-sm font-semibold text-[#111318] mb-8">
         Images explain the category. The partner's actual proposal is the decision proof.
       </p>
 
@@ -111,7 +111,7 @@ export default function CarRentalExploreOptions() {
       <div>
         <button
           type="button"
-          className="bg-pink-600 hover:bg-pink-700 text-white font-medium text-xs sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
+          className="bg-pink-600 hover:bg-pink-700 text-white font-medium text-sm sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
         >
           Find Available Car Options in the App
         </button>

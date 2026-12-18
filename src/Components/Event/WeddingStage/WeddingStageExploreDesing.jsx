@@ -75,7 +75,7 @@ export default function WeddingStageExploreDesing() {
                 </h3>
                 <a
                   href="#view-larger"
-                  className="text-xs text-[#E62E77] font-medium hover:underline self-start"
+                  className="text-sm text-[#E62E77] font-medium hover:underline self-start"
                 >
                   View larger
                 </a>

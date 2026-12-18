@@ -136,7 +136,7 @@ export default function EventDecorationHowWork({
                   <span>{item}</span>
 
                   {index < workFlow.length - 1 && (
-                    <FaArrowRight className="shrink-0 text-xs" />
+                    <FaArrowRight className="shrink-0 text-sm" />
                   )}
                 </React.Fragment>
               ))}
@@ -181,7 +181,7 @@ export default function EventDecorationHowWork({
 
                 {/* Optional Tags */}
                 {Array.isArray(step.tags) && step.tags.length > 0 && (
-                  <div className="mt-3 flex flex-wrap items-center gap-x-1 gap-y-2 text-xs font-medium text-[#5E6878]">
+                  <div className="mt-3 flex flex-wrap items-center gap-x-1 gap-y-2 text-sm font-medium text-[#5E6878]">
                     {step.tags.map((tag, tagIndex) => (
                       <React.Fragment key={tagIndex}>
                         <span>{tag}</span>

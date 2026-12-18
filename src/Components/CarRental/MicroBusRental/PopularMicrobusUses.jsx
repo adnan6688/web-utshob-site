@@ -55,7 +55,7 @@ export default function PopularMicrobusUses({
               >
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gray-900" />
 
-                <span className="text-xs font-medium text-[#5C6370] sm:text-sm">
+                <span className="text-sm font-medium text-[#5C6370] sm:text-sm">
                   {item}
                 </span>
               </li>

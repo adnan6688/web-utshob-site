@@ -74,7 +74,7 @@ const MultipleWeddingPrograms = ({
                             </h3>
 
                             {/* Description */}
-                            <p className="mt-1.5 text-xs leading-5 text-[#747D87]">
+                            <p className="mt-1.5 text-sm leading-5 text-[#747D87]">
                                 {card.description}
                             </p>
 
@@ -84,7 +84,7 @@ const MultipleWeddingPrograms = ({
                                     {card.services.map((service, serviceIndex) => (
                                         <span
                                             key={`${service}-${serviceIndex}`}
-                                            className="flex min-h-[27px] items-center justify-center rounded-full border border-[#E1E6EA] bg-white px-2 py-1 text-center text-[10px] font-medium text-[#303640]"
+                                            className="flex min-h-[27px] items-center justify-center rounded-full border border-[#E1E6EA] bg-white px-2 py-1 text-center text-[12px] font-medium text-[#303640]"
                                         >
                                             {service}
                                         </span>
@@ -103,7 +103,7 @@ const MultipleWeddingPrograms = ({
                         {bottomTitle}
                     </h3>
 
-                    <p className="mt-1 text-xs leading-5 text-[#858B94]">
+                    <p className="mt-1 text-sm leading-5 text-[#858B94]">
                         {bottomDescription}
                     </p>
 

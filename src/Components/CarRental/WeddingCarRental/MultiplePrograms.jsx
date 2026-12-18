@@ -39,7 +39,7 @@ export default function MultiplePrograms() {
           <p className="text-sm sm:text-base text-[#5E6878] mb-2">
             Your Holud, Wedding and Reception do not have to use the same transportation plan.
           </p>
-          <p className="text-xs sm:text-base text-[#5E6878]">
+          <p className="text-sm sm:text-base text-[#5E6878]">
             For example:
           </p>
         </div>
@@ -55,7 +55,7 @@ export default function MultiplePrograms() {
                 {/* Number Badge */}
                 <div className="mb-4">
                   <span
-                    className={`inline-block ${program.badgeBg} ${program.badgeText} text-[10px] font-bold tracking-normal px-2.5 py-1 rounded-full`}
+                    className={`inline-block ${program.badgeBg} ${program.badgeText} text-[12px] font-bold tracking-normal px-2.5 py-1 rounded-full`}
                   >
                     {program.number}
                   </span>
@@ -67,7 +67,7 @@ export default function MultiplePrograms() {
                 </h3>
 
                 {/* Subtitle / Details */}
-                <p className="text-xs sm:text-sm text-[#5E6878] leading[145%]">
+                <p className="text-sm sm:text-sm text-[#5E6878] leading[145%]">
                   {program.subtitle}
                 </p>
               </div>
@@ -77,7 +77,7 @@ export default function MultiplePrograms() {
 
         {/* Bottom Note */}
         <div>
-          <p className="text-xs sm:text-base font-semibold text-[#111318]">
+          <p className="text-sm sm:text-base font-semibold text-[#111318]">
             Each requirement can be structured according to the actual program.
           </p>
         </div>

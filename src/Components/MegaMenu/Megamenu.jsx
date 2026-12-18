@@ -403,7 +403,7 @@ export default function Megamenu({
             {/* LEVEL 1: CATEGORY */}
             <div className="flex flex-col gap-y-2 border-r border-[#E2E6EB] bg-[#F3F4F6] p-5">
 
-                <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-[#E62E77]">
+                <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-[#E62E77]">
                     Event Services
                 </h3>
 
@@ -442,7 +442,7 @@ export default function Megamenu({
                         {activeCategory}
                     </h3>
 
-                    <p className="mt-1 text-xs text-[#59606C]">
+                    <p className="mt-1 text-sm text-[#59606C]">
                         Explore {activeCategory.toLowerCase()} services.
                     </p>
 
@@ -480,7 +480,7 @@ export default function Megamenu({
                         {activeService?.name || "Child Services"}
                     </h3>
 
-                    <p className="mt-1 text-xs text-[#59606C]">
+                    <p className="mt-1 text-sm text-[#59606C]">
                         {childServices.length > 0
                             ? "Explore available child services."
                             : "No child services available."}
@@ -515,7 +515,7 @@ export default function Megamenu({
                     </div>
                 ) : (
                     <div className="flex min-h-[150px] items-center justify-center rounded-xl border border-dashed border-[#E5E7EB] bg-[#FAFAFA] p-4 text-center">
-                        <p className="text-xs text-[#9CA3AF]">
+                        <p className="text-sm text-[#9CA3AF]">
                             Hover over a service with child services to explore more.
                         </p>
                     </div>

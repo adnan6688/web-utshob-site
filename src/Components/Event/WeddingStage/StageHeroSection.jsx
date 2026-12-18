@@ -40,7 +40,7 @@ const StageHeroSection = ({
                     {/* Top Content */}
                     <div className="space-y-3 sm:space-y-4">
 
-                        <h1 className="text-xl font-bold leading-tight tracking-normal text-[#111318] sm:text-2xl md:text-3xl">
+                        <h1 className="text-xl font-bold leading-normal tracking-normal text-[#111318] sm:text-2xl md:text-3xl">
                             {title}
                         </h1>
 
@@ -71,14 +71,14 @@ const StageHeroSection = ({
                                                 />
                                             )}
 
-                                            <span className="whitespace-nowrap text-[11px] font-medium text-[#5E6878] sm:text-xs">
+                                            <span className="whitespace-nowrap text-[11px] font-medium text-[#5E6878] sm:text-sm">
                                                 {step.label}
                                             </span>
                                         </div>
 
                                         {index < steps.length - 1 && (
                                             <FaArrowRight
-                                                className="hidden shrink-0 text-[10px] text-[#E62E77] sm:block"
+                                                className="hidden shrink-0 text-[12px] text-[#E62E77] sm:block"
                                                 aria-hidden="true"
                                             />
                                         )}
@@ -136,7 +136,7 @@ const StageHeroSection = ({
                                 Best real Utshob wedding stage decoration
                             </h3>
 
-                            <p className="mt-1 text-xs font-light text-pink-100">
+                            <p className="mt-1 text-sm font-light text-pink-100">
                                 Hero · real verified work
                             </p>
                         </div>

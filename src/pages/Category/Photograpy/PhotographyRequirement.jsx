@@ -92,7 +92,7 @@ export default function PhotographyRequirement({
 
                 {/* Header */}
                 <div className="mb-5">
-                    <h2 className="flex flex-wrap items-center gap-2 text-xl font-bold leading-tight text-[#191919] sm:text-2xl lg:text-[30px]">
+                    <h2 className="flex flex-wrap items-center gap-2 text-[18px] font-bold leading-normal text-[#191919] sm:text-2xl lg:text-[30px]">
                         <span>Explore the Service</span>
 
                         <FaArrowRight className="shrink-0 text-sm font-semibold text-black" />
@@ -104,7 +104,7 @@ export default function PhotographyRequirement({
                         <span>Relevant Providers Bid</span>
                     </h2>
 
-                    <p className="mt-2 text-xs leading-relaxed text-[#59606C] sm:text-[15px]">
+                    <p className="mt-2 text-sm leading-relaxed text-[#59606C] sm:text-[15px]">
                         Start with the service, define the actual scope, then let relevant
                         providers quote against the same requirement.
                     </p>
@@ -127,7 +127,7 @@ export default function PhotographyRequirement({
                             >
                                 <div className="mb-2 flex items-center gap-2">
                                     <span
-                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ${isActive
+                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[12px] font-bold ${isActive
                                             ? "bg-white text-[#e62e77]"
                                             : "bg-[#e62e77] text-white"
                                             }`}
@@ -141,14 +141,14 @@ export default function PhotographyRequirement({
                                 </div>
 
                                 <p
-                                    className={`text-[11px] leading-relaxed sm:text-xs ${isActive ? "text-white/90" : "text-gray-500"
+                                    className={`text-[11px] leading-relaxed sm:text-sm ${isActive ? "text-white/90" : "text-gray-500"
                                         }`}
                                 >
                                     {step.description}
                                 </p>
 
                                 <div
-                                    className={`mt-3 rounded-md px-2 py-1.5 text-[9px] leading-relaxed sm:text-[10px] ${isActive
+                                    className={`mt-3 rounded-md px-2 py-1.5 text-[9px] leading-relaxed sm:text-[12px] ${isActive
                                         ? "bg-white/15 text-white"
                                         : "bg-[#f8f8f8] text-gray-500"
                                         }`}
@@ -171,11 +171,11 @@ export default function PhotographyRequirement({
                                     Tell Providers Exactly What You Need
                                 </p>
 
-                                <h3 className="max-w-md text-xl font-bold leading-tight text-[#202020] sm:text-2xl">
+                                <h3 className="max-w-md text-xl font-bold leading-normal text-[#202020] sm:text-2xl">
                                     Define Your Photography or Videography Requirement
                                 </h3>
 
-                                <p className="mt-3 text-xs leading-[1.8] text-gray-500 sm:text-[13px]">
+                                <p className="mt-3 text-sm leading-[1.8] text-gray-500 sm:text-[13px]">
                                     Photography and videography requirements are rarely
                                     identical. A two-hour birthday shoot, a full wedding
                                     program, a newborn session and a commercial product
@@ -185,13 +185,13 @@ export default function PhotographyRequirement({
                                     requirement.
                                 </p>
 
-                                <p className="mt-4 text-xs font-semibold text-[#333333]">
+                                <p className="mt-4 text-sm font-semibold text-[#333333]">
                                     Depending on the service, you can specify:
                                 </p>
                             </div>
 
                             <div className="mt-5 rounded-lg border border-[#e9e9e9] bg-[#fcfcfc] p-3">
-                                <p className="text-[10px] font-semibold leading-relaxed text-gray-600">
+                                <p className="text-[12px] font-semibold leading-relaxed text-gray-600">
                                     The clearer your requirement, the easier it becomes to
                                     compare different quotations against the same scope.
                                 </p>
@@ -212,7 +212,7 @@ export default function PhotographyRequirement({
                                         {item.title}
                                     </h4>
 
-                                    <p className="mt-2 text-[10px] leading-[1.7] text-gray-500 sm:text-[11px]">
+                                    <p className="mt-2 text-[12px] leading-[1.7] text-gray-500 sm:text-[13px]">
                                         {item.description}
                                     </p>
                                 </div>
@@ -226,7 +226,7 @@ export default function PhotographyRequirement({
                     <button
                         type="button"
                         onClick={handleGetQuotations}
-                        className="inline-flex w-full  items-center justify-center rounded-lg bg-[#e62e77] px-6 py-3 text-xs font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#cc1762]  gap-x-3 hover:shadow-md active:scale-[0.98] sm:w-auto"
+                        className="inline-flex w-full  items-center justify-center rounded-lg bg-[#e62e77] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#cc1762]  gap-x-3 hover:shadow-md active:scale-[0.98] sm:w-auto"
                     >
                         Get Quotations in the App
                         <FaArrowRight className="shrink-0 text-sm font-semibold text-white" />
