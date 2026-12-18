@@ -11,6 +11,7 @@ import {
 
 import { FaArrowRight } from 'react-icons/fa6';
 import Button from '../../Shared/Button';
+import weddingStageDecoration from '../../../../public/images/weddingPhoto/weddingStageDecoration.webp'
 
 const StageHeroSection = ({
     title = 'Wedding Stage Decoration',
@@ -26,7 +27,7 @@ const StageHeroSection = ({
         { label: 'Book', icon: CalendarCheck },
     ],
 
-    imageUrl = 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
+    imageUrl = weddingStageDecoration,
 
     imageAlt = 'Elegant wedding stage decoration setup with floral arrangements and decorative lighting in Dhaka',
 }) => {
