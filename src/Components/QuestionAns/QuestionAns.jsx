@@ -33,7 +33,7 @@ const QuestionAns = ({
                         return (
                             <div
                                 key={`${item.q}-${index}`}
-                                className={`relative p-4 rounded-[14px] ${en_Or_bn === 'bn' ? 'bg-[#FFFFFF]' : 'border border-[#D6E5E2]'
+                                className={`relative p-4 ${isOpen && 'border border-[#F4B4CC]'} rounded-[14px] ${en_Or_bn === 'bn' ? 'bg-[#FFFFFF]' : 'border border-[#D6E5E2]'
                                     } ${bg === 'white' ? 'bg-white' : ''}`}
                             >
                                 <button
