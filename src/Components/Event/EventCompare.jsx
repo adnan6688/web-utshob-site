@@ -32,7 +32,7 @@ const EventCompare = () => {
     <section className="">
       <div className="">
         {/* Header */}
-        <div className="mb-10">
+        <div className="mb-5">
           <h2 className="text-3xl  font-bold text-[#111318] mb-2">
             Compare Before You Choose
           </h2>

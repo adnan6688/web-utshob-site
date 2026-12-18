@@ -24,7 +24,7 @@ export default function EventDecor() {
   const [selectedCategory] = useState('Event Decoration');
   const selectedData = serviceHeroData[selectedCategory];
   const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';
-  const spacedSectionClass = `${sectionClass} my-6`;
+  const spacedSectionClass = `${sectionClass} `;
 
   return (
     <div id='event-decoration' className=''>
@@ -42,7 +42,7 @@ export default function EventDecor() {
           <EventDecorBD />
         </div>
 
-        <div className={sectionClass}>
+        <div className={`${sectionClass}  my-2 sm:my-5 `}>
           <EventServicesSection></EventServicesSection>
         </div>
 
@@ -52,15 +52,14 @@ export default function EventDecor() {
           </div>
         </div>
 
-        <div className={sectionClass}>
+        <div className={`${sectionClass}  my-2 sm:my-5 `}>
           <EventDecorDifferentTypes></EventDecorDifferentTypes>
         </div>
 
-        <div className={spacedSectionClass}>
+        <div className={`${sectionClass}  my-2 sm:my-5 `}>
           <EventDecorPackage></EventDecorPackage>
         </div>
-
-        <div className={spacedSectionClass}>
+        <div className={`${sectionClass}  my-2 sm:my-5 `}>
           <EventCompare></EventCompare>
         </div>
       </div>
@@ -74,7 +73,7 @@ export default function EventDecor() {
       </div>
 
       <div className='bg-[#EDF8FF] py-5'>
-        <div className={`${sectionClass} my-2 sm:my-10`}>
+        <div className={`${sectionClass} my-2 `}>
           <EventDecorationHowWork></EventDecorationHowWork>
         </div>
       </div>
