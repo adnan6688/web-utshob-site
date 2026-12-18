@@ -13,8 +13,8 @@ const ExploreMorePortfolios = ({
     onClick,
 }) => {
     return (
-        <section className="w-full rounded-2xl bg-[#FFF1F6] px-5 py-8 sm:px-8 sm:py-10 lg:px-12">
-            <div className="mx-auto max-w-6xl">
+        <section className="w-full rounded-2xl  ">
+            <div className="">
 
                 {/* Content */}
                 <div className="max-w-5xl">

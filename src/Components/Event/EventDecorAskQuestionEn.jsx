@@ -47,7 +47,7 @@ export default function EventDecorAskQuestionEn() {
     return (
         <div>
             <QuestionAns
-                title="Frequently Asked Questions"
+                title="Event Decoration - FAQs"
                 faqs={faqs}
                 en_Or_bn="en"
                 limit={5}

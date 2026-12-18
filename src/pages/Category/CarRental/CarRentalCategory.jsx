@@ -180,12 +180,12 @@ export default function CarRentalCategory() {
             </div>
 
             <div className={`${sectionClass} sm:my-16 my-5 `}>
-                <QuestionAns faqs={carRentalFAQs} limit={10} title={'Frequently Asked Questions About Car Rental'} en_Or_bn={'en'} ></QuestionAns>
+                <QuestionAns faqs={carRentalFAQs} limit={10} title={'Car Rental - FAQs'} en_Or_bn={'en'} ></QuestionAns>
             </div>
 
 
             <div className={`${sectionClass} sm:my-16 my-5 `}>
-                <QuestionAns faqs={carRentalFAQsBn} limit={10} title={'গাড়ি ভাড়া নিয়ে সাধারণ প্রশ্ন'} en_Or_bn={'en'} ></QuestionAns>
+                <QuestionAns faqs={carRentalFAQsBn} limit={10} title={'Car Rental নিয়ে প্রশ্ন ও উত্তর'} en_Or_bn={'en'} ></QuestionAns>
             </div>
 
             <div className="bg-[#FFF1F6] sm:mt-16 mt-10 py-10 ">

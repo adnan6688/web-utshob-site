@@ -905,7 +905,7 @@ export default function PhotograpyPage() {
 
             <div className={`${sectionClass} my-5 sm:my-10`}>
                 <QuestionAns
-                    title="Frequently Asked Questions About Photography & Videography"
+                    title="Photography & Videography - FAQs"
                     faqs={photographyFaqs}
                     limit={8}
                 />
@@ -917,7 +917,7 @@ export default function PhotograpyPage() {
             <div className={`${sectionClass} my-5 sm:my-10`}>
 
                 <QuestionAns
-                    title="Photography & Videography নিয়ে সাধারণ প্রশ্ন"
+                    title="Photography & Videography নিয়ে প্রশ্ন ও উত্তর"
                     faqs={photographyFaqsBn}
                     limit={8}
                 />

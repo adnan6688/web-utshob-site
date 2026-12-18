@@ -178,13 +178,13 @@ export default function WeddingStageDecoration() {
             </div>
 
             <div className={`${sectionClass} py-10 `}>
-                <QuestionAns faqs={weddingStageFAQs} en_Or_bn={'en'} limit={5} title={'Wedding Stage Decoration FAQ'} ></QuestionAns>
+                <QuestionAns faqs={weddingStageFAQs} en_Or_bn={'en'} limit={5} title={'Wedding Stage Decoration - FAQs'} ></QuestionAns>
             </div>
 
 
             <div className="bg-[#EDF8FF]">
                 <div className={`${sectionClass} py-10 `}>
-                    <QuestionAns faqs={weddingStageFAQsBn} en_Or_bn={'en'} limit={5} title={'বাংলা AEO — Wedding Stage Decoration'} ></QuestionAns>
+                    <QuestionAns faqs={weddingStageFAQsBn} en_Or_bn={'en'} limit={5} title={'Wedding Stage Decoration নিয়ে প্রশ্ন ও উত্তর'} ></QuestionAns>
                 </div>
             </div>
         </div>

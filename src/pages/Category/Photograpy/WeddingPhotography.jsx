@@ -251,9 +251,16 @@ export default function WeddingPhotography() {
             </div>
 
 
-            <div>
-                <ExploreMorePortfolios></ExploreMorePortfolios>
+
+
+            <div className='bg-[#FFF1F6] mt-4 '>
+
+                <div className={`${sectionClass}  py-5 `}>
+                    <ExploreMorePortfolios></ExploreMorePortfolios>
+                </div>
+
             </div>
+
 
 
             <div className={`${sectionClass}  sm:py-5 `}>

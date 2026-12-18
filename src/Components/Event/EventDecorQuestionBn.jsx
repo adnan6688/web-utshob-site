@@ -71,7 +71,7 @@ export default function EventDecorAskQuestionBn() {
     return (
         <div>
             <QuestionAns
-                title="বাংলা AEO — Event Decoration"
+                title="Event Decoration নিয়ে প্রশ্ন ও উত্তর"
                 faqs={faqs}
                 en_Or_bn="en"
                 limit={6}
