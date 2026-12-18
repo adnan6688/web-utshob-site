@@ -33,11 +33,11 @@ const HowPhotographersBid = ({
                         {title}
                     </h2>
 
-                    <p className="max-w-sm text-xs leading-5 text-[#737B86] sm:text-sm">
+                    <p className="max-w-sm text-sm leading-5 text-[#737B86] sm:text-sm">
                         {description}
                     </p>
 
-                    <p className="pt-1 text-xs font-medium text-[#737B86] sm:text-sm">
+                    <p className="pt-1 text-sm font-medium text-[#737B86] sm:text-sm">
                         {intro}
                     </p>
                 </div>
@@ -50,7 +50,7 @@ const HowPhotographersBid = ({
                             className="group flex min-h-[78px] items-start gap-3 rounded-xl border border-[#ECECEF] bg-white px-4 py-3.5 shadow-[0_4px_12px_rgba(0,0,0,0.045)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F2C5D7] hover:shadow-[0_6px_16px_rgba(0,0,0,0.07)] sm:items-center sm:px-5"
                         >
                             {/* Number */}
-                            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-xs font-bold text-[#E62E77]">
+                            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-sm font-bold text-[#E62E77]">
                                 {index + 1}
                             </span>
 
@@ -60,7 +60,7 @@ const HowPhotographersBid = ({
                                     {factor.title}
                                 </h3>
 
-                                <p className="mt-1 text-xs leading-5 text-[#858B94]">
+                                <p className="mt-1 text-sm leading-5 text-[#858B94]">
                                     {factor.description}
                                 </p>
                             </div>

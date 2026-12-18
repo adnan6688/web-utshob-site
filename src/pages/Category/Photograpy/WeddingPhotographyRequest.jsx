@@ -48,7 +48,7 @@ const WeddingPhotographyRequest = ({
                                 {item.title}
                             </h3>
 
-                            <p className="mt-1.5 text-xs leading-5 text-[#737B86]">
+                            <p className="mt-1.5 text-sm leading-5 text-[#737B86]">
                                 {item.description}
                             </p>
                         </div>

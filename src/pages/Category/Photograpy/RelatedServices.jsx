@@ -76,7 +76,7 @@ const RelatedServices = ({
                             </span>
 
                             {/* Service Name */}
-                            <span className="text-xs font-semibold leading-5 text-[#252932] transition-colors duration-200 group-hover:text-[#E62E77] sm:text-[13px]">
+                            <span className="text-sm font-semibold leading-5 text-[#252932] transition-colors duration-200 group-hover:text-[#E62E77] sm:text-[13px]">
                                 {service.name}
                             </span>
                         </a>

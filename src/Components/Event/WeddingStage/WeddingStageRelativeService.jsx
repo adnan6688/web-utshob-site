@@ -43,7 +43,7 @@ export default function WeddingStageRelativeService() {
               </div>
 
               {/* Service Title */}
-              <span className="text-xs sm:text-sm font-semibold text-[#111318]">
+              <span className="text-sm sm:text-sm font-semibold text-[#111318]">
                 {service.name}
               </span>
             </a>

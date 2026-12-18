@@ -62,7 +62,7 @@ const WeddingRequirementSection = ({
 
                 {/* Section Header */}
                 <div className="mb-5">
-                    <h2 className="text-xl font-bold leading-tight tracking-tight text-[#171C24] sm:text-2xl md:text-[26px]">
+                    <h2 className="text-xl font-bold leading-normal tracking-tight text-[#171C24] sm:text-2xl md:text-[26px]">
                         {title}
                     </h2>
 
@@ -89,7 +89,7 @@ const WeddingRequirementSection = ({
                                 {card.title}
                             </h3>
 
-                            <p className="mt-1.5 text-xs leading-5 text-[#737B86] sm:text-[13px]">
+                            <p className="mt-1.5 text-sm leading-5 text-[#737B86] sm:text-[13px]">
                                 {card.description}
                             </p>
                         </div>
@@ -121,7 +121,7 @@ const WeddingRequirementSection = ({
                                         <ItemIcon size={10} />
                                     </span>
 
-                                    <span className="text-xs font-medium leading-5 text-[#303640]">
+                                    <span className="text-sm font-medium leading-5 text-[#303640]">
                                         {item.label}
                                     </span>
                                 </div>

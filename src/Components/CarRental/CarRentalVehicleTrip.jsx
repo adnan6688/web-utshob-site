@@ -127,7 +127,7 @@ export default function CarRentalVehicleTrip({
                   </div>
 
                   {/* Description */}
-                  <p className="text-xs leading-[1.6] text-[#5E6878] sm:text-sm">
+                  <p className="text-sm leading-[1.6] text-[#5E6878] sm:text-sm">
                     {item.description}
                   </p>
 

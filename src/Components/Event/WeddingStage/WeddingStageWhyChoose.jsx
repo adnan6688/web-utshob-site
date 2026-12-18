@@ -45,13 +45,13 @@ export default function WeddingStageWhyChoose() {
               className="bg-white rounded-2xl p-5 border border-[#E1E5EA]  flex flex-col justify-between"
             >
               <div>
-                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-pink-50 text-[#E62E77] text-xs font-bold mb-3 border border-[#E1E5EA]">
+                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-pink-50 text-[#E62E77] text-sm font-bold mb-3 border border-[#E1E5EA]">
                   {card.number}
                 </span>
                 <h3 className="text-sm font-bold text-[#111318] mb-1.5">
                   {card.title}
                 </h3>
-                <p className="text-xs text-[#59606C] leading[145%]">
+                <p className="text-sm text-[#59606C] leading[145%]">
                   {card.description}
                 </p>
               </div>
@@ -64,7 +64,7 @@ export default function WeddingStageWhyChoose() {
           <h4 className="text-sm font-bold text-[#111318] mb-1">
             Event App মানে Utshob.xyz
           </h4>
-          <p className="text-xs text-[#E62E77] font-medium">
+          <p className="text-sm text-[#E62E77] font-medium">
             ইভেন্টের আয়োজন, এখন এক অ্যাপে।
           </p>
         </div>

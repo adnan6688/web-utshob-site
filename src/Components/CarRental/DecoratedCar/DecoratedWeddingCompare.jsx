@@ -44,7 +44,7 @@ const DecoratedWeddingCompare = () => {
               </div>
 
               {/* Option Title / Text */}
-              <p className={`font-semibold text-slate-800 ${option.id === 8 ? 'text-xs md:text-sm font-semibold leading[145%]' : 'text-sm md:text-base'}`}>
+              <p className={`font-semibold text-slate-800 ${option.id === 8 ? 'text-sm md:text-sm font-semibold leading[145%]' : 'text-sm md:text-base'}`}>
                 {option.title}
               </p>
             </div>

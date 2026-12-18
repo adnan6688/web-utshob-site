@@ -44,7 +44,7 @@ export default function ExploreTripProcess() {
 
             <span>Relevant Partners Bid</span>
           </h2>
-          <p className="text-xs sm:text-[16px] text-[#5E6878]">
+          <p className="text-sm sm:text-[16px] text-[#5E6878]">
             Start with the transport need, define passenger, route and timing, then let relevant partners quote.
           </p>
         </div>
@@ -59,7 +59,7 @@ export default function ExploreTripProcess() {
               <div>
                 {/* Step Icon / Number Badge */}
                 <div className="flex items-center gap-2 mb-4">
-                  <div className={`w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs ${item.iconBg}`}>
+                  <div className={`w-9 h-9 rounded-full flex items-center justify-center font-bold text-sm ${item.iconBg}`}>
                     {item.step}
                   </div>
 

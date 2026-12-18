@@ -27,7 +27,7 @@ const CarDecorationMultipleProggrams = () => {
       </h2>
 
       {/* Subtitle */}
-      <p className="text-slate-500 text-xs md:text-sm mb-6 max-w-2xl leading-relaxed">
+      <p className="text-slate-500 text-sm md:text-sm mb-6 max-w-2xl leading-relaxed">
         A decorated car may be required for only one program while other programs need normal transport. 
         These can be structured separately.
       </p>
@@ -42,7 +42,7 @@ const CarDecorationMultipleProggrams = () => {
             <h3 className="text-sm font-bold text-slate-800 mb-1">
               {program.title}
             </h3>
-            <p className="text-xs text-slate-500">
+            <p className="text-sm text-slate-500">
               {program.description}
             </p>
           </div>

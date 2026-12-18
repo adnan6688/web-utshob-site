@@ -776,7 +776,7 @@ export default function PhotograpyPage() {
 
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-6 sm:my-10`}>
                 <CarRentalServices
                     services={photographyServices}
                     title="Photography & Videography Services for Different Needs"
@@ -793,12 +793,12 @@ export default function PhotograpyPage() {
 
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <CarRentalVehicleTrip title='Find the Right Service for Your Shoot' cards={photographyCards}></CarRentalVehicleTrip>
             </div>
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <EventCoverageOptions
                     onOptionChange={(option) => {
                         console.log("Selected option:", option);
@@ -809,7 +809,7 @@ export default function PhotograpyPage() {
                 />
             </div>
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <CarRentalCompare
                     title="Compare More Than Photography or Videography Prices"
                     subtitle="Make Your Decision with More Information"
@@ -819,7 +819,7 @@ export default function PhotograpyPage() {
                 />
             </div>
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <EventDecorWork
                     title="Compare Providers Through Their Previous Work"
                     subtitle="See the Work Before You Choose"
@@ -838,7 +838,7 @@ export default function PhotograpyPage() {
 
 
             <div className='bg-[#EDF8FF] py-5'>
-                <div className={`${sectionClass} my:5 sm:my-10`}>
+                <div className={`${sectionClass} my-5 sm:my-10`}>
                     <EventDecorationHowWork
                         title="How Photography & Videography Booking Works on Utshob"
                         flowItems={[
@@ -858,7 +858,7 @@ export default function PhotograpyPage() {
             </div>
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <EventDecoratorConsider
                     title="How to Choose a Photographer or Videographer"
                     subtitle="Do not make the decision based only on one portfolio image, one video reel or one quotation price. The right provider should match both your creative preference and your service requirement."
@@ -872,7 +872,7 @@ export default function PhotograpyPage() {
 
 
             <div className='bg-[#FFF1F6] py-5'>
-                <div className={`${sectionClass} my:5 sm:my-10`}>
+                <div className={`${sectionClass} my-5 sm:my-10`}>
 
                     <EventDecorWhyChoose
                         title="Why Find Photography & Videography Services Through Utshob?"
@@ -883,12 +883,12 @@ export default function PhotograpyPage() {
             </div>
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <EventDecorRealExperience></EventDecorRealExperience>
             </div>
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <EventDecorCompleteEvent
                     title="Complete Your Event in One App"
                     services={photographyCompleteEventServices}
@@ -899,7 +899,7 @@ export default function PhotograpyPage() {
 
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
                 <QuestionAns
                     title="Frequently Asked Questions About Photography & Videography"
                     faqs={photographyFaqs}
@@ -910,7 +910,7 @@ export default function PhotograpyPage() {
 
 
 
-            <div className={`${sectionClass} my:5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10`}>
 
                 <QuestionAns
                     title="Photography & Videography নিয়ে সাধারণ প্রশ্ন"
@@ -921,7 +921,7 @@ export default function PhotograpyPage() {
 
 
             <div className="bg-[#FFF1F6] py-5">
-                <div className={`${sectionClass} my:5 sm:my-10`}>
+                <div className={`${sectionClass} my-5 sm:my-10`}>
                     <CarRentalChoice></CarRentalChoice>
                 </div>
             </div>
@@ -929,7 +929,7 @@ export default function PhotograpyPage() {
 
             <div className="bg-[#EDF8FF] py-5">
 
-                <div className={`${sectionClass} my:5 sm:my-10`}>
+                <div className={`${sectionClass} my-5 sm:my-10`}>
 
                     <EventDecorPartnerApp></EventDecorPartnerApp>
                 </div>

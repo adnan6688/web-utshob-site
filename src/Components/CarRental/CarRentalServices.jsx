@@ -129,7 +129,7 @@ export default function CarRentalServices({
             <div>
                 {/* Section Header */}
                 <div className="mb-6">
-                    <h2 className="mb-2 text-[20px] font-bold leading-tight text-[#171B20] sm:text-[24px]">
+                    <h2 className="mb-2 text-2xl font-bold leading-normal text-[#171B20] sm:text-[24px]">
                         {title}
                     </h2>
 
@@ -163,11 +163,11 @@ export default function CarRentalServices({
                                     </div>
 
                                     <div className="flex flex-col gap-0.5">
-                                        <span className="text-[10px] font-bold uppercase leading-4 text-[#D61F68]">
+                                        <span className="text-[12px] font-bold uppercase leading-4 text-[#D61F68]">
                                             SERVICE GROUP
                                         </span>
 
-                                        <span className="text-xs leading-4 text-[#586070]">
+                                        <span className="text-sm leading-4 text-[#586070]">
                                             {service.serviceGroup}
                                         </span>
                                     </div>
@@ -217,7 +217,7 @@ export default function CarRentalServices({
 
                                     {/* Footer Text */}
                                     {service.footerText && (
-                                        <p className="mb-3 text-xs leading-5 text-[#59606C] sm:text-[13px]">
+                                        <p className="mb-3 text-sm leading-5 text-[#59606C] sm:text-[13px]">
                                             {service.footerText}
                                         </p>
                                     )}
@@ -232,14 +232,14 @@ export default function CarRentalServices({
                                                     >
                                                         <a
                                                             href={link.href || "#"}
-                                                            className="text-xs font-semibold leading-5 text-[#D61F68] hover:underline sm:text-[13px]"
+                                                            className="text-sm font-semibold leading-5 text-[#D61F68] hover:underline sm:text-[13px]"
                                                         >
                                                             {link.label}
                                                         </a>
 
                                                         {linkIndex <
                                                             service.links.length - 1 && (
-                                                            <span className="text-xs text-[#D61F68]">
+                                                            <span className="text-sm text-[#D61F68]">
                                                                 ·
                                                             </span>
                                                         )}

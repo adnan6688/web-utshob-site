@@ -40,7 +40,7 @@ export default function CarRentalPlayCard() {
     <section className=" bg-white text-[#111318]">
       {/* Header Section */}
       <div className="mb-10 text-left">
-        <span className="text-xs tracking-normalr uppercase font-semibold text-pink-600 block mb-2">
+        <span className="text-sm tracking-normalr uppercase font-semibold text-pink-600 block mb-2">
           BOOK ONE VEHICLE OR MULTIPLE VEHICLES
         </span>
         <h2 className="text-xl sm:text-[32px] font-bold text-[#111318] mb-4 tracking-normal">
@@ -66,7 +66,7 @@ export default function CarRentalPlayCard() {
                     <Icon className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-[10px] font-bold tracking-normalr text-pink-600 uppercase block">
+                    <span className="text-[12px] font-bold tracking-normalr text-pink-600 uppercase block">
                       {option.badge}
                     </span>
                     <h3 className="text-lg font-bold text-[#111318] leading-snug">
@@ -74,7 +74,7 @@ export default function CarRentalPlayCard() {
                     </h3>
                   </div>
                 </div>
-                <p className="text-xs sm:text-sm text-[#5E6878] leading[145%] mt-4">
+                <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mt-4">
                   {option.description}
                 </p>
               </div>
@@ -88,7 +88,7 @@ export default function CarRentalPlayCard() {
         <span className="text-[11px] font-bold tracking-normalr text-pink-600 uppercase block mb-1">
           MIXED TRANSPORT PLAN EXAMPLE
         </span>
-        <p className="text-xs sm:text-sm text-[#59606C] mb-6">
+        <p className="text-sm sm:text-sm text-[#59606C] mb-6">
           One event requirement can combine the transport needed for each passenger group.
         </p>
 
@@ -96,7 +96,7 @@ export default function CarRentalPlayCard() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           {exampleSteps.map((step, idx) => (
             <React.Fragment key={idx}>
-              <div className="w-full md:w-auto flex-1 bg-white rounded-full px-6 py-3 text-xs sm:text-sm font-semibold text-[#111318] text-center shadow-xs">
+              <div className="w-full md:w-auto flex-1 bg-white rounded-full px-6 py-3 text-sm sm:text-sm font-semibold text-[#111318] text-center shadow-xs">
                 {step}
               </div>
               {idx < exampleSteps.length - 1 && (
@@ -113,13 +113,13 @@ export default function CarRentalPlayCard() {
 
       {/* Footer Details */}
       <div className="mb-8">
-        <p className="text-xs sm:text-sm text-[#111318] font-bold mb-2">
+        <p className="text-sm sm:text-sm text-[#111318] font-bold mb-2">
           Different programs can have separate:{' '}
           <span className="font-semibold text-[#5E6878]">
             Dates • Vehicle types • Vehicle quantities • Routes • Pickup points • Timings
           </span>
         </p>
-        <p className="text-xs sm:text-sm text-[#59606C] leading[145%]">
+        <p className="text-sm sm:text-sm text-[#59606C] leading[145%]">
           You do not have to force the whole event into one generic transport package. You can also arrange other event services through Utshob when your event requires them.
         </p>
       </div>
@@ -128,7 +128,7 @@ export default function CarRentalPlayCard() {
       <div>
         <button
           type="button"
-          className="bg-[#D61F68] w-full sm:w-fit hover:bg-pink-700 text-white font-medium text-xs sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
+          className="bg-[#D61F68] w-full sm:w-fit hover:bg-pink-700 text-white font-medium text-sm sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
         >
           Build Your Car Rental Requirement
         </button>

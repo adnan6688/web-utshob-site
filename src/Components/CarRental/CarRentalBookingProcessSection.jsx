@@ -73,7 +73,7 @@ export default function CarRentalBookingProcessSection() {
               <h3 className="text-base font-bold text-[#111318] mb-2 leading-snug">
                 {step.title}
               </h3>
-              <p className="text-xs sm:text-sm text-[#5E6878] leading[145%]">
+              <p className="text-sm sm:text-sm text-[#5E6878] leading[145%]">
                 {step.description}
               </p>
             </div>
@@ -85,7 +85,7 @@ export default function CarRentalBookingProcessSection() {
       <div>
         <button
           type="button"
-          className="bg-pink-600 w-full sm:w-fit hover:bg-pink-700 text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-xl  transition-colors duration-200"
+          className="bg-pink-600 w-full sm:w-fit hover:bg-pink-700 text-white font-semibold text-sm sm:text-sm px-6 py-3 rounded-xl  transition-colors duration-200"
         >
           Get Car Rental Quotations in the App
         </button>
