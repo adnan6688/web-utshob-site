@@ -1,6 +1,6 @@
 import React from 'react'
 import CarRentalHero from '../../../Components/CarRental/CarRentalHero'
-import photogrpay from '../../../assets/web Images/Memories/memories.webp'
+import photogrpay from '../../../../public/images/weddingPhoto/photovideo.webp'
 import CarRentalEventApp from '../../../Components/CarRental/CarRentalEventApp';
 import CarRentalServices from '../../../Components/CarRental/CarRentalServices';
 import PhotographyRequirement from './PhotographyRequirement';

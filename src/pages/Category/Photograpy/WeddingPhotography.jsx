@@ -39,9 +39,12 @@ import EventDecorRealExperience from '../../../Components/Event/EventDecorRealEx
 import RelatedServices from './RelatedServices';
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import Path from '../../../Components/Shared/Path';
-
-
-
+import weddingPhoto1 from '../../../../public/images/weddingPhoto/couple.webp'
+import kapor from '../../../../public/images/weddingPhoto/kapor.webp'
+import weddingStagePhoto from '../../../../public/images/weddingPhoto/weddingStagePhoto.webp'
+import kolakuli from '../../../../public/images/weddingPhoto/weddingKolakuli.webp'
+import familyPhoto from '../../../../public/images/weddingPhoto/familyPhoto.webp'
+import weddnigPhotoBorkone from '../../../../public/images/weddingPhoto/weddnigPhotoBorkone.webp'
 
 const requirements = [
     { label: 'Wedding date', icon: FaCalendarDays },
@@ -67,37 +70,37 @@ const weddingPhotographyDesigns = [
     {
         id: 1,
         title: 'Wedding couple portrait',
-        image: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1200&q=85',
+        image: weddingPhoto1,
         alt: 'Professional wedding couple portrait photography',
     },
     {
         id: 2,
         title: 'Wedding candid moment',
-        image: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=85',
+        image: kolakuli,
         alt: 'Candid wedding photography capturing emotional moments',
     },
     {
         id: 3,
         title: 'Family group wedding photo',
-        image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85',
+        image: familyPhoto,
         alt: 'Wedding celebration and family group photography',
     },
     {
         id: 4,
         title: 'Indoor wedding photography',
-        image: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=85',
+        image: weddnigPhotoBorkone,
         alt: 'Indoor wedding photography and reception coverage',
     },
     {
         id: 5,
         title: 'Wedding stage photography',
-        image: 'https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1200&q=85',
+        image: weddingStagePhoto,
         alt: 'Wedding stage and ceremony photography',
     },
     {
         id: 6,
         title: 'Wedding detail photography',
-        image: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85',
+        image: kapor,
         alt: 'Wedding decoration and detail photography',
     },
 ];
