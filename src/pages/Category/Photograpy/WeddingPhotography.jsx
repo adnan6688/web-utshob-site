@@ -266,7 +266,7 @@ export default function WeddingPhotography() {
             </div>
 
 
-            <div>
+            <div className='my-5'>
 
                 <WeddingPhotographyBookingSteps></WeddingPhotographyBookingSteps>
 
@@ -275,17 +275,20 @@ export default function WeddingPhotography() {
             </div>
 
 
-            <div>
+            <div className={`${sectionClass}  sm:py-5 `}>
                 <MultipleWeddingPrograms></MultipleWeddingPrograms>
             </div>
 
 
-            <div>
-                <WhyChooseUtshobWeddingPhotography></WhyChooseUtshobWeddingPhotography>
+            <div className='bg-[#FFF1F6]'>
+                <div className={`${sectionClass}  py-5 sm:py-10`}>
+                    <WhyChooseUtshobWeddingPhotography></WhyChooseUtshobWeddingPhotography>
+
+                </div>
             </div>
 
 
-            <div className={`${sectionClass}  sm:py-5 `}>
+            <div className={`${sectionClass}  py-5 `}>
                 <EventDecorRealExperience></EventDecorRealExperience>
             </div>
 
@@ -305,7 +308,7 @@ export default function WeddingPhotography() {
 
 
 
-            <div className='bg-[#EDF8FF]'>
+            <div className='bg-[#EDF8FF] py-4  mt-4'>
                 <div className={`${sectionClass}  sm:py-5 `}>
                     <QuestionAns
                         title="বাংলা AEO — Wedding Photography"

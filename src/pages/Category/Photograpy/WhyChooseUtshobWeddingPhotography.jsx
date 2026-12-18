@@ -34,9 +34,9 @@ const WhyChooseUtshobWeddingPhotography = ({
     messageSubtitle = 'ইভেন্টের আয়োজন, এখন এক অ্যাপেই।',
 }) => {
     return (
-        <section className="w-full bg-[#FFF1F6] px-4 py-8 sm:px-7 sm:py-10 lg:px-10">
+        <section className="w-full bg-[#FFF1F6]">
 
-            <div className="mx-auto max-w-6xl">
+            <div className="">
 
                 {/* Header */}
                 <div className="mb-4">

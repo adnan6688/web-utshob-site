@@ -38,7 +38,7 @@ const MultipleWeddingPrograms = ({
     return (
         <section className="w-full bg-white py-5">
 
-            <div className="mx-auto max-w-6xl">
+            <div className="">
 
                 {/* Section Heading */}
                 <div className="mb-3 border-b border-[#DCE5EA] pb-2">
