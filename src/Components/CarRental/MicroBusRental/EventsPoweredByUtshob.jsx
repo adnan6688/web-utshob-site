@@ -66,7 +66,7 @@ const EventsPoweredByUtshob = ({
 
         {/* Source Note */}
         {sourceNote && (
-          <p className="mt-1 text-[10px] leading-[14px] text-[#737373]">
+          <p className="mt-1 text-[12px] leading-[14px] text-[#737373]">
             {sourceNote}
           </p>
         )}

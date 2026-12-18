@@ -114,8 +114,8 @@ const Footer = () => {
                                     <div className='bg-white flex-1 px-1'>
                                         <h4 className="font-bold text-[#111318] text-base">Customer App</h4>
                                         <p className="text-[#E62E77] font-semibold text-sm">Android available</p>
-                                        <p className="text-[#626773] text-xs mt-1">iOS — Coming soon</p>
-                                        <p className="text-[#626773] text-xs">Scan to download</p>
+                                        <p className="text-[#626773] text-sm mt-1">iOS — Coming soon</p>
+                                        <p className="text-[#626773] text-sm">Scan to download</p>
                                     </div>
                                 </div>
 
@@ -133,8 +133,8 @@ const Footer = () => {
                                     <div className='bg-white flex-1 p-2'>
                                         <h4 className="font-bold text-[#111318] text-base">Partner App</h4>
                                         <p className="text-[#2ca58d] font-semibold text-sm">Android available</p>
-                                        <p className="text-[#626773] text-xs mt-1">iOS — Coming soon</p>
-                                        <p className="text-[#626773] text-xs">Scan to download</p>
+                                        <p className="text-[#626773] text-sm mt-1">iOS — Coming soon</p>
+                                        <p className="text-[#626773] text-sm">Scan to download</p>
                                     </div>
                                 </div>
                             </div>
@@ -153,14 +153,14 @@ const Footer = () => {
                                 </p>
 
                                 <p className="flex items-center gap-2 text-[#59606C] text-sm">
-                                    <FaEnvelope className="text-xs" />
+                                    <FaEnvelope className="text-sm" />
                                     admin@utshob.xyz
                                 </p>
                             </div>
                         </div>
 
                         <div>
-                            <p className="text-xs font-semibold text-[#5E6878] mb-3">Follow Utshob</p>
+                            <p className="text-sm font-semibold text-[#5E6878] mb-3">Follow Utshob</p>
                             <div className="flex gap-2">
                                 <a
                                     target='_blank'
@@ -201,7 +201,7 @@ const Footer = () => {
                 </div>
 
                 {/* Bottom Copyright */}
-                <div className="sm:pt-4 text-xs text-[#59606C] flex flex-row gap-2  items-center">
+                <div className="sm:pt-4 text-sm text-[#59606C] flex flex-row gap-2  items-center">
                     <p>© 2026 Utsab Platform Limited</p>
                     <p className="text-[#5E6878]">•</p>
                     <a href="https://www.utshob.xyz" target="_blank" rel="noreferrer" className="hover:underline">

@@ -94,7 +94,7 @@ export default function CarRentalCompare({
         )}
 
         {description && (
-          <p className="max-w-3xl text-xs leading-relaxed text-[#5E6878] sm:text-sm">
+          <p className="max-w-3xl text-sm leading-relaxed text-[#5E6878] sm:text-sm">
             {description}
           </p>
         )}
@@ -133,7 +133,7 @@ export default function CarRentalCompare({
                   {item.title}
                 </h3>
 
-                <p className="text-xs leading-relaxed text-[#5E6878] sm:text-sm">
+                <p className="text-sm leading-relaxed text-[#5E6878] sm:text-sm">
                   {item.description}
                 </p>
               </div>

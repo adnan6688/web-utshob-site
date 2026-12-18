@@ -99,10 +99,10 @@ export default function CarRentalChooseVehicle() {
                     <Check className="w-3.5 h-3.5 stroke-[3]" />
                   </div>
                   <div>
-                    <h4 className="text-xs sm:text-sm font-bold text-[#111318] leading-snug mb-1">
+                    <h4 className="text-sm sm:text-sm font-bold text-[#111318] leading-snug mb-1">
                       {item.title}
                     </h4>
-                    <p className="text-[11px] sm:text-xs text-[#5E6878] leading[145%]">
+                    <p className="text-[11px] sm:text-sm text-[#5E6878] leading[145%]">
                       {item.description}
                     </p>
                   </div>

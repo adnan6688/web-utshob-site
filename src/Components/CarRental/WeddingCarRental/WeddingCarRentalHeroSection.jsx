@@ -18,7 +18,7 @@ export default function WeddingCarRentalHeroSection() {
                 <div className="lg:col-span-7 flex flex-col justify-center">
                     {/* Top Badge */}
                     <div className="mb-3">
-                        <span className="inline-block bg-pink-50 text-pink-600 text-[10px] sm:text-xs font-bold tracking-normalr uppercase px-3 py-1 rounded-full border border-pink-100">
+                        <span className="inline-block bg-pink-50 text-pink-600 text-[12px] sm:text-sm font-bold tracking-normalr uppercase px-3 py-1 rounded-full border border-pink-100">
                             WEDDING TRANSPORT PARENT HUB
                         </span>
                     </div>
@@ -35,7 +35,7 @@ export default function WeddingCarRentalHeroSection() {
                     </h2>
 
                     {/* Descriptive Paragraphs */}
-                    <div className="space-y-4 text-xs sm:text-sm text-[#5E6878] leading[145%] mb-6">
+                    <div className="space-y-4 text-sm sm:text-sm text-[#5E6878] leading[145%] mb-6">
                         <p>
                             Request a Groom’s Car, Sedan, Luxury Car, Noah, HiAce, Bus / Minibus or multiple vehicles together for the groom, bride, family members and guests.
                         </p>
@@ -48,7 +48,7 @@ export default function WeddingCarRentalHeroSection() {
                     </div>
 
                     {/* Workflow Link / Breadcrumb string */}
-                    <p className="text-xs sm:text-sm font-semibold text-[#D61F68] mb-6">
+                    <p className="text-sm sm:text-sm font-semibold text-[#D61F68] mb-6">
                         Define Your Wedding Transport Requirement → Relevant Partners Bid → Compare → Book
                     </p>
 
@@ -56,7 +56,7 @@ export default function WeddingCarRentalHeroSection() {
                     <div>
                         <button
                             type="button"
-                            className="bg-[#D61F68] hover:bg-pink-700 text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-colors duration-200"
+                            className="bg-[#D61F68] hover:bg-pink-700 text-white font-semibold text-sm sm:text-sm px-6 py-3.5 rounded-xl shadow-md transition-colors duration-200"
                         >
                             Get Wedding Car Quotations in the App
                         </button>
@@ -66,11 +66,11 @@ export default function WeddingCarRentalHeroSection() {
                 {/* Right Column - Card Component */}
                 <div className="lg:col-span-5 bg-[#F4F6F8] border border-[#DCE3EA] rounded-3xl p-6 sm:p-8">
                     {/* Card Badge */}
-                    <span className="inline-flex w-fit items-center rounded-full bg-[#FFFFFF] px-2.5 py-1 text-[10px] font-bold tracking-normalr text-pink-600 uppercase mb-3">
+                    <span className="inline-flex w-fit items-center rounded-full bg-[#FFFFFF] px-2.5 py-1 text-[12px] font-bold tracking-normalr text-pink-600 uppercase mb-3">
                         ACTUAL PROPOSAL PROOF
                     </span>
                     {/* Card Title */}
-                    <h3 className="text-lg sm:text-[24px] font-bold text-[#111318] leading-tight mb-6">
+                    <h3 className="text-lg sm:text-[24px] font-bold text-[#111318] leading-normal mb-6">
                         Compare the Vehicle Partners Can Actually Provide
                     </h3>
 
@@ -90,7 +90,7 @@ export default function WeddingCarRentalHeroSection() {
                         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent flex flex-col justify-end p-4 text-white">
                             <div className="flex items-center gap-2 mb-1">
                                 <ImageIcon className="w-4 h-4 text-sky-300" />
-                                <span className="text-xs font-bold tracking-normal">Proposed vehicle photo</span>
+                                <span className="text-sm font-bold tracking-normal">Proposed vehicle photo</span>
                             </div>
                             <p className="text-[11px] text-gray-200">Provided with each partner quotation</p>
                         </div>
@@ -106,7 +106,7 @@ export default function WeddingCarRentalHeroSection() {
                                 <span className="inline-flex w-fit rounded-full bg-[#FFF1F6] px-3 py-1 text-[9px] font-bold text-pink-600 tracking-normalr uppercase mb-0.5">
                                     PROOF
                                 </span>
-                                <span className="text-xs font-bold text-[#111318]">
+                                <span className="text-sm font-bold text-[#111318]">
                                     {item.label}
                                 </span>
                             </div>

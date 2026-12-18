@@ -86,7 +86,7 @@ function QuotationCard({ quotation, selected, onSelect }) {
     >
       <div className="mb-2 flex items-center gap-2">
         <span
-          className={`flex shrink-0 items-center justify-center rounded-full px-2.5 py-1.5 text-[10px] font-bold transition-colors duration-200 ${selected
+          className={`flex shrink-0 items-center justify-center rounded-full px-2.5 py-1.5 text-[12px] font-bold transition-colors duration-200 ${selected
             ? "bg-[#E62E77] text-white"
             : "bg-[#EDF8FF] text-[#111318]"
             }`}
@@ -94,7 +94,7 @@ function QuotationCard({ quotation, selected, onSelect }) {
           {quotation.id}
         </span>
 
-        <h4 className="text-xs font-semibold leading-[16px] tracking-normal text-[#111318]">
+        <h4 className="text-sm font-semibold leading-[16px] tracking-normal text-[#111318]">
           {quotation.title}
         </h4>
       </div>
@@ -161,7 +161,7 @@ export default function ServiceComparison() {
               </span>
 
               <div className="flex flex-col gap-y-0.5">
-                <p className="mb-1 text-[10px] font-bold uppercase  leading-[14px] tracking-[7%] text-[#367A70]">
+                <p className="mb-1 text-[12px] font-bold uppercase  leading-[14px] tracking-[7%] text-[#367A70]">
                   Compare before you choose
                 </p>
                 <h3 className="text-[17px] font-semibold leading-[22px] tracking-normal text-[#111318]">
@@ -181,7 +181,7 @@ export default function ServiceComparison() {
                   </span>
 
                   <div className="flex flex-col gap-y-0.5">
-                    <p className="text-[10px] font-bold uppercase leading-[14px] tracking-[7%] text-[#E62E77]">
+                    <p className="text-[12px] font-bold uppercase leading-[14px] tracking-[7%] text-[#E62E77]">
                       One requirement
                     </p>
                     <h3 className="text-[17px] leading-[22px] tracking-normal font-semibold text-[#111318]">
@@ -242,7 +242,7 @@ export default function ServiceComparison() {
             <IoOptionsOutline size={24} />
           </span>
 
-          <p className="text-xs leading-5 tracking-normal text-white sm:text-[16px]">
+          <p className="text-sm leading-5 tracking-normal text-white sm:text-[16px]">
             Before choosing, compare the price, what is included, what is
             excluded, provider ratings, reviews and portfolio where relevant.
           </p>

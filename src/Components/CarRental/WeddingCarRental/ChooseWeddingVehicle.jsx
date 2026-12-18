@@ -71,7 +71,7 @@ export default function ChooseWeddingVehicle() {
               {/* Badge */}
               <div className="mb-4">
                 <span
-                  className={`inline-block ${card.badgeBg} ${card.badgeColor} text-[10px] font-bold tracking-normal uppercase px-2.5 py-1 rounded-full border border-pink-100/50`}
+                  className={`inline-block ${card.badgeBg} ${card.badgeColor} text-[12px] font-bold tracking-normal uppercase px-2.5 py-1 rounded-full border border-pink-100/50`}
                 >
                   {card.badge}
                 </span>
@@ -83,13 +83,13 @@ export default function ChooseWeddingVehicle() {
               </h3>
 
               {/* Main Description */}
-              <p className="text-xs sm:text-sm text-[#5E6878] leading[145%] mb-4">
+              <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mb-4">
                 {card.description}
               </p>
 
               {/* Optional Extra Paragraph */}
               {card.extraText && (
-                <p className="text-xs sm:text-sm text-[#5E6878] leading[145%] mt-4">
+                <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mt-4">
                   {card.extraText}
                 </p>
               )}
@@ -100,7 +100,7 @@ export default function ChooseWeddingVehicle() {
               <div className="mt-6">
                 <button
                   type="button"
-                  className="w-full sm:w-auto bg-white border border-pink-500 text-[#D61F68] hover:bg-pink-50 font-semibold text-xs px-4 py-2.5 rounded-xl shadow-2xs transition-colors duration-200"
+                  className="w-full sm:w-auto bg-white border border-pink-500 text-[#D61F68] hover:bg-pink-50 font-semibold text-sm px-4 py-2.5 rounded-xl shadow-2xs transition-colors duration-200"
                 >
                   {card.buttonText}
                 </button>

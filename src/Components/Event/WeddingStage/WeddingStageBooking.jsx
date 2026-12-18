@@ -52,7 +52,7 @@ export default function WeddingStageBooking() {
           <h2 className="text-2xl sm:text-3xl font-bold text-[#111318]">
             How Wedding Stage Booking Works on Utshob
           </h2>
-          <span className="self-start sm:self-auto bg-pink-100 text-pink-600 text-xs font-semibold px-3 py-1.5 rounded-full">
+          <span className="self-start sm:self-auto bg-pink-100 text-pink-600 text-sm font-semibold px-3 py-1.5 rounded-full">
             8 clear booking steps
           </span>
         </div>
@@ -65,7 +65,7 @@ export default function WeddingStageBooking() {
               className="bg-white rounded-2xl p-5 border border-[#DCE4EA]  flex flex-col justify-start"
             >
               <div className='flex gap-x-2 items-center'>
-                <div className="w-8 h-8 rounded-full bg-pink-50 text-pink-600 text-xs font-bold flex items-center justify-center mb-3">
+                <div className="w-8 h-8 rounded-full bg-pink-50 text-pink-600 text-sm font-bold flex items-center justify-center mb-3">
                 {item.step}
               </div>
               <h3 className="text-[15px] font-bold text-[#111318] mb-1.5">

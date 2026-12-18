@@ -80,7 +80,7 @@ const EventDecorDifferentTypes = () => {
                                 </h3>
 
                                 {/* Description */}
-                                <div className="space-y-2 text-xs leading-[1.45] text-[#59606C] sm:space-y-3 sm:text-sm">
+                                <div className="space-y-2 text-sm leading-[1.45] text-[#59606C] sm:space-y-3 sm:text-sm">
                                     {event.paragraphs.map((paragraph, pIdx) => (
                                         <p key={pIdx}>{paragraph}</p>
                                     ))}

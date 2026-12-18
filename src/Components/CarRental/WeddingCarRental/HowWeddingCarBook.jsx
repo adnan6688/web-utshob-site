@@ -43,7 +43,7 @@ export default function HowWeddingCarBook() {
             >
               {/* Step Number Circle */}
               <div className="mb-4">
-                <span className="w-6 h-6 rounded-full bg-pink-100/70 text-pink-600 font-bold text-xs flex items-center justify-center">
+                <span className="w-6 h-6 rounded-full bg-pink-100/70 text-pink-600 font-bold text-sm flex items-center justify-center">
                   {step.number}
                 </span>
               </div>
@@ -54,7 +54,7 @@ export default function HowWeddingCarBook() {
               </h3>
 
               {/* Description */}
-              <p className="text-xs sm:text-sm text-[#5C6370] leading[145%]">
+              <p className="text-sm sm:text-sm text-[#5C6370] leading[145%]">
                 {step.description}
               </p>
             </div>

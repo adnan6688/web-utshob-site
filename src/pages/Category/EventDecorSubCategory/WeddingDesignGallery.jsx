@@ -42,7 +42,7 @@ const WeddingDesignGallery = ({
                         {title}
                     </h2>
 
-                    <p className="mt-2 text-xs leading-5 text-gray-500 sm:text-sm">
+                    <p className="mt-2 text-sm leading-5 text-gray-500 sm:text-sm">
                         {subtitle}
                     </p>
                 </div>
@@ -162,13 +162,13 @@ const WeddingDesignGallery = ({
                                 </h3>
 
                                 {selectedDesign.description && (
-                                    <p className="mt-1 text-xs text-gray-300">
+                                    <p className="mt-1 text-sm text-gray-300">
                                         {selectedDesign.description}
                                     </p>
                                 )}
                             </div>
 
-                            <span className="shrink-0 text-xs text-gray-300">
+                            <span className="shrink-0 text-sm text-gray-300">
                                 {selectedIndex + 1} / {designs.length}
                             </span>
                         </div>

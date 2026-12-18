@@ -84,7 +84,7 @@ export default function EventDecorWork({
         {/* Header */}
         <div className="mb-7 sm:mb-10">
           {title && (
-            <h2 className="mb-2 text-2xl font-bold leading-tight text-[#111318] sm:text-3xl">
+            <h2 className="mb-2 text-2xl font-bold leading-normal text-[#111318] sm:text-3xl">
               {title}
             </h2>
           )}

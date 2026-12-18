@@ -18,7 +18,7 @@ export default function BookOneCar() {
           <h2 className="text-2xl sm:text-3xl font-bold text-[#111318] tracking-normal mb-3">
             Book One Car or the Complete Wedding Transport Plan
           </h2>
-          <p className="text-xs sm:text-sm text-[#5C6370]">
+          <p className="text-sm sm:text-sm text-[#5C6370]">
             You can request:
           </p>
         </div>
@@ -34,7 +34,7 @@ export default function BookOneCar() {
               <span className="w-2 h-2 rounded-full bg-pink-600 shrink-0" />
 
               {/* Text Label */}
-              <span className="text-xs sm:text-sm font-semibold text-[#111318] leading-snug">
+              <span className="text-sm sm:text-sm font-semibold text-[#111318] leading-snug">
                 {option}
               </span>
             </div>

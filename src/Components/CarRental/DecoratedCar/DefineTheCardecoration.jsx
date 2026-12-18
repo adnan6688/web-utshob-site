@@ -62,7 +62,7 @@ const DefineTheCardecoration = () => {
                         {item.title}
                       </p>
                       {item.subtitle && (
-                        <p className="text-xs text-[#5E6878] mt-0.5">
+                        <p className="text-sm text-[#5E6878] mt-0.5">
                           {item.subtitle}
                         </p>
                       )}

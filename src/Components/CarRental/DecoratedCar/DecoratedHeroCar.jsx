@@ -39,7 +39,7 @@ const DecoratedHeroCar = () => {
 
           {/* Top Badge */}
           <div className="relative z-10 self-start">
-            <span className="inline-block bg-white text-[#E9337D] font-bold text-xs uppercase tracking-normal py-1.5 px-4 rounded-full ">
+            <span className="inline-block bg-white text-[#E9337D] font-bold text-sm uppercase tracking-normal py-1.5 px-4 rounded-full ">
               VERIFIED PROVIDER PHOTO
             </span>
           </div>

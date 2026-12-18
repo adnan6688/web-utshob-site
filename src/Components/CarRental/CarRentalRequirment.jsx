@@ -77,13 +77,13 @@ export default function CarRentalRequirment() {
 
                 {/* Header Section */}
                 <div className="space-y-2">
-                    <span className="text-[10px] font-bold tracking-normal text-[#D61F68] uppercase">
+                    <span className="text-[12px] font-bold tracking-normal text-[#D61F68] uppercase">
                         TELL PARTNERS EXACTLY WHAT YOU NEED
                     </span>
                     <h2 className="text-xl sm:text-3xl font-bold text-[#111318]">
                         Define Your Car Rental Requirement
                     </h2>
-                    <p className="text-xs sm:text-sm text-[#5E6878] max-w-4xl leading[145%]">
+                    <p className="text-sm sm:text-sm text-[#5E6878] max-w-4xl leading[145%]">
                         A Sedan for a corporate meeting, a Noah for a family trip, several HiAce vehicles for wedding guests and a Bus for a picnic should not fit the same generic rental package. Define your actual transportation requirement so relevant partners can quote against a clearer and more comparable scope.
                     </p>
                 </div>
@@ -99,7 +99,7 @@ export default function CarRentalRequirment() {
                                 {/* Number Badge */}
 
                                 <div className='flex gap-x-2 items-center'>
-                                    <div className="w-8 h-8 rounded-full bg-[#D61F68] text-white font-bold text-xs flex items-center justify-center ">
+                                    <div className="w-8 h-8 rounded-full bg-[#D61F68] text-white font-bold text-sm flex items-center justify-center ">
                                         {item.number}
                                     </div>
                                     <h3 className="text-sm font-bold text-[#111318] ">
@@ -109,7 +109,7 @@ export default function CarRentalRequirment() {
 
 
 
-                                <p className="text-xs text-[#5E6878] leading[145%]">
+                                <p className="text-sm text-[#5E6878] leading[145%]">
                                     {item.description}
                                 </p>
                             </div>
@@ -119,7 +119,7 @@ export default function CarRentalRequirment() {
 
                 {/* Bottom Footer Note */}
                 <div className="pt-4">
-                    <p className="text-xs sm:text-sm font-bold text-[#111318]">
+                    <p className="text-sm sm:text-sm font-bold text-[#111318]">
                         The clearer your requirement, the easier it becomes to compare different quotations against the same transportation need.
                     </p>
                 </div>
@@ -128,7 +128,7 @@ export default function CarRentalRequirment() {
             <div className='mt-5 sm:mt-7'>
                 <Button
                     type="button"
-                    className="rounded-xl w-full  sm:w-fit bg-[#D61F68] px-5 py-3 text-xs font-semibold text-white shadow-sm transition-all duration-300 sm:text-sm"
+                    className="rounded-xl w-full  sm:w-fit bg-[#D61F68] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-300 sm:text-sm"
                 >
                     Get Car Rental Quotations in the App
                 </Button>

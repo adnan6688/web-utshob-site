@@ -101,7 +101,7 @@ const EventDecorCompleteEvent = ({
         <section className="w-full">
 
             {/* Section Header */}
-            <h2 className="text-3xl font-bold text-[#111318] mb-6">
+            <h2 className="text-xl  sm:text-3xl font-bold text-[#111318] mb-6">
                 {title}
             </h2>
 
@@ -148,7 +148,7 @@ const EventDecorCompleteEvent = ({
                             </h3>
 
                             {/* Card Description */}
-                            <p className="text-[#59606C] text-[11px] leading-[17px] mb-4">
+                            <p className="text-[#59606C] text-[13px] leading-[17px] mb-3">
                                 {service.description}
                             </p>
                         </div>
@@ -158,10 +158,10 @@ const EventDecorCompleteEvent = ({
                             <a
                                 href={`#${service.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
                                 aria-label={`Explore ${service.title}`}
-                                className="inline-flex items-center gap-1.5 text-[#E62E77] font-semibold text-xs group transition-colors duration-300 hover:text-[#CC0166]"
+                                className="inline-flex items-center gap-1.5 text-[#E62E77] font-semibold text-sm group transition-colors duration-300 hover:text-[#CC0166]"
                             >
                                 Explore
-                                <FaArrowRight className="text-[10px] transition-transform duration-300 group-hover:translate-x-1" />
+                                <FaArrowRight className="text-[12px] transition-transform duration-300 group-hover:translate-x-1" />
                             </a>
                         </div>
                     </div>

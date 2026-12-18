@@ -154,11 +154,11 @@ function CompareQuotations() {
             key={quotation.id}
             className={`flex min-h-[28px]  items-center justify-between gap-2 rounded-[7px] px-[10px] py-[7px] ${quotation.background}`}
           >
-            <span className="text-[10px] font-medium text-[#111318]">
+            <span className="text-[12px] font-medium text-[#111318]">
               Quotation {quotation.id}
             </span>
 
-            <span className="inline-flex shrink-0 items-center gap-2 leading-[140%] text-[10px] font-medium text-[#E62E77]">
+            <span className="inline-flex shrink-0 items-center gap-2 leading-[140%] text-[12px] font-medium text-[#E62E77]">
               Compare scope
               <FaArrowRight size={10} aria-hidden="true" />
             </span>
@@ -213,7 +213,7 @@ export default function DesignLedFeature() {
             onClick={() => {
               // TODO: Connect the approved DESIGN_GALLERY route
             }}
-            className="w-[80%] sm:w-auto rounded-[9px] bg-[#E62E77] px-3.5 flex gap-x-2 py-3 text-center text-[10px] sm:text-sm font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] "
+            className="w-[80%] sm:w-auto rounded-[9px] bg-[#E62E77] px-3.5 flex gap-x-2 py-3 text-center text-[12px] sm:text-sm font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166] "
           >
             Explore Designs in the Utshob App
           </Button>
