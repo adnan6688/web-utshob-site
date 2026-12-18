@@ -4,7 +4,7 @@ import { FaArrowRight, FaArrowDown } from "react-icons/fa";
 const EventDecorBD = () => {
     return (
         <section className="w-full  overflow-x-hidden bg-[#EDF8FF]">
-            <div className="mx-auto w-full max-w-[1180px]  py-12 px-4 sm:px-0">
+            <div className="mx-auto w-full max-w-[1180px]  py-5 px-4 sm:px-0">
 
                 <div className="flex flex-col md:flex-row items-start justify-between gap-8 md:gap-10">
 
