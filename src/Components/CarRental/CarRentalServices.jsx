@@ -133,7 +133,7 @@ export default function CarRentalServices({
                         {title}
                     </h2>
 
-                    <p className="text-[11px] leading-[18px] text-[#59606C] sm:text-[13px]">
+                    <p className="text-[12px] leading-[18px] text-[#59606C] sm:text-[13px]">
                         {subtitle}
                     </p>
                 </div>

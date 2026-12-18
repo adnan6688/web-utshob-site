@@ -60,7 +60,7 @@ const MultipleWeddingPrograms = ({
                             }`}
                         >
                             {/* Number */}
-                            <span className={`mb-2 flex h-8 w-8 items-center justify-center rounded-full text-[11px] font-bold ${
+                            <span className={`mb-2 flex h-8 w-8 items-center justify-center rounded-full text-[12px] font-bold ${
                                 card.theme === 'pink'
                                     ? 'bg-[#E62E77] text-white'
                                     : 'bg-white text-[#E62E77]'
@@ -112,7 +112,7 @@ const MultipleWeddingPrograms = ({
                         {programs.map((program, index) => (
                             <span
                                 key={`${program}-${index}`}
-                                className="flex min-h-[30px] items-center justify-center rounded-full border border-[#E0E3E7] bg-white px-4 py-1.5 text-[11px] font-semibold text-[#303640] transition-colors duration-200 hover:border-[#E62E77] hover:text-[#E62E77]"
+                                className="flex min-h-[30px] items-center justify-center rounded-full border border-[#E0E3E7] bg-white px-4 py-1.5 text-[12px] font-semibold text-[#303640] transition-colors duration-200 hover:border-[#E62E77] hover:text-[#E62E77]"
                             >
                                 {program}
                             </span>

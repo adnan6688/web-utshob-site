@@ -85,7 +85,7 @@ export default function CarRentalPlayCard() {
 
       {/* Example Box */}
       <div className="border border-[#D61F68] rounded-xl bg-[#EDF8FF] ounded-2xl p-6 sm:p-8 mb-10">
-        <span className="text-[11px] font-bold tracking-normalr text-pink-600 uppercase block mb-1">
+        <span className="text-[12px] font-bold tracking-normalr text-pink-600 uppercase block mb-1">
           MIXED TRANSPORT PLAN EXAMPLE
         </span>
         <p className="text-sm sm:text-sm text-[#59606C] mb-6">

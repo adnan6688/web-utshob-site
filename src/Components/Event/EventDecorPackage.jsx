@@ -118,7 +118,7 @@ const EventDecorPackage = () => {
                                     Your event does not have to fit into one fixed package.
                                 </p>
                                 {/* Dates Box */}
-                                <div className="bg-[#F5F6F8] rounded-xl p-4 text-[11px] text-[#59606C]   space-y-1">
+                                <div className="bg-[#F5F6F8] rounded-xl p-4 text-[12px] text-[#59606C]   space-y-1">
                                     <p>Gaye Holud — Date 1</p>
                                     <p>Wedding — Date 2</p>
                                     <p>Reception — Date 3</p>

@@ -27,6 +27,7 @@ import EventDecorCompleteEvent from '../../../Components/Event/EventDecorComplet
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import CarRentalChoice from '../../../Components/CarRental/CarRentalChoice';
 import EventDecorPartnerApp from '../../../Components/Event/EventDecorPartnerApp';
+import Path from '../../../Components/Shared/Path';
 
 
 const PHOTOGRAPHY_HERO_DATA = {
@@ -763,7 +764,10 @@ export default function PhotograpyPage() {
     return (
         <div id='photography-videography'>
 
-            <div className={`${sectionClass} my-10`}>
+            <Path from={'Home / Photography'} to={' Photo & Vediography'}></Path>
+
+
+            <div className={`${sectionClass} mb-10 `}>
                 <CarRentalHero data={PHOTOGRAPHY_HERO_DATA}></CarRentalHero>
             </div>
 

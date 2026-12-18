@@ -1,82 +1,70 @@
 
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
+
 import {
-    FiChevronLeft,
-    FiChevronRight,
-    FiX,
-} from "react-icons/fi";
+    FaChevronLeft,
+    FaChevronRight,
+    FaXmark,
+    FaCamera,
+    FaTruck,
+    FaLayerGroup,
+    FaArrowUpRightFromSquare,
+    FaArrowRight,
+    FaWandMagicSparkles,
+    FaCircleCheck,
+    FaGrip,
+} from "react-icons/fa6";
+
+// ==========================================
+// CATEGORY ROUTES
+// ==========================================
 
 const CATEGORY_TO_ROUTE = {
     "Event Decoration": "/event-decoration",
     "Photography & Videography": "/photography-videography",
     "Car Rental": "/wedding-car-rental",
-    "Palki, Rides & Bands": "/rides-band-party",
-    "Sound & Lighting": "/sound-lighting",
-    "Cake": "/cake",
-    "Event Rental & Support": "/event-rental-support",
 };
 
+// ==========================================
+// SERVICE ROUTES
+// ==========================================
+
 const SERVICE_TO_ROUTE = {
+    // Event Decoration
     "Wedding Stage Decoration": "/event-decoration-wedding-stage",
-    "Holud Stage Decoration": "/event-decoration-holud-stage",
-    "Birthday Decoration": "/event-decoration-birthday",
-    "Basor Ghor Decoration": "/event-decoration-basor-ghor",
-    "Wedding Car Decoration": "/event-decoration-wedding-car",
-    "Photo Booth Rental": "/event-decoration-photo-booth",
-    "360 Photo Booth Rental": "/event-decoration-360-photo-booth",
-    "Wedding Gate Decoration": "/event-decoration-wedding-gate",
-    "Wedding Walkway Decoration": "/event-decoration-wedding-walkway",
-    "Head Table Decoration": "/event-decoration-head-table",
-    "Mehendi Stage Decoration": "/event-decoration-mehendi-stage",
-    "Kunjo Decoration": "/event-decoration-kunjo",
 
+    // Photography
     "Wedding Photography": "/wedding-photography",
-    "Wedding Videography": "/wedding-videography",
-    "Pre-Wedding Photography": "/pre-wedding-photography",
-    "Cinematic Wedding Film": "/cinematic-wedding-film",
-    "Birthday Photography": "/birthday-photography",
-    "Event Photography": "/event-photography",
 
+    // Car Rental
     "Wedding Car Rental": "/wedding-car-rental",
     "Micro Bus Rental": "/micro-bus-rental",
     "Noah Rental": "/noah-rental",
     "Decorated Wedding Car": "/decoratore-car-rental",
-    "Sedan Car Rental": "/sedan-car-rental",
     "Bus Rental": "/bus-rental",
-
-    "DJ Party": "/dj-party",
-    "Live Band": "/live-band",
-    "Sound System": "/sound-system",
-    "Stage Performance": "/stage-performance",
-
-    "Wedding Cake": "/wedding-cake",
-    "Birthday Cake": "/birthday-cake",
-    "Custom Theme Cake": "/custom-theme-cake",
-    "Anniversary Cake": "/anniversary-cake",
-
-    "Chair Rental": "/chair-rental",
-    "Table Rental": "/table-rental",
-    "Lighting Rental": "/lighting-rental",
-    "Sound System Rental": "/sound-system-rental",
-    "Event Equipment": "/event-equipment",
-    "Stage Setup": "/stage-setup",
 };
+
+// ==========================================
+// ACTIVE EVENT SERVICES ONLY
+// ==========================================
 
 const EVENT_SERVICES = {
     "Event Decoration": [
         {
-            name: "Wedding Stage Decoration", children: [
-                { name: "Wedding Stage Decoration" }
-            ]
+            name: "Wedding Stage Decoration",
+            children: [
+                { name: "Wedding Stage Decoration" },
+            ],
         },
     ],
 
     "Photography & Videography": [
         {
-            name: "Wedding Shoot", children: [
-                { name: "Wedding Shoot" }
-            ]
+            name: "Wedding Shoot",
+            children: [
+                { name: "Wedding Shoot" },
+            ],
         },
         {
             name: "Wedding Photography",
@@ -93,39 +81,52 @@ const EVENT_SERVICES = {
                 { name: "Decorated Wedding Car" },
             ],
         },
-        { name: "Bus Rental", children: [{ name: "Noah Rental" }, { name: "Micro Bus Rental" }] },
+        {
+            name: "Bus Rental",
+            children: [
+                { name: "Noah Rental" },
+                { name: "Micro Bus Rental" },
+            ],
+        },
     ],
-
-    // "Palki, Rides & Bands": [
-    //     { name: "Horse Carriage Rental" },
-    //     { name: "Band Party" },
-    //     { name: "Palki Rental" },
-    //     { name: "Horse Rental" },
-
-    // ],
-
-    // "Sound & Lighting": [
-    //     { name: "Sound System" },
-    //     { name: "Stage Lighting" },
-    //     { name: "Event Lighting" },
-    // ],
-
-    // "Cake": [
-    //     { name: "Wedding Cake" },
-    //     { name: "Birthday Cake" },
-    //     { name: "Custom Theme Cake" },
-    //     { name: "Anniversary Cake" },
-    // ],
-
-    // "Event Rental & Support": [
-    //     { name: "Chair Rental" },
-    //     { name: "Table Rental" },
-    //     { name: "Lighting Rental" },
-    //     { name: "Sound System Rental" },
-    //     { name: "Event Equipment" },
-    //     { name: "Stage Setup" },
-    // ],
 };
+
+// ==========================================
+// CATEGORY CONFIG
+// ==========================================
+
+const CATEGORY_CONFIG = {
+    "Event Decoration": {
+        icon: FaLayerGroup,
+        number: "01",
+        subtitle: "Beautiful spaces, unforgettable moments",
+        description:
+            "Create the perfect atmosphere for your special celebration with beautiful event decorations.",
+        accent: "from-[#E62E77] to-[#F47BA9]",
+    },
+
+    "Photography & Videography": {
+        icon: FaCamera,
+        number: "02",
+        subtitle: "Capture every beautiful moment",
+        description:
+            "Preserve your precious memories with professional photography and cinematic storytelling.",
+        accent: "from-[#BD398E] to-[#E979B3]",
+    },
+
+    "Car Rental": {
+        icon: FaTruck,
+        number: "03",
+        subtitle: "Make every arrival special",
+        description:
+            "Find the perfect wedding car, Noah or microbus for your special journey.",
+        accent: "from-[#D65A78] to-[#F29A9D]",
+    },
+};
+
+// ==========================================
+// MAIN MEGA MENU
+// ==========================================
 
 export default function Megamenu({
     setMegaMenuOpen,
@@ -140,18 +141,26 @@ export default function Megamenu({
 
     const categories = Object.keys(EVENT_SERVICES);
 
+    // Local category state
+    const [localCategory, setLocalCategory] = useState(
+        categories[0]
+    );
+
     const [selectedService, setSelectedService] = useState(
-        "Wedding Stage Decoration"
+        EVENT_SERVICES[categories[0]]?.[0]?.name || ""
     );
 
     const [mobileStep, setMobileStep] = useState("categories");
 
+    // Controlled or local category
     const activeCategory =
-        selectedCategory || "Event Decoration";
+        selectedCategory && EVENT_SERVICES[selectedCategory]
+            ? selectedCategory
+            : localCategory;
 
-    const activeServices =
-        EVENT_SERVICES[activeCategory] || [];
+    const activeServices = EVENT_SERVICES[activeCategory] || [];
 
+    // Active service
     const activeService =
         activeServices.find(
             (service) => service.name === selectedService
@@ -159,22 +168,42 @@ export default function Megamenu({
 
     const childServices = activeService?.children || [];
 
-    // When category changes, select its first service.
-    const handleCategoryHover = (category) => {
-        setSelectedCategory?.(category);
+    const activeConfig =
+        CATEGORY_CONFIG[activeCategory] ||
+        CATEGORY_CONFIG["Event Decoration"];
 
-        const firstService = EVENT_SERVICES[category]?.[0];
+    // ==========================================
+    // UPDATE SERVICE WHEN CATEGORY CHANGES
+    // ==========================================
+
+    useEffect(() => {
+        const firstService = EVENT_SERVICES[activeCategory]?.[0];
 
         setSelectedService(firstService?.name || "");
-    };
+    }, [activeCategory]);
 
-    const handleServiceHover = (service) => {
-        setSelectedService(service.name);
-    };
+    // Reset mobile navigation when opened
+    useEffect(() => {
+        if (mobile) {
+            setMobileStep("categories");
+        }
+    }, [mobile]);
 
-    const handleNavigate = (name, category) => {
+    // ==========================================
+    // CLOSE MENU
+    // ==========================================
+
+    const closeMenu = () => {
         setMegaMenuOpen?.(false);
         onCloseMenu?.();
+    };
+
+    // ==========================================
+    // NAVIGATION
+    // ==========================================
+
+    const handleNavigate = (name, category) => {
+        closeMenu();
 
         const route = SERVICE_TO_ROUTE[name];
 
@@ -195,29 +224,30 @@ export default function Megamenu({
         }
     };
 
-    const closeMenu = () => {
-        setMegaMenuOpen?.(false);
-        onCloseMenu?.();
+    // ==========================================
+    // CATEGORY SELECTION
+    // ==========================================
+
+    const handleCategorySelect = (category) => {
+        setLocalCategory(category);
+        setSelectedCategory?.(category);
+
+        const firstService = EVENT_SERVICES[category]?.[0];
+
+        setSelectedService(firstService?.name || "");
     };
 
-    // Mobile reset
-    useEffect(() => {
-        if (mobile) {
-            setMobileStep("categories");
-            setSelectedCategory?.("Event Decoration");
-            setSelectedService("Wedding Stage Decoration");
-        }
-    }, [mobile, setSelectedCategory]);
+    // ==========================================
+    // MOBILE NAVIGATION
+    // ==========================================
 
-    // Select category on mobile
     const handleMobileCategory = (category) => {
-        handleCategoryHover(category);
+        handleCategorySelect(category);
         setMobileStep("services");
     };
 
-    // Select service on mobile
     const handleMobileService = (service) => {
-        handleServiceHover(service);
+        setSelectedService(service.name);
 
         if (service.children?.length) {
             setMobileStep("children");
@@ -226,303 +256,557 @@ export default function Megamenu({
         }
     };
 
-    // Mobile child click
-    const handleMobileChild = (child) => {
-        handleNavigate(child.name, activeCategory);
+    const handleMobileBack = () => {
+        if (mobileStep === "children") {
+            setMobileStep("services");
+        } else {
+            setMobileStep("categories");
+        }
     };
 
-    // Reusable service button
-    const renderServiceButton = (
-        service,
-        active,
-        onHover,
-        onClick
-    ) => (
-        <button
-            key={service.name}
-            type="button"
-            onMouseEnter={onHover}
-            onFocus={onHover}
-            onClick={onClick}
-            className={`group flex w-full items-center justify-between gap-2 rounded-lg border px-3 py-3 text-left text-[13px] font-semibold transition-all duration-200 ${active
-                ? "border-[#E62E77] bg-[#FFF1F6] text-[#E62E77]"
-                : "border-[#C7CAD1] bg-white text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
-                }`}
-        >
-            <span>{service.name}</span>
-
-            {service.children?.length > 0 && (
-                <FiChevronRight
-                    size={15}
-                    className="shrink-0 text-[#E62E77] transition-transform duration-200 group-hover:translate-x-1"
-                />
-            )}
-        </button>
-    );
-
-    // =========================
-    // MOBILE MEGA MENU
-    // =========================
+    // ==========================================
+    // MOBILE MENU
+    // ==========================================
 
     if (mobile) {
+        const ActiveIcon = activeConfig.icon;
+
         return (
-            <div className="w-full overflow-hidden rounded-2xl border border-[#E5E7EB] bg-white shadow-[0_12px_24px_rgba(17,19,24,0.08)]">
+            <div className="w-full overflow-hidden rounded-2xl border border-[#F1DCE5] bg-white shadow-[0_15px_45px_rgba(40,20,30,0.10)]">
 
-                {/* Header */}
-                <div className="flex items-center justify-between border-b border-[#E2E6EB] px-4 py-3">
+                {/* Mobile Header */}
+                <div className="flex items-center justify-between border-b border-[#F4E8ED] px-4 py-4">
 
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-3">
 
                         {mobileStep !== "categories" && (
                             <button
                                 type="button"
-                                onClick={() =>
-                                    setMobileStep(
-                                        mobileStep === "children"
-                                            ? "services"
-                                            : "categories"
-                                    )
-                                }
-                                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#FFF1F6] text-[#E62E77]"
+                                onClick={handleMobileBack}
+                                className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFF1F6] text-[#E62E77]"
                                 aria-label="Go back"
                             >
-                                <FiChevronLeft size={18} />
+                                <FaChevronLeft size={16} />
                             </button>
                         )}
 
                         <div>
-                            <h3 className="text-sm font-bold text-[#E62E77]">
+                            <p className="text-[10px] font-bold uppercase tracking-[2px] text-[#E62E77]">
+                                EXPLORE UTSHOB
+                            </p>
+
+                            <h3 className="mt-0.5 text-sm font-extrabold text-[#29212A]">
                                 {mobileStep === "categories"
-                                    ? "Event Categories"
+                                    ? "Explore Services"
                                     : mobileStep === "services"
                                         ? activeCategory
                                         : activeService?.name}
                             </h3>
                         </div>
-
                     </div>
 
                     <button
                         type="button"
                         onClick={closeMenu}
-                        className="flex h-8 w-8 items-center justify-center rounded-full border border-gray-200 text-[#59606C] hover:border-[#E62E77] hover:text-[#E62E77]"
+                        className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#F1E5EA] text-[#77717A] transition hover:border-[#E62E77] hover:text-[#E62E77]"
                         aria-label="Close menu"
                     >
-                        <FiX size={18} />
+                        <FaXmark size={18} />
                     </button>
-
                 </div>
 
-                <div className="max-h-[65vh] overflow-y-auto p-3">
+                {/* Mobile Content */}
+                <div className="max-h-[70vh] overflow-y-auto p-4">
 
-                    {/* Category List */}
+                    {/* Step 1: Categories */}
                     {mobileStep === "categories" && (
-                        <div className="flex flex-col gap-2">
+                        <div className="space-y-3">
 
-                            {categories.map((category) => (
-                                <button
-                                    key={category}
-                                    type="button"
-                                    onClick={() =>
-                                        handleMobileCategory(category)
-                                    }
-                                    className={`flex items-center justify-between rounded-xl border px-3 py-3 text-left text-sm font-medium transition ${activeCategory === category
-                                        ? "border-[#E62E77] bg-[#FFF1F6] text-[#E62E77]"
-                                        : "border-[#E5E7EB] text-[#111318]"
-                                        }`}
-                                >
-                                    {category}
-                                    <FiChevronRight size={16} />
-                                </button>
-                            ))}
+                            <p className="mb-3 text-xs text-[#99919A]">
+                                Choose what you are planning for.
+                            </p>
 
+                            {categories.map((category) => {
+                                const config = CATEGORY_CONFIG[category];
+                                const Icon = config.icon;
+
+                                return (
+                                    <button
+                                        key={category}
+                                        type="button"
+                                        onClick={() =>
+                                            handleMobileCategory(category)
+                                        }
+                                        className="group flex w-full items-center gap-3 rounded-2xl border border-[#F0E7EB] bg-white p-3 text-left transition-all duration-200 hover:border-[#E62E77] hover:bg-[#FFF8FA]"
+                                    >
+                                        <div
+                                            className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br ${config.accent} text-white shadow-sm`}
+                                        >
+                                            <Icon size={20} />
+                                        </div>
+
+                                        <div className="min-w-0 flex-1">
+                                            <h4 className="text-sm font-bold text-[#302832]">
+                                                {category}
+                                            </h4>
+
+                                            <p className="mt-1 text-[11px] text-[#99919A]">
+                                                {config.subtitle}
+                                            </p>
+                                        </div>
+
+                                        <FaChevronRight
+                                            className="shrink-0 text-[#E62E77] transition-transform group-hover:translate-x-1"
+                                            size={15}
+                                        />
+                                    </button>
+                                );
+                            })}
                         </div>
                     )}
 
-                    {/* Service List */}
+                    {/* Step 2: Services */}
                     {mobileStep === "services" && (
-                        <div className="flex flex-col gap-2">
+                        <div className="space-y-3">
 
-                            {activeServices.map((service) => (
+                            <div className="mb-4 rounded-xl bg-[#FFF1F6] p-3">
+                                <p className="text-xs leading-relaxed text-[#A64B70]">
+                                    {activeConfig.description}
+                                </p>
+                            </div>
+
+                            {activeServices.map((service, index) => (
                                 <button
                                     key={service.name}
                                     type="button"
                                     onClick={() =>
                                         handleMobileService(service)
                                     }
-                                    className="flex items-center justify-between rounded-xl border border-[#E5E7EB] px-3 py-3 text-left text-sm font-medium text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                    className="group flex w-full items-center gap-3 rounded-xl border border-[#F0E7EB] bg-white p-4 text-left transition-all hover:border-[#E62E77] hover:bg-[#FFF8FA]"
                                 >
-                                    {service.name}
+                                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#FFF1F6] text-[#E62E77]">
+                                        <span className="text-xs font-bold">
+                                            {String(index + 1).padStart(2, "0")}
+                                        </span>
+                                    </div>
 
-                                    <FiChevronRight
-                                        size={16}
-                                        className="text-[#E62E77]"
+                                    <span className="flex-1 text-sm font-bold text-[#342B34]">
+                                        {service.name}
+                                    </span>
+
+                                    <FaChevronRight
+                                        size={15}
+                                        className="text-[#E62E77] transition-transform group-hover:translate-x-1"
                                     />
                                 </button>
                             ))}
-
                         </div>
                     )}
 
-                    {/* Child Service List */}
+                    {/* Step 3: Child Services */}
                     {mobileStep === "children" && (
-                        <div className="flex flex-col gap-2">
+                        <div className="space-y-3">
+
+                            <div className="rounded-xl bg-[#FFF1F6] p-4">
+                                <p className="text-[10px] font-bold uppercase tracking-wider text-[#E62E77]">
+                                    SELECTED SERVICE
+                                </p>
+
+                                <h4 className="mt-1 text-sm font-extrabold text-[#302832]">
+                                    {activeService?.name}
+                                </h4>
+                            </div>
 
                             {childServices.map((child) => (
                                 <button
                                     key={child.name}
                                     type="button"
                                     onClick={() =>
-                                        handleMobileChild(child)
+                                        handleNavigate(
+                                            child.name,
+                                            activeCategory
+                                        )
                                     }
-                                    className="flex items-center justify-between rounded-xl border border-[#E5E7EB] bg-[#FFFAFC] px-3 py-3 text-left text-sm font-medium text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                    className="group flex w-full items-center gap-3 rounded-xl border border-[#F0E7EB] p-4 text-left transition-all hover:border-[#E62E77] hover:bg-[#FFF8FA]"
                                 >
-                                    {child.name}
-                                    <FiChevronRight
-                                        size={16}
+                                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#FFF1F6] text-[#E62E77]">
+                                        <FaCircleCheck size={16} />
+                                    </div>
+
+                                    <span className="flex-1 text-sm font-semibold text-[#342B34]">
+                                        {child.name}
+                                    </span>
+
+                                    <FaArrowUpRightFromSquare
+                                        size={15}
                                         className="text-[#E62E77]"
                                     />
                                 </button>
                             ))}
-
                         </div>
                     )}
+                </div>
 
+                {/* Mobile Footer */}
+                <div className="border-t border-[#F4E8ED] bg-[#FFFAFC] px-4 py-3">
+                    <div className="flex items-center justify-center gap-2">
+                        <FaWandMagicSparkles
+                            className="text-[#E62E77]"
+                            size={13}
+                        />
+
+                        <p className="text-[11px] font-medium text-[#95858D]">
+                            Make every celebration special with Utshob
+                        </p>
+                    </div>
                 </div>
             </div>
         );
     }
 
-    // =========================
+    // ==========================================
     // DESKTOP MEGA MENU
-    // =========================
+    // ==========================================
 
     return (
-        <div className="grid min-h-[320px] w-full grid-cols-[25%_37.5%_37.5%] overflow-hidden rounded-2xl">
+        <div className="relative w-full overflow-hidden rounded-[22px] border border-[#F0E3E9] bg-white shadow-[0_25px_70px_rgba(51,20,35,0.12)]">
 
-            {/* LEVEL 1: CATEGORY */}
-            <div className="flex flex-col gap-y-2 border-r border-[#E2E6EB] bg-[#F3F4F6] p-5">
+            {/* Top Accent */}
+            <div className="h-[3px] w-full bg-gradient-to-r from-[#E62E77] via-[#F28DB4] to-[#FBE1EC]" />
 
-                <h3 className="mb-2 text-sm font-semibold uppercase tracking-wide text-[#E62E77]">
-                    Event Services
-                </h3>
+            <div className="grid min-h-[390px] grid-cols-[27%_34%_39%]">
 
-                {categories.map((category) => (
-                    <button
-                        key={category}
-                        type="button"
-                        onMouseEnter={() =>
-                            handleCategoryHover(category)
-                        }
-                        onFocus={() =>
-                            handleCategoryHover(category)
-                        }
-                        onClick={() =>
-                            handleCategoryHover(category)
-                        }
-                        className={`flex items-center justify-between gap-2 rounded-lg border p-3 text-left text-[12px] font-medium transition-all duration-200 ${activeCategory === category
-                            ? "border-[#E62E77] bg-[#E62E77] text-white shadow-sm"
-                            : "border-[#C7CAD1] bg-white text-[#111318] hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
-                            }`}
-                    >
-                        <span>{category}</span>
+                {/* =================================
+                    LEFT: CATEGORIES
+                ================================= */}
 
-                        <FiChevronRight size={15} />
-                    </button>
-                ))}
+                <div className="border-r border-[#F2E8ED] bg-[#FFFAFC] p-6">
 
-            </div>
+                    <div className="mb-7">
+                        <div className="mb-2 flex items-center gap-2">
+                            <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#FFE5EF] text-[#E62E77]">
+                                <FaGrip size={14} />
+                            </div>
 
-            {/* LEVEL 2: SERVICES */}
-            <div className="border-r border-[#E2E6EB] bg-white px-5 py-6">
+                            <span className="text-[10px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
+                                OUR SERVICES
+                            </span>
+                        </div>
 
-                <div className="mb-5">
+                        <h3 className="text-xl font-extrabold tracking-tight text-[#302832]">
+                            What are you
+                            <br />
+                            planning?
+                        </h3>
 
-                    <h3 className="text-lg font-bold text-[#111318]">
-                        {activeCategory}
-                    </h3>
-
-                    <p className="mt-1 text-sm text-[#59606C]">
-                        Explore {activeCategory.toLowerCase()} services.
-                    </p>
-
-                </div>
-
-                <div className="flex max-h-[420px] flex-col gap-2 overflow-y-auto pr-1">
-
-                    {activeServices.map((service) =>
-                        renderServiceButton(
-                            service,
-                            activeService?.name === service.name,
-                            () => handleServiceHover(service),
-                            () => {
-                                if (service.children?.length) {
-                                    handleServiceHover(service);
-                                } else {
-                                    handleNavigate(
-                                        service.name,
-                                        activeCategory
-                                    );
-                                }
-                            }
-                        )
-                    )}
-
-                </div>
-            </div>
-
-            {/* LEVEL 3: CHILD SERVICES */}
-            <div className="bg-white px-5 py-6">
-
-                <div className="mb-5">
-
-                    <h3 className="text-lg font-bold text-[#111318]">
-                        {activeService?.name || "Child Services"}
-                    </h3>
-
-                    <p className="mt-1 text-sm text-[#59606C]">
-                        {childServices.length > 0
-                            ? "Explore available child services."
-                            : "No child services available."}
-                    </p>
-
-                </div>
-
-                {childServices.length > 0 ? (
-                    <div className="flex max-h-[420px] flex-col gap-2 overflow-y-auto pr-1">
-
-                        {childServices.map((child) => (
-                            <button
-                                key={child.name}
-                                type="button"
-                                onClick={() =>
-                                    handleNavigate(
-                                        child.name,
-                                        activeCategory
-                                    )
-                                }
-                                className="group flex items-center justify-between gap-2 rounded-lg border border-[#C7CAD1] bg-white px-3 py-3 text-left text-[13px] font-semibold text-[#111318] transition-all duration-200 hover:border-[#E62E77] hover:bg-[#FFF1F6] hover:text-[#E62E77]"
-                            >
-                                <span>{child.name}</span>
-
-                                <FiChevronRight
-                                    size={15}
-                                    className="shrink-0 text-[#E62E77] transition-transform group-hover:translate-x-1"
-                                />
-                            </button>
-                        ))}
-
-                    </div>
-                ) : (
-                    <div className="flex min-h-[150px] items-center justify-center rounded-xl border border-dashed border-[#E5E7EB] bg-[#FAFAFA] p-4 text-center">
-                        <p className="text-sm text-[#9CA3AF]">
-                            Hover over a service with child services to explore more.
+                        <p className="mt-2 text-xs leading-relaxed text-[#A39AA0]">
+                            Discover services for your special moments.
                         </p>
                     </div>
-                )}
 
+                    {/* Category Buttons */}
+                    <div className="space-y-2">
+                        {categories.map((category) => {
+                            const config = CATEGORY_CONFIG[category];
+                            const Icon = config.icon;
+                            const isActive = activeCategory === category;
+
+                            return (
+                                <button
+                                    key={category}
+                                    type="button"
+                                    onMouseEnter={() =>
+                                        handleCategorySelect(category)
+                                    }
+                                    onFocus={() =>
+                                        handleCategorySelect(category)
+                                    }
+                                    onClick={() =>
+                                        handleCategorySelect(category)
+                                    }
+                                    className={`group relative flex w-full items-center gap-3 rounded-xl border p-3 text-left transition-all duration-200 ${
+                                        isActive
+                                            ? "border-[#F5C2D5] bg-white shadow-[0_5px_18px_rgba(230,46,119,0.09)]"
+                                            : "border-transparent bg-transparent hover:border-[#F4E5EB] hover:bg-white"
+                                    }`}
+                                >
+                                    {isActive && (
+                                        <span className="absolute bottom-3 left-0 top-3 w-[3px] rounded-r-full bg-[#E62E77]" />
+                                    )}
+
+                                    <div
+                                        className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl transition-all ${
+                                            isActive
+                                                ? `bg-gradient-to-br ${config.accent} text-white shadow-sm`
+                                                : "bg-[#F5EDF1] text-[#91828A] group-hover:bg-[#FFE5EF] group-hover:text-[#E62E77]"
+                                        }`}
+                                    >
+                                        <Icon size={18} />
+                                    </div>
+
+                                    <div className="min-w-0 flex-1">
+                                        <p
+                                            className={`text-[12px] font-bold leading-snug ${
+                                                isActive
+                                                    ? "text-[#E62E77]"
+                                                    : "text-[#51464E] group-hover:text-[#E62E77]"
+                                            }`}
+                                        >
+                                            {category}
+                                        </p>
+
+                                        <p className="mt-1 text-[10px] text-[#A69BA2]">
+                                            {config.subtitle}
+                                        </p>
+                                    </div>
+
+                                    <FaChevronRight
+                                        size={13}
+                                        className={`shrink-0 transition-all ${
+                                            isActive
+                                                ? "translate-x-0.5 text-[#E62E77]"
+                                                : "text-[#BEB2B9] group-hover:translate-x-0.5 group-hover:text-[#E62E77]"
+                                        }`}
+                                    />
+                                </button>
+                            );
+                        })}
+                    </div>
+
+                    {/* Left Bottom */}
+                    <div className="mt-6 flex items-center gap-2 border-t border-[#F1E5EA] pt-4">
+                        <FaWandMagicSparkles
+                            className="text-[#E62E77]"
+                            size={13}
+                        />
+
+                        <span className="text-[10px] font-semibold text-[#A79AA2]">
+                            Celebrate beautifully with Utshob
+                        </span>
+                    </div>
+                </div>
+
+                {/* =================================
+                    MIDDLE: SERVICES
+                ================================= */}
+
+                <div className="border-r border-[#F2E8ED] bg-white p-6">
+
+                    <div className="mb-6">
+                        <p className="text-[10px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
+                            EXPLORE CATEGORY
+                        </p>
+
+                        <h3 className="mt-2 text-xl font-extrabold tracking-tight text-[#302832]">
+                            {activeCategory}
+                        </h3>
+
+                        <p className="mt-2 text-xs leading-relaxed text-[#A39AA0]">
+                            {activeConfig.description}
+                        </p>
+                    </div>
+
+                    <div className="mb-3 flex items-center justify-between">
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-[#A69BA2]">
+                            AVAILABLE SERVICES
+                        </span>
+
+                        <span className="rounded-full bg-[#FFF1F6] px-2.5 py-1 text-[10px] font-bold text-[#E62E77]">
+                            {activeServices.length} Services
+                        </span>
+                    </div>
+
+                    <div className="max-h-[250px] space-y-2 overflow-y-auto pr-1">
+                        {activeServices.map((service, index) => {
+                            const isActive =
+                                activeService?.name === service.name;
+
+                            return (
+                                <button
+                                    key={service.name}
+                                    type="button"
+                                    onMouseEnter={() =>
+                                        setSelectedService(service.name)
+                                    }
+                                    onFocus={() =>
+                                        setSelectedService(service.name)
+                                    }
+                                    onClick={() => {
+                                        setSelectedService(service.name);
+
+                                        if (!service.children?.length) {
+                                            handleNavigate(
+                                                service.name,
+                                                activeCategory
+                                            );
+                                        }
+                                    }}
+                                    className={`group flex w-full items-center gap-3 rounded-xl border p-3.5 text-left transition-all duration-200 ${
+                                        isActive
+                                            ? "border-[#F2C6D8] bg-[#FFF7FA]"
+                                            : "border-[#F1EDF0] bg-white hover:border-[#F2C6D8] hover:bg-[#FFFAFC]"
+                                    }`}
+                                >
+                                    <div
+                                        className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold ${
+                                            isActive
+                                                ? "bg-[#FFE5EF] text-[#E62E77]"
+                                                : "bg-[#F6F2F4] text-[#A69BA2]"
+                                        }`}
+                                    >
+                                        {String(index + 1).padStart(2, "0")}
+                                    </div>
+
+                                    <div className="min-w-0 flex-1">
+                                        <p
+                                            className={`text-[12px] font-bold ${
+                                                isActive
+                                                    ? "text-[#E62E77]"
+                                                    : "text-[#51464E] group-hover:text-[#E62E77]"
+                                            }`}
+                                        >
+                                            {service.name}
+                                        </p>
+
+                                        <p className="mt-1 text-[10px] text-[#AAA0A6]">
+                                            {service.children?.length || 0}{" "}
+                                            options available
+                                        </p>
+                                    </div>
+
+                                    <FaChevronRight
+                                        size={13}
+                                        className={`shrink-0 transition-transform ${
+                                            isActive
+                                                ? "translate-x-0.5 text-[#E62E77]"
+                                                : "text-[#C1B7BD] group-hover:translate-x-0.5 group-hover:text-[#E62E77]"
+                                        }`}
+                                    />
+                                </button>
+                            );
+                        })}
+                    </div>
+                </div>
+
+                {/* =================================
+                    RIGHT: CHILD SERVICES
+                ================================= */}
+
+                <div className="relative flex flex-col overflow-hidden bg-white p-6">
+
+                    {/* Decorative Background */}
+                    <div className="pointer-events-none absolute -right-16 -top-20 h-52 w-52 rounded-full bg-[#FFF0F5] opacity-70 blur-3xl" />
+
+                    <div className="relative z-10">
+
+                        <div className="mb-5 flex items-center justify-between">
+                            <div>
+                                <p className="text-[10px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
+                                    FIND YOUR SERVICE
+                                </p>
+
+                                <h3 className="mt-2 text-lg font-extrabold text-[#302832]">
+                                    {activeService?.name || "Explore Services"}
+                                </h3>
+
+                                <p className="mt-1 text-xs text-[#A39AA0]">
+                                    Choose the service that fits your needs.
+                                </p>
+                            </div>
+
+                            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#FFF0F5] text-[#E62E77]">
+                                <FaWandMagicSparkles size={19} />
+                            </div>
+                        </div>
+
+                        {/* Child Service Cards */}
+                        {childServices.length > 0 ? (
+                            <div className="grid grid-cols-2 gap-3">
+                                {childServices.map((child) => (
+                                    <button
+                                        key={child.name}
+                                        type="button"
+                                        onClick={() =>
+                                            handleNavigate(
+                                                child.name,
+                                                activeCategory
+                                            )
+                                        }
+                                        className="group flex min-h-[115px] flex-col justify-between rounded-2xl border border-[#F0E5EA] bg-white p-4 text-left transition-all duration-200 hover:-translate-y-1 hover:border-[#E62E77] hover:bg-[#FFF8FA] hover:shadow-[0_10px_25px_rgba(230,46,119,0.09)]"
+                                    >
+                                        <div className="flex w-full items-center justify-between">
+                                            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#FFF0F5] text-[#E62E77] transition-colors group-hover:bg-[#E62E77] group-hover:text-white">
+                                                <FaCircleCheck size={15} />
+                                            </div>
+
+                                            <FaArrowUpRightFromSquare
+                                                size={14}
+                                                className="text-[#B8AAB2] transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#E62E77]"
+                                            />
+                                        </div>
+
+                                        <div>
+                                            <p className="text-[12px] font-bold leading-relaxed text-[#443840] transition-colors group-hover:text-[#E62E77]">
+                                                {child.name}
+                                            </p>
+
+                                            <p className="mt-1 text-[10px] text-[#AAA0A6]">
+                                                Explore service
+                                            </p>
+                                        </div>
+                                    </button>
+                                ))}
+                            </div>
+                        ) : (
+                            <div className="rounded-xl border border-dashed border-[#EEDCE4] p-6 text-center">
+                                <p className="text-sm text-[#A69BA2]">
+                                    Select a service to explore more.
+                                </p>
+                            </div>
+                        )}
+                    </div>
+
+                    {/* Bottom CTA */}
+                    <div className="relative z-10 mt-auto pt-6">
+                        <div className="overflow-hidden rounded-2xl bg-gradient-to-r from-[#E62E77] to-[#CB1B65] p-4">
+                            <div className="flex items-center justify-between gap-3">
+                                <div>
+                                    <p className="text-[10px] font-bold uppercase tracking-wider text-white/75">
+                                        MAKE IT MEMORABLE
+                                    </p>
+
+                                    <h4 className="mt-1 text-sm font-extrabold text-white">
+                                        Your perfect event starts here.
+                                    </h4>
+                                </div>
+
+                                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15 text-white">
+                                    <FaWandMagicSparkles size={18} />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
+            {/* =================================
+                BOTTOM BAR
+            ================================= */}
+
+            <div className="flex items-center justify-between border-t border-[#F2E8ED] bg-[#FFFCFD] px-6 py-3">
+                <div className="flex items-center gap-2">
+                    <span className="h-2 w-2 rounded-full bg-[#E62E77]" />
+
+                    <p className="text-[10px] font-medium text-[#9B9097]">
+                        Explore our available event services
+                    </p>
+                </div>
+
+                <div className="flex items-center gap-2 text-[10px] font-bold text-[#E62E77]">
+                    MADE FOR YOUR SPECIAL MOMENTS
+                    <FaArrowRight size={12} />
+                </div>
+            </div>
         </div>
     );
 }

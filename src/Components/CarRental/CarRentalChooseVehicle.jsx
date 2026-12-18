@@ -102,7 +102,7 @@ export default function CarRentalChooseVehicle() {
                     <h4 className="text-sm sm:text-sm font-bold text-[#111318] leading-snug mb-1">
                       {item.title}
                     </h4>
-                    <p className="text-[11px] sm:text-sm text-[#5E6878] leading[145%]">
+                    <p className="text-[12px] sm:text-sm text-[#5E6878] leading[145%]">
                       {item.description}
                     </p>
                   </div>

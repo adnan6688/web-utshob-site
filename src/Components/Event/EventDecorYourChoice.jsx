@@ -15,7 +15,7 @@ const EventDecorYourChoice = () => {
                 {/* Left Column - 70% */}
                 <div className="w-full lg:w-[70%] lg:flex-[7] min-w-0 flex flex-col  space-y-4 ">
 
-                    <span className="text-[11px] font-bold tracking-normal leading-5 text-[#E62E77] uppercase">
+                    <span className="text-[12px] font-bold tracking-normal leading-5 text-[#E62E77] uppercase">
                         CUSTOMER APP
                     </span>
 

@@ -38,7 +38,7 @@ const EventDecorServiceCard = ({
         {/* Action Link */}
         <button
           onClick={onClick}
-          className="text-left text-[11px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto cursor-pointer leading-[16px]"
+          className="text-left text-[12px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto cursor-pointer leading-[16px]"
         >
           {linkText || `View ${title}`}
         </button>

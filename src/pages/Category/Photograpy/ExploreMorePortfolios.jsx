@@ -32,7 +32,7 @@ const ExploreMorePortfolios = ({
                         <button
                             type="button"
                             onClick={onClick}
-                            className="group inline-flex items-center justify-center gap-2 rounded-xl bg-[#E62E77] px-8 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D81B60] hover:shadow-md"
+                            className="group inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#E62E77] px-8 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D81B60] hover:shadow-md"
                         >
                             {buttonText}
 

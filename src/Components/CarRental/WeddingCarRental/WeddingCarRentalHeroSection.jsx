@@ -92,7 +92,7 @@ export default function WeddingCarRentalHeroSection() {
                                 <ImageIcon className="w-4 h-4 text-sky-300" />
                                 <span className="text-sm font-bold tracking-normal">Proposed vehicle photo</span>
                             </div>
-                            <p className="text-[11px] text-gray-200">Provided with each partner quotation</p>
+                            <p className="text-[12px] text-gray-200">Provided with each partner quotation</p>
                         </div>
                     </div>
 

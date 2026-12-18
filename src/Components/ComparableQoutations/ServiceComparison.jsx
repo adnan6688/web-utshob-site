@@ -103,7 +103,7 @@ function QuotationCard({ quotation, selected, onSelect }) {
         {quotation.details.map((detail) => (
           <li
             key={detail}
-            className="flex items-start gap-2 text-[11px] leading-4 text-[#71717A]"
+            className="flex items-start gap-2 text-[12px] leading-4 text-[#71717A]"
           >
             <span
               className={`mt-1 size-1.5 shrink-0 rounded-full transition-colors ${selected ? "bg-[#E62E77]" : "bg-[#2D58C0]"
@@ -207,7 +207,7 @@ export default function ServiceComparison() {
                     title="Design / Reference (if relevant)"
                   />
 
-                  <div className="flex items-center gap-2 rounded-lg bg-[#E62E77] px-3 py-2.5 text-[11px] font-semibold text-white">
+                  <div className="flex items-center gap-2 rounded-lg bg-[#E62E77] px-3 py-2.5 text-[12px] font-semibold text-white">
                     <FaCheckCircle className="shrink-0" />
                     <span>Ready for provider matching</span>
                   </div>

@@ -79,26 +79,26 @@ export default function EventDecor() {
         </div>
       </div>
 
-      <div className={`${sectionClass} my-10`}>
+      <div className={`${sectionClass} my-2 sm:my-10`}>
         <EventDecoratorConsider></EventDecoratorConsider>
       </div>
 
-      <div className='bg-[#FFF1F6] py-10 my-10 '>
+      <div className='bg-[#FFF1F6] py-5 sm:my-10 '>
         <div className={`${sectionClass} `}>
           <EventDecorWhyChoose></EventDecorWhyChoose>
         </div>
       </div>
 
-      <div className={`${sectionClass} sm:my-16 my-10 `}>
+      <div className={`${sectionClass} sm:my-16 my-5 `}>
         <EventDecorRealExperience></EventDecorRealExperience>
       </div>
 
-      <div className={`${sectionClass}  my-20 `}>
+      <div className={`${sectionClass} my-5  sm:my-10 `}>
         <EventDecorCompleteEvent></EventDecorCompleteEvent>
       </div>
 
 
-      <div className={`${sectionClass}  my-20 `}>
+      <div className={`${sectionClass} my-5 sm:my-10 `}>
         <EventDecorAskQuestionEn></EventDecorAskQuestionEn>
       </div>
 

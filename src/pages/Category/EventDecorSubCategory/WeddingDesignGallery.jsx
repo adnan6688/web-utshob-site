@@ -84,7 +84,7 @@ const WeddingDesignGallery = ({
                                     </h3>
 
                                     {design.description && (
-                                        <p className="mt-1 line-clamp-1 text-[11px] text-gray-500">
+                                        <p className="mt-1 line-clamp-1 text-[12px] text-gray-500">
                                             {design.description}
                                         </p>
                                     )}

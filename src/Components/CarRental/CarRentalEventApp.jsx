@@ -111,7 +111,7 @@ export default function CarRentalEventApp({ data = {} }) {
                                         <div className="flex flex-col items-start flex-1">
 
                                             <div
-                                                className={`w-[30px] h-[30px] rounded-full flex items-center justify-center text-[11px] font-semibold mb-3 ${step.highlight
+                                                className={`w-[30px] h-[30px] rounded-full flex items-center justify-center text-[12px] font-semibold mb-3 ${step.highlight
                                                         ? "bg-[#E92D79] text-white"
                                                         : "bg-[#FFF0F5] text-[#F02678]"
                                                     }`}

@@ -92,7 +92,7 @@ const QRCard = ({
 
                         {iosText && (
                             <p
-                                className="text-[11px] leading-normal"
+                                className="text-[12px] leading-normal"
                                 style={{ color: theme.description }}
                             >
                                 {iosText}

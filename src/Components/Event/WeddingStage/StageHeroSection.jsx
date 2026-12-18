@@ -40,7 +40,7 @@ const StageHeroSection = ({
                     {/* Top Content */}
                     <div className="space-y-3 sm:space-y-4">
 
-                        <h1 className="text-xl font-bold leading-normal tracking-normal text-[#111318] sm:text-2xl md:text-3xl">
+                        <h1 className="text-2xl font-bold leading-normal tracking-normal text-[#111318] sm:text-2xl md:text-3xl">
                             {title}
                         </h1>
 
@@ -55,7 +55,7 @@ const StageHeroSection = ({
 
                     {/* Process Steps */}
                     <div className="w-full rounded-full bg-slate-100/80 px-4 py-3 shadow-inner">
-                        <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-3 sm:justify-between">
+                        <div className="flex  items-center justify-center gap-x-1 gap-y-3 sm:justify-between">
 
                             {steps.map((step, index) => {
                                 const StepIcon = step.icon;
@@ -71,7 +71,7 @@ const StageHeroSection = ({
                                                 />
                                             )}
 
-                                            <span className="whitespace-nowrap text-[11px] font-medium text-[#5E6878] sm:text-sm">
+                                            <span className="whitespace-nowrap text-[12px] font-medium text-[#5E6878] sm:text-sm">
                                                 {step.label}
                                             </span>
                                         </div>
@@ -95,14 +95,14 @@ const StageHeroSection = ({
                         <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
                             <Button
                                 type="button"
-                                className="flex-1 rounded-lg bg-[#E62E77] px-6 py-3.5 text-sm text-white transition-colors duration-200 hover:bg-[#D81B60] sm:text-[15px]"
+                                className="flex-1 w-full sm:w-auto rounded-lg bg-[#E62E77] px-6 py-3.5 text-sm text-white transition-colors duration-200 hover:bg-[#D81B60] sm:text-[15px]"
                             >
                                 Get Wedding Stage Quotations
                             </Button>
 
                             <Button
                                 type="button"
-                                className="flex-1 rounded-lg border border-[#E62E77] px-6 py-3.5 text-sm text-[#E62E77] shadow-none transition-colors duration-200 hover:bg-pink-50 sm:text-[15px]"
+                                className="flex-1 w-full sm:w-auto rounded-lg border border-[#E62E77] px-6 py-3.5 text-sm text-[#E62E77] shadow-none transition-colors duration-200 hover:bg-pink-50 sm:text-[15px]"
                             >
                                 Explore Wedding Stage in App
                             </Button>

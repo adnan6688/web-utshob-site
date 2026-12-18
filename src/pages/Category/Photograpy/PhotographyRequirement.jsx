@@ -141,7 +141,7 @@ export default function PhotographyRequirement({
                                 </div>
 
                                 <p
-                                    className={`text-[11px] leading-relaxed sm:text-sm ${isActive ? "text-white/90" : "text-gray-500"
+                                    className={`text-[12px] leading-relaxed sm:text-sm ${isActive ? "text-white/90" : "text-gray-500"
                                         }`}
                                 >
                                     {step.description}
@@ -208,7 +208,7 @@ export default function PhotographyRequirement({
                                         : "bg-white"
                                         }`}
                                 >
-                                    <h4 className="text-[11px] font-bold leading-snug text-[#252525] sm:text-sm">
+                                    <h4 className="text-[12px] font-bold leading-snug text-[#252525] sm:text-sm">
                                         {item.title}
                                     </h4>
 

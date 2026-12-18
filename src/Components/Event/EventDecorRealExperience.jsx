@@ -111,7 +111,7 @@ const StatItem = ({
 
                 {/* Description */}
                 {description && (
-                    <p className="text-[11px] leading-[16px] text-[#5E6878]">
+                    <p className="text-[12px] leading-[16px] text-[#5E6878]">
                         {description}
                     </p>
                 )}

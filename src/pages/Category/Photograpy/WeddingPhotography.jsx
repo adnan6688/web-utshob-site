@@ -38,6 +38,7 @@ import WhyChooseUtshobWeddingPhotography from './WhyChooseUtshobWeddingPhotograp
 import EventDecorRealExperience from '../../../Components/Event/EventDecorRealExperience';
 import RelatedServices from './RelatedServices';
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
+import Path from '../../../Components/Shared/Path';
 
 
 
@@ -192,9 +193,7 @@ export default function WeddingPhotography() {
     return (
         <div id='photography'>
 
-
-
-
+            <Path from={'Home / Photography '} to={'Wedding Photograpy'}></Path>
 
             <div className={`${sectionClass}  sm:py-5 `}>
                 <StageHeroSection

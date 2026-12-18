@@ -70,7 +70,7 @@ const WhyChooseUtshobWeddingPhotography = ({
                             </div>
 
                             {/* Description */}
-                            <p className="mt-2 text-[11px] leading-[17px] text-[#858B94]">
+                            <p className="mt-2 text-[12px] leading-[17px] text-[#858B94]">
                                 {feature.description}
                             </p>
                         </article>
