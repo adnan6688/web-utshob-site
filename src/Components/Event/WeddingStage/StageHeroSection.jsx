@@ -56,7 +56,7 @@ const StageHeroSection = ({
 
                     {/* Process Steps */}
                     <div className="w-full rounded-full bg-slate-100/80 px-4 py-3 shadow-inner">
-                        <div className="flex  items-center justify-center gap-x-1 gap-y-3 sm:justify-between">
+                        <div className="flex flex-wrap items-center justify-center gap-x-1 gap-y-3 sm:justify-between">
 
                             {steps.map((step, index) => {
                                 const StepIcon = step.icon;

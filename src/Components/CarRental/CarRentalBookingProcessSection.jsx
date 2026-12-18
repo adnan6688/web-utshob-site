@@ -51,7 +51,7 @@ export default function CarRentalBookingProcessSection() {
         <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#111318] mb-2 tracking-normal">
           How Car Rental Booking Works on Utshob
         </h2>
-        <p className="text-sm sm:text-base font-medium text-pink-600">
+        <p className="text-sm flex flex-wrap sm:text-base font-medium text-pink-600">
           Define Requirement → Relevant Partners Bid → Compare → Book
         </p>
       </div>
