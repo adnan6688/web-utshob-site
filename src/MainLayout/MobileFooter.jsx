@@ -23,7 +23,7 @@ const MobileFooter = () => {
                             Download App
                         </p>
 
-                        <p className="text-[10] font-semibold">
+                        <p className="text-[10px] font-semibold">
                             2,000+ Event Services provided all over Bangladesh
                         </p>
                     </div>
