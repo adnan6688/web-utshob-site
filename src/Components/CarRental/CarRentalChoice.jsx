@@ -34,12 +34,24 @@ const CarRentalChoice = () => {
                     {/* Action Buttons */}
                     <div className="flex flex-wrap items-center gap-4 w-full">
                         <Button
+                            onClick={() =>
+                                window.open(
+                                    "https://play.google.com/store/apps/details?id=xyz.Utshob",
+                                    "_blank"
+                                )
+                            }
                             className="w-full text-[14px] sm:w-auto px-6 py-3.5 bg-[#E62E77] hover:bg-[#d42c5f] text-white rounded-lg"
                         >
                             Get Car Rental Quotations in the Utshob App
                         </Button>
 
                         <Button
+                            onClick={() =>
+                                window.open(
+                                    "https://play.google.com/store/apps/details?id=xyz.Utshob",
+                                    "_blank"
+                                )
+                            }
                             className="w-full text-[14px] sm:w-auto px-6 py-3.5 bg-white border-2 border-[#E62E77] text-[#E62E77] hover:bg-pink-50 rounded-lg"
                         >
                             Open Utshob App
