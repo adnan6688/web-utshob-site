@@ -4,7 +4,7 @@ import mobileImage from '../../assets/web Images/Hero image/heroimage.webp';
 import Button from '../Shared/Button';
 import { IoLogoGooglePlaystore } from "react-icons/io5";
 import { BsApple } from "react-icons/bs";
-import { FaArrowRightLong } from "react-icons/fa6";
+import { FaApple, FaArrowRightLong } from "react-icons/fa6";
 
 
 const CarRentalChoice = () => {
@@ -107,7 +107,24 @@ const CarRentalChoice = () => {
                         </a>
 
 
+                        {/* App Store - Coming Soon */}
+                        <div
+                            aria-label="App Store - Coming Soon"
+                            aria-disabled="true"
+                            className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] opacity-50 cursor-not-allowed"
+                        >
+                            <FaApple className="text-2xl text-white shrink-0" />
 
+                            <span className="flex flex-col text-left leading-none">
+                                <span className="text-[9px] text-white uppercase">
+                                    Coming Soon
+                                </span>
+
+                                <span className="text-sm font-semibold mt-1">
+                                    App Store
+                                </span>
+                            </span>
+                        </div>
 
                     </div>
                 </div>

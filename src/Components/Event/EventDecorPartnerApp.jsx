@@ -3,6 +3,7 @@ import React from 'react';
 import { IoLogoGooglePlaystore } from 'react-icons/io5';
 import { BsApple } from 'react-icons/bs';
 import mobileImage from '../../assets/uthosob-partner.webp';
+import { FaApple } from 'react-icons/fa6';
 
 const EventDecorPartnerApp = () => {
     return (
@@ -55,22 +56,25 @@ const EventDecorPartnerApp = () => {
                             </a>
 
                             {/* App Store */}
-                            {/* <a
-                                href="#app-store"
-                                aria-label="Download Utshob on the App Store"
-                                className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] hover:bg-black transition-colors"
+                            {/* App Store - Coming Soon */}
+                            <div
+                                aria-label="App Store - Coming Soon"
+                                aria-disabled="true"
+                                className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] opacity-50 cursor-not-allowed"
                             >
-                                <BsApple className="text-2xl text-white shrink-0" />
+                                <FaApple className="text-2xl text-white shrink-0" />
 
-                                <div className="flex flex-col text-left leading-none">
-                                    <span className="text-[9px] text-[#5C6370]">
-                                        Download on the
+                                <span className="flex flex-col text-left leading-none">
+                                    <span className="text-[9px] text-white uppercase">
+                                        Coming Soon
                                     </span>
+
                                     <span className="text-sm font-semibold mt-1">
                                         App Store
                                     </span>
-                                </div>
-                            </a> */}
+                                </span>
+                            </div>
+
 
                         </div>
                     </div>
