@@ -1,4 +1,5 @@
 import React from 'react';
+import Button from '../Shared/Button';
 
 export default function CarRentalBookingProcessSection() {
   const steps = [
@@ -83,12 +84,14 @@ export default function CarRentalBookingProcessSection() {
 
       {/* Call To Action Button */}
       <div>
-        <button
-          type="button"
-          className="bg-pink-600 w-full sm:w-fit hover:bg-pink-700 text-white font-semibold text-sm sm:text-sm px-6 py-3 rounded-xl  transition-colors duration-200"
+        <Button
+          href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-xl w-full sm:w-fit bg-[#D61F68] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-300 sm:text-sm"
         >
           Get Car Rental Quotations in the App
-        </button>
+        </Button>
       </div>
     </section>
   );

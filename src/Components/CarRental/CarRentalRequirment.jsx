@@ -127,8 +127,10 @@ export default function CarRentalRequirment() {
             </div>
             <div className='mt-5 sm:mt-7'>
                 <Button
-                    type="button"
-                    className="rounded-xl w-full  sm:w-fit bg-[#D61F68] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-300 sm:text-sm"
+                    href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-xl w-full sm:w-fit bg-[#D61F68] px-5 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-300 sm:text-sm"
                 >
                     Get Car Rental Quotations in the App
                 </Button>
