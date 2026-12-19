@@ -48,7 +48,7 @@ const servicesData = [
     description: 'Compare simple floral, premium floral and customized decoration options for different types of wedding cars.',
     image: '/images/event/carDecor.webp',
     imageAlt: 'Wedding car decoration',
-    link: "/decoratore-car-rental"
+    link: "car-rental/decoratore-car-rental"
   },
   {
     id: 6,
