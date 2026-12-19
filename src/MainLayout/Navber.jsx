@@ -11,6 +11,7 @@ const Navbar = () => {
 
     const {
         scroll,
+        eventServicesRef,
         serviceRef,
         partnerRef,
         howRef,
@@ -22,7 +23,7 @@ const Navbar = () => {
         {
             label: "Event Services",
             path: "/",
-            ref: null,
+            ref: eventServicesRef,
         },
         {
             label: "Planning Solutions",
