@@ -125,22 +125,6 @@ const StageHeroSection = ({
                             height="600"
                             className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
                         />
-
-                        {/* Image Overlay */}
-                        <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-pink-900/60 via-transparent to-transparent p-6 text-center text-white">
-
-                            <div className="mx-auto mb-2 inline-flex items-center justify-center rounded-full bg-[#E62E77] p-3 shadow-lg">
-                                <Sparkles className="h-5 w-5 text-white" />
-                            </div>
-
-                            <h3 className="text-lg font-semibold text-white shadow-sm">
-                                Best real Utshob wedding stage decoration
-                            </h3>
-
-                            <p className="mt-1 text-sm font-light text-pink-100">
-                                Hero · real verified work
-                            </p>
-                        </div>
                     </div>
                 </div>
 

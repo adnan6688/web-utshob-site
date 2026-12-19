@@ -1,5 +1,6 @@
 import React from 'react';
 import EventDecorServiceCard from './EventDecorServiceCard';
+import AuthHooks from '../Shared/Hook/AuthHooks';
 
 
 
@@ -118,6 +119,11 @@ const servicesData = [
 
 
 const EventServicesSection = () => {
+
+const {Event_Decoration_ServicesRef} = AuthHooks()
+
+
+
   return (
     <section className="bg-[#F8F9FA] px-0 sm:px-4 lg:px-0">
       <div className="">
