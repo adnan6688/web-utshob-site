@@ -101,14 +101,14 @@ export default function MicroBusPage() {
 
             <div className='bg-[#FFF1F6] py-10'>
                 <div className={`${sectionClass} `}>
-                    <QuestionAns bg='white' faqs={faqsEn} en_Or_bn={'en'} title={'English FAQ'} limit={10}></QuestionAns>
+                    <QuestionAns bg='white' faqs={faqsEn} en_Or_bn={'en'} title={'HiAce Rental - FAQs'} limit={10}></QuestionAns>
                 </div>
 
             </div>
 
             <div className='bg-[#EDF8FF] py-10'>
                 <div className={`${sectionClass} `}>
-                    <QuestionAns bg='white' faqs={microbusRentalFAQs} en_Or_bn={'en'} title={'বাংলা AEO'} limit={10}></QuestionAns>
+                    <QuestionAns bg='white' faqs={microbusRentalFAQs} en_Or_bn={'en'} title={'HiAce Rental নিয়ে প্রশ্ন ও উত্তর'} limit={10}></QuestionAns>
                 </div>
 
             </div>

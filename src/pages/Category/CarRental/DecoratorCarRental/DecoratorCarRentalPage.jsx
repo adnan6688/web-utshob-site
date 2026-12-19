@@ -44,7 +44,7 @@ const DEFAULT_DECORATED_WEDDING_CAR_FAQ_DATA = {
   ],
 };
 const DEFAULT_DECORATED_WEDDING_CAR_BANGLA_FAQ_DATA = {
-  title: 'বাংলা AEO',
+  title: 'Microbus Rental নিয়ে প্রশ্ন ও উত্তর',
 
   faqs: [
     {
