@@ -96,7 +96,7 @@ const DEFAULT_USES_DATA = {
 };
 
 const DEFAULT_NOAH_FAQ_DATA = {
-  title: 'English FAQ',
+  title: 'Noah Car Rental - FAQs',
 
   faqs: [
     {
@@ -127,7 +127,7 @@ const DEFAULT_NOAH_FAQ_DATA = {
 };
 
 const DEFAULT_NOAH_BANGLA_FAQ_DATA = {
-  title: 'বাংলা AEO',
+  title: 'Noah Car Rental নিয়ে প্রশ্ন ও উত্তর',
 
   faqs: [
     {
