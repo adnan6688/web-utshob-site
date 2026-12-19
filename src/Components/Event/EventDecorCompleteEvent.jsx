@@ -13,6 +13,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/photo/memories.webp",
             imageAlt: "Photography and videography services",
             placeholderBg: "bg-[#FFF0F5]",
+            link: '/photography-videography'
         },
         {
             id: 2,
@@ -21,6 +22,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/car/car.webp",
             imageAlt: "Wedding and event car rental",
             placeholderBg: "bg-[#F0F8FF]",
+            link: "/car-rental"
         },
         {
             id: 3,
@@ -29,6 +31,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/cake/cake.webp",
             imageAlt: "Event and birthday cakes",
             placeholderBg: "bg-[#FFF0F5]",
+            link: ""
         },
         {
             id: 4,
@@ -37,6 +40,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/band/bandParty.webp",
             imageAlt: "Rides and band party services",
             placeholderBg: "bg-[#F0F8FF]",
+            link: ""
         },
         {
             id: 5,
@@ -45,6 +49,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/event/evenRental.webp",
             imageAlt: "Event rental and support services",
             placeholderBg: "bg-[#FFF0F5]",
+            link: ""
         },
         {
             id: 6,
@@ -53,6 +58,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/event/wedding-stage.png",
             imageAlt: "Event catering and food services",
             placeholderBg: "bg-[#F0F8FF]",
+            link: ""
         },
         {
             id: 7,
@@ -61,6 +67,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/event/wedding-stage.png",
             imageAlt: "Sound and DJ system for events",
             placeholderBg: "bg-[#FFF0F5]",
+            link: ""
         },
         {
             id: 8,
@@ -69,6 +76,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/event/wedding-stage.png",
             imageAlt: "Event fireworks and lighting",
             placeholderBg: "bg-[#F0F8FF]",
+            link: ""
         },
         {
             id: 9,
@@ -77,6 +85,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/event/wedding-stage.png",
             imageAlt: "Bridal makeup and styling services",
             placeholderBg: "bg-[#FFF0F5]",
+            link: ""
         },
         {
             id: 10,
@@ -85,6 +94,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/event/wedding-stage.png",
             imageAlt: "Event invitation and printing services",
             placeholderBg: "bg-[#F0F8FF]",
+            link: ""
         },
     ],
 }) => {
@@ -105,7 +115,6 @@ const EventDecorCompleteEvent = ({
                 {title}
             </h2>
 
-            {/* Services Grid */}
             {/* Services Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 mb-10">
 
@@ -154,16 +163,18 @@ const EventDecorCompleteEvent = ({
                         </div>
 
                         {/* Explore Link */}
-                        <div className="pt-2">
-                            <a
-                                href={`#${service.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
-                                aria-label={`Explore ${service.title}`}
-                                className="inline-flex items-center gap-1.5 text-[#E62E77] font-semibold text-sm group transition-colors duration-300 hover:text-[#CC0166]"
-                            >
-                                Explore
-                                <FaArrowRight className="text-[12px] transition-transform duration-300 group-hover:translate-x-1" />
-                            </a>
-                        </div>
+                        {service.link && (
+                            <div className="pt-2">
+                                <a
+                                    href={service.link}
+                                    aria-label={`Explore ${service.title}`}
+                                    className="inline-flex items-center gap-1.5 text-[#E62E77] font-semibold text-sm group transition-colors duration-300 hover:text-[#CC0166]"
+                                >
+                                    Explore
+                                    <FaArrowRight className="text-[12px] transition-transform duration-300 group-hover:translate-x-1" />
+                                </a>
+                            </div>
+                        )}
                     </div>
                 ))}
 
