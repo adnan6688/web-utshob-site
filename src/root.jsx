@@ -22,8 +22,15 @@ const gtagScript = `
 
   gtag('js', new Date());
 
+  const hostname = window.location.hostname;
+
+  const cookieDomain = hostname.endsWith('.vercel.app')
+    || hostname === 'vercel.app'
+      ? 'none'
+      : 'auto';
+
   gtag('config', 'G-80CSQ257TF', {
-    cookie_domain: 'auto',
+    cookie_domain: cookieDomain,
     send_page_view: true
   });
 `;
