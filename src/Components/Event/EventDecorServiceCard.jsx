@@ -7,7 +7,7 @@ const EventDecorServiceCard = ({
   image,
   imageAlt,
   linkText,
-  onClick
+  link
 }) => {
   return (
     <div className="bg-white rounded-xl border border-[#E2E6EB] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.07)] transition-all duration-300 flex flex-col overflow-hidden">
@@ -36,12 +36,14 @@ const EventDecorServiceCard = ({
         </div>
 
         {/* Action Link */}
-        <button
-          onClick={onClick}
-          className="text-left text-[12px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto cursor-pointer leading-[16px]"
-        >
-          {linkText || `View ${title}`}
-        </button>
+        {link && (
+          <a
+            href={link}
+            className="text-left text-[12px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto leading-[16px]"
+          >
+            {linkText || `View ${title}`}
+          </a>
+        )}
 
       </div>
     </div>

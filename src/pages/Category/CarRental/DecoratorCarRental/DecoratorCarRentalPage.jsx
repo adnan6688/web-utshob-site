@@ -98,12 +98,22 @@ const DEFAULT_DECORATED_WEDDING_CAR_NEED_HELP_DATA = {
   description:
     'Define the vehicle, decoration and preparation-time requirement together and compare the actual vehicle proposals before choosing.',
   buttonText: 'Get Decorated Wedding Car Quotations',
-  onClick: null,
+  onClick: () => {
+    window.open(
+      'https://play.google.com/store/apps/details?id=xyz.utshob.partner',
+      '_blank',
+      'noopener,noreferrer'
+    );
+  },
   layout: 'column',
 };
 export default function DecoratorCarRentalPage() {
 
   const sectionClass = "mx-auto max-w-[1180px] px-4 sm:px-0 py-8";
+
+
+
+  https://play.google.com/store/apps/details?id=xyz.utshob.partner
   return (
     <div id="decoratore-car-rental" >
 
