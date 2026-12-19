@@ -105,13 +105,13 @@ const StatItem = ({
 
             <div>
                 {/* Title */}
-                <h4 className="mb-1 text-[12px] font-semibold leading-[18px] text-[#111318]">
+                <h4 className="mb-1 text-[14px] font-semibold leading-[18px] text-[#111318]">
                     {title}
                 </h4>
 
                 {/* Description */}
                 {description && (
-                    <p className="text-[12px] leading-[16px] text-[#5E6878]">
+                    <p className="text-[14px]  text-[#5E6878]">
                         {description}
                     </p>
                 )}

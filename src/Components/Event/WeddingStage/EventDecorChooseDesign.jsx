@@ -14,10 +14,10 @@ const EventDecorChooseDesign = () => {
           Choose a Design or Upload Your Own
         </h2>
         <div className="flex flex-col items-center sm:flex-row  sm:items-start sm:gap-2 mt-2">
-          <span className="bg-[#FFF1F6] text-[#E91E63] text-[12px] sm:text-sm font-semibold px-2.5 py-1 rounded-full uppercase tracking-normal">
+          <span className="bg-[#FFF1F6] text-[#E91E63] text-[14px] sm:text-sm font-semibold px-2.5 py-1 rounded-full uppercase tracking-normal">
             IN THE UTSHOB APP
           </span>
-          <span className="text-[12px] sm:text-[13px] text-[#667085] leading-[19px]">
+          <span className="text-[14px] sm:text-[13px] text-[#667085] leading-[19px]">
             These are two ways to define the design before providers bid.
           </span>
         </div>

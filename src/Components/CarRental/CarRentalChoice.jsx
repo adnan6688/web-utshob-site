@@ -3,7 +3,6 @@ import React from 'react';
 import mobileImage from '../../assets/web Images/Hero image/heroimage.webp';
 import Button from '../Shared/Button';
 import { IoLogoGooglePlaystore } from "react-icons/io5";
-import { BsApple } from "react-icons/bs";
 import { FaApple, FaArrowRightLong } from "react-icons/fa6";
 
 
@@ -15,7 +14,7 @@ const CarRentalChoice = () => {
                 {/* Left Column - 70% */}
                 <div className="w-full lg:w-[70%] lg:flex-[7] min-w-0 flex flex-col  space-y-4 ">
 
-                    <span className="text-[12px] font-bold tracking-normal leading-5 text-[#E62E77] uppercase">
+                    <span className="text-[14px] font-bold tracking-normal leading-5 text-[#E62E77] uppercase">
                         CUSTOMER APP
                     </span>
 
@@ -96,7 +95,7 @@ const CarRentalChoice = () => {
                             <IoLogoGooglePlaystore className="text-2xl text-[#34A853] shrink-0" />
 
                             <span className="flex flex-col text-left leading-none">
-                                <span className="text-[9px] text-white uppercase">
+                                <span className="text-[14px] text-white uppercase">
                                     GET IT ON
                                 </span>
 
@@ -116,7 +115,7 @@ const CarRentalChoice = () => {
                             <FaApple className="text-2xl text-white shrink-0" />
 
                             <span className="flex flex-col text-left leading-none">
-                                <span className="text-[9px] text-white uppercase">
+                                <span className="text-[14px] text-white uppercase">
                                     Coming Soon
                                 </span>
 

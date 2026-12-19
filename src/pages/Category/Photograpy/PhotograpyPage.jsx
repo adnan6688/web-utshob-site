@@ -122,7 +122,7 @@ const photographyServices = [
         links: [
             {
                 label: "Explore Wedding Shoot",
-                href: "#explore",
+                href: "wedding-shoot",
             },
         ],
         icon: "camera",

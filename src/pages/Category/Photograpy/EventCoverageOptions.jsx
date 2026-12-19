@@ -96,7 +96,7 @@ export default function EventCoverageOptions({
                 {/* Card Heading */}
                 <div className="flex items-start gap-3">
                   <span
-                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12px] font-bold transition-colors ${isActive
+                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[14px] font-bold transition-colors ${isActive
                         ? "bg-[#E62E77] text-white"
                         : "bg-[#FFF1F6] text-[#D62B75]"
                       }`}
@@ -117,7 +117,7 @@ export default function EventCoverageOptions({
                 {/* Highlight */}
                 {item.highlight && (
                   <div
-                    className={`mt-auto rounded-lg px-3 py-3  text-[13px] leading-relaxed sm:text-[12px] ${isActive
+                    className={`mt-auto rounded-lg px-3 py-3  text-[13px] leading-relaxed sm:text-[14px] ${isActive
                         ? "bg-white/80 text-[#D62B75]"
                         : "bg-[#F4F5F6] text-[#505966]"
                       }`}
@@ -128,7 +128,7 @@ export default function EventCoverageOptions({
 
                 {/* Footer */}
                 {item.footer && (
-                  <p className="mt-3  text-[13px] leading-[1.7] text-[#69717C] sm:text-[12px]">
+                  <p className="mt-3  text-[13px] leading-[1.7] text-[#69717C] sm:text-[14px]">
                     {item.footer}
                   </p>
                 )}
@@ -146,7 +146,7 @@ export default function EventCoverageOptions({
             className="inline-flex w-full items-center justify-center gap-3 rounded-lg bg-[#E62E77] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#CC1766] hover:shadow-md active:scale-[0.98] sm:w-auto sm:min-w-[185px]"
           >
             {buttonText}
-            <FaArrowRight className="shrink-0 text-[12px]" />
+            <FaArrowRight className="shrink-0 text-[14px]" />
           </a>
         </div>
 

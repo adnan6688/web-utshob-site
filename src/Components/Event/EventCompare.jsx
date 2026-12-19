@@ -62,7 +62,7 @@ const EventCompare = () => {
                 <h3 className="text-[16px] font-bold leading-[23px] text-[#111318] mb-2">
                   {item.title}
                 </h3>
-                <p className="text-[#59606C]   text-[12px] leading-[18px] tracking-normal">
+                <p className="text-[#59606C]   text-[14px] leading-[18px] tracking-normal">
                   {item.description}
                 </p>
               </div>

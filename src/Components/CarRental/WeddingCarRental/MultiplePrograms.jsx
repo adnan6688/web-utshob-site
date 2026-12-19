@@ -55,7 +55,7 @@ export default function MultiplePrograms() {
                 {/* Number Badge */}
                 <div className="mb-4">
                   <span
-                    className={`inline-block ${program.badgeBg} ${program.badgeText} text-[12px] font-bold tracking-normal px-2.5 py-1 rounded-full`}
+                    className={`inline-block ${program.badgeBg} ${program.badgeText} text-[14px] font-bold tracking-normal px-2.5 py-1 rounded-full`}
                   >
                     {program.number}
                   </span>

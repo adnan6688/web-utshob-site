@@ -71,7 +71,7 @@ export default function ChooseWeddingVehicle() {
               {/* Badge */}
               <div className="mb-4">
                 <span
-                  className={`inline-block ${card.badgeBg} ${card.badgeColor} text-[12px] font-bold tracking-normal uppercase px-2.5 py-1 rounded-full border border-pink-100/50`}
+                  className={`inline-block ${card.badgeBg} ${card.badgeColor} text-[14px] font-bold tracking-normal uppercase px-2.5 py-1 rounded-full border border-pink-100/50`}
                 >
                   {card.badge}
                 </span>

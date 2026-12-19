@@ -26,11 +26,11 @@ const EventDecorServiceCard = ({
       <div className="p-2 sm:p-5 flex flex-col justify-between flex-grow">
 
         <div>
-          <h3 className="text-[12px]  sm:text-[15px] font-semibold text-[#111318] mb-2 leading-snug">
+          <h3 className="text-[14px]  sm:text-[15px] font-semibold text-[#111318] mb-2 leading-snug">
             {title}
           </h3>
 
-          <p className="text-[12px] text-[#59606C]   leading-[17px] mb-3 sm:mb-6">
+          <p className="text-[14px] text-[#59606C]   leading-[17px] mb-3 sm:mb-6">
             {description}
           </p>
         </div>
@@ -39,7 +39,7 @@ const EventDecorServiceCard = ({
         {link && (
           <a
             href={link}
-            className="text-left text-[12px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto leading-[16px]"
+            className="text-left text-[14px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto leading-[16px]"
           >
             {linkText || `View ${title}`}
           </a>

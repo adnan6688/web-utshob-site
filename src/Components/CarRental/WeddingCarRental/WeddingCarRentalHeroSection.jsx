@@ -18,7 +18,7 @@ export default function WeddingCarRentalHeroSection() {
                 <div className="lg:col-span-7 flex flex-col justify-center">
                     {/* Top Badge */}
                     <div className="mb-3">
-                        <span className="inline-block bg-pink-50 text-pink-600 text-[12px] sm:text-sm font-bold tracking-normalr uppercase px-3 py-1 rounded-full border border-pink-100">
+                        <span className="inline-block bg-pink-50 text-pink-600 text-[14px] sm:text-sm font-bold tracking-normalr uppercase px-3 py-1 rounded-full border border-pink-100">
                             WEDDING TRANSPORT PARENT HUB
                         </span>
                     </div>
@@ -66,7 +66,7 @@ export default function WeddingCarRentalHeroSection() {
                 {/* Right Column - Card Component */}
                 <div className="lg:col-span-5 bg-[#F4F6F8] border border-[#DCE3EA] rounded-3xl p-6 sm:p-8">
                     {/* Card Badge */}
-                    <span className="inline-flex w-fit items-center rounded-full bg-[#FFFFFF] px-2.5 py-1 text-[12px] font-bold tracking-normalr text-pink-600 uppercase mb-3">
+                    <span className="inline-flex w-fit items-center rounded-full bg-[#FFFFFF] px-2.5 py-1 text-[14px] font-bold tracking-normalr text-pink-600 uppercase mb-3">
                         ACTUAL PROPOSAL PROOF
                     </span>
                     {/* Card Title */}
@@ -92,7 +92,7 @@ export default function WeddingCarRentalHeroSection() {
                                 <ImageIcon className="w-4 h-4 text-sky-300" />
                                 <span className="text-sm font-bold tracking-normal">Proposed vehicle photo</span>
                             </div>
-                            <p className="text-[12px] text-gray-200">Provided with each partner quotation</p>
+                            <p className="text-[14px] text-gray-200">Provided with each partner quotation</p>
                         </div>
                     </div>
 
@@ -103,7 +103,7 @@ export default function WeddingCarRentalHeroSection() {
                                 key={idx}
                                 className="bg-white rounded-xl p-3 border border-[#DCE3EA]  flex flex-col justify-center"
                             >
-                                <span className="inline-flex w-fit rounded-full bg-[#FFF1F6] px-3 py-1 text-[9px] font-bold text-pink-600 tracking-normalr uppercase mb-0.5">
+                                <span className="inline-flex w-fit rounded-full bg-[#FFF1F6] px-3 py-1 text-[14px] font-bold text-pink-600 tracking-normalr uppercase mb-0.5">
                                     PROOF
                                 </span>
                                 <span className="text-sm font-bold text-[#111318]">

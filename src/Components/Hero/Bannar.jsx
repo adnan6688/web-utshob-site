@@ -21,7 +21,7 @@ const Bannar = () => {
         data-aos="fade-right"
         className="w-full space-y-[14px] text-start sm:px-0 sm:text-left md:w-[65%]"
       >
-        <p className="text-[12px] bg-[#FFF1F6] rounded-l-full rounded-r-full w-fit p-2 font-semibold leading-[145%] tracking-normal">
+        <p className="text-[14px] bg-[#FFF1F6] rounded-l-full rounded-r-full w-fit p-2 font-semibold leading-[145%] tracking-normal">
           Event App মানেই Utshob.xyz
         </p>
 

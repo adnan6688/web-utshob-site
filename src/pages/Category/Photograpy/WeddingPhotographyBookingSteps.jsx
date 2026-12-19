@@ -54,7 +54,7 @@ const WeddingPhotographyBookingSteps = ({
                     </h2>
 
                     {badge && (
-                        <span className="w-fit shrink-0 rounded-full bg-white px-4 py-2 text-center text-[12px] font-medium leading-normal text-[#E62E77] shadow-sm">
+                        <span className="w-fit shrink-0 rounded-full bg-white px-4 py-2 text-center text-[14px] font-medium leading-normal text-[#E62E77] shadow-sm">
                             {badge}
                         </span>
                     )}

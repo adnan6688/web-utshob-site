@@ -83,7 +83,7 @@ export default function CarRentalExploreOptions() {
                 <ImageIcon className="w-4 h-4" />
               </div>
               <div>
-                <h3 className="text-[12px] font-bold tracking-normalr text-pink-600 uppercase block">
+                <h3 className="text-[14px] font-bold tracking-normalr text-pink-600 uppercase block">
                   WEBSITE IMAGE RULE
                 </h3>
                 <h3 className="text-base font-bold text-[#111318] leading-normal">
@@ -108,7 +108,7 @@ export default function CarRentalExploreOptions() {
                 <ShieldCheck className="w-4 h-4" />
               </div>
               <div>
-                <span className="text-[12px] font-bold tracking-normalr text-pink-600 uppercase block">
+                <span className="text-[14px] font-bold tracking-normalr text-pink-600 uppercase block">
                   PARTNER BID PROOF
                 </span>
                 <h3 className="text-base font-bold text-[#111318] leading-normal">

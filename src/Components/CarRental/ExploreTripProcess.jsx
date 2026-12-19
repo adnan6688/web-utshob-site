@@ -77,7 +77,7 @@ export default function ExploreTripProcess() {
 
               {/* Footer Tags / Links */}
               <div className="pt-4 border-t border-gray-200/60">
-                <span className="text-[12px]  leading-3 font-semibold text-[#D61F68] block">
+                <span className="text-[14px]  leading-3 font-semibold text-[#D61F68] block">
                   {item.footerText}
                 </span>
               </div>

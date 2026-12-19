@@ -65,7 +65,7 @@ export default function CarRentalHero({ data = {} }) {
                 <div className="flex w-full flex-col gap-5 lg:w-[52%]">
 
                     <div>
-                        <h1 className="mb-3 text-2xl font-bold text-[#111318] sm:text-[38px] lg:leading-[52px]">
+                        <h1 className="mb-3 text-2xl font-bold text-[#111318] sm:text-[32px] lg:leading-[52px]">
                             {title}
                         </h1>
 
@@ -75,7 +75,7 @@ export default function CarRentalHero({ data = {} }) {
                     </div>
 
                     {/* Process Steps */}
-                    <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-[12px] font-semibold text-[#111318] sm:mt-9 sm:text-sm">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-[14px] font-semibold text-[#111318] sm:mt-9 sm:text-sm">
                         {steps.map((step, index) => (
                             <React.Fragment key={`${step}-${index}`}>
                                 <span>{step}</span>

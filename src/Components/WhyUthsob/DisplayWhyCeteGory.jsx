@@ -25,7 +25,7 @@ const DisplayWhyCeteGory = ({item}) => {
                     />
                 </div>
                 <div className="flex justify-center mt-2">
-                    <p className="text-[12px] sm:text-[12px] text-center font-medium md:text-[15px]">{item?.title}</p>
+                    <p className="text-[14px] sm:text-[14px] text-center font-medium md:text-[15px]">{item?.title}</p>
                 </div>
             </div>
         </div>

@@ -60,7 +60,7 @@ const WhyChooseUtshobWeddingPhotography = ({
                             {/* Number + Title */}
                             <div className="flex items-start gap-2.5">
 
-                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-[12px] font-bold text-[#E62E77] transition-colors duration-200 group-hover:bg-[#E62E77] group-hover:text-white">
+                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F5] text-[14px] font-bold text-[#E62E77] transition-colors duration-200 group-hover:bg-[#E62E77] group-hover:text-white">
                                     {feature.number}
                                 </span>
 
@@ -70,7 +70,7 @@ const WhyChooseUtshobWeddingPhotography = ({
                             </div>
 
                             {/* Description */}
-                            <p className="mt-2 text-[12px] leading-[17px] text-[#858B94]">
+                            <p className="mt-2 text-[14px] leading-[17px] text-[#858B94]">
                                 {feature.description}
                             </p>
                         </article>

@@ -291,7 +291,7 @@ export default function Megamenu({
                         )}
 
                         <div>
-                            <p className="text-[10px] font-bold uppercase tracking-[2px] text-[#E62E77]">
+                            <p className="text-[13px] font-bold uppercase tracking-[2px] text-[#E62E77]">
                                 EXPLORE UTSHOB
                             </p>
 
@@ -322,7 +322,7 @@ export default function Megamenu({
                     {mobileStep === "categories" && (
                         <div className="space-y-3">
 
-                            <p className="mb-3 text-xs text-[#99919A]">
+                            <p className="mb-3 text-sm text-[#99919A]">
                                 Choose what you are planning for.
                             </p>
 
@@ -350,7 +350,7 @@ export default function Megamenu({
                                                 {category}
                                             </h4>
 
-                                            <p className="mt-1 text-[11px] text-[#99919A]">
+                                            <p className="mt-1 text-[14px] text-[#99919A]">
                                                 {config.subtitle}
                                             </p>
                                         </div>
@@ -370,7 +370,7 @@ export default function Megamenu({
                         <div className="space-y-3">
 
                             <div className="mb-4 rounded-xl bg-[#FFF1F6] p-3">
-                                <p className="text-xs leading-relaxed text-[#A64B70]">
+                                <p className="text-sm leading-relaxed text-[#A64B70]">
                                     {activeConfig.description}
                                 </p>
                             </div>
@@ -385,7 +385,7 @@ export default function Megamenu({
                                     className="group flex w-full items-center gap-3 rounded-xl border border-[#F0E7EB] bg-white p-4 text-left transition-all hover:border-[#E62E77] hover:bg-[#FFF8FA]"
                                 >
                                     <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#FFF1F6] text-[#E62E77]">
-                                        <span className="text-xs font-bold">
+                                        <span className="text-sm font-bold">
                                             {String(index + 1).padStart(2, "0")}
                                         </span>
                                     </div>
@@ -408,7 +408,7 @@ export default function Megamenu({
                         <div className="space-y-3">
 
                             <div className="rounded-xl bg-[#FFF1F6] p-4">
-                                <p className="text-[10px] font-bold uppercase tracking-wider text-[#E62E77]">
+                                <p className="text-[13px] font-bold uppercase tracking-wider text-[#E62E77]">
                                     SELECTED SERVICE
                                 </p>
 
@@ -455,7 +455,7 @@ export default function Megamenu({
                             size={13}
                         />
 
-                        <p className="text-[11px] font-medium text-[#95858D]">
+                        <p className="text-[14px] font-medium text-[#95858D]">
                             Make every celebration special with Utshob
                         </p>
                     </div>
@@ -488,7 +488,7 @@ export default function Megamenu({
                                 <FaGrip size={14} />
                             </div>
 
-                            <span className="text-[10px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
+                            <span className="text-[13px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
                                 OUR SERVICES
                             </span>
                         </div>
@@ -499,7 +499,7 @@ export default function Megamenu({
                             planning?
                         </h3>
 
-                        <p className="mt-2 text-xs leading-relaxed text-[#A39AA0]">
+                        <p className="mt-2 text-sm leading-relaxed text-[#A39AA0]">
                             Discover services for your special moments.
                         </p>
                     </div>
@@ -546,7 +546,7 @@ export default function Megamenu({
 
                                     <div className="min-w-0 flex-1">
                                         <p
-                                            className={`text-[12px] font-bold leading-snug ${
+                                            className={`text-[14px] font-bold leading-snug ${
                                                 isActive
                                                     ? "text-[#E62E77]"
                                                     : "text-[#51464E] group-hover:text-[#E62E77]"
@@ -555,7 +555,7 @@ export default function Megamenu({
                                             {category}
                                         </p>
 
-                                        <p className="mt-1 text-[10px] text-[#A69BA2]">
+                                        <p className="mt-1 text-[13px] text-[#A69BA2]">
                                             {config.subtitle}
                                         </p>
                                     </div>
@@ -580,7 +580,7 @@ export default function Megamenu({
                             size={13}
                         />
 
-                        <span className="text-[10px] font-semibold text-[#A79AA2]">
+                        <span className="text-[13px] font-semibold text-[#A79AA2]">
                             Celebrate beautifully with Utshob
                         </span>
                     </div>
@@ -593,7 +593,7 @@ export default function Megamenu({
                 <div className="border-r border-[#F2E8ED] bg-white p-6">
 
                     <div className="mb-6">
-                        <p className="text-[10px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
+                        <p className="text-[13px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
                             EXPLORE CATEGORY
                         </p>
 
@@ -601,17 +601,17 @@ export default function Megamenu({
                             {activeCategory}
                         </h3>
 
-                        <p className="mt-2 text-xs leading-relaxed text-[#A39AA0]">
+                        <p className="mt-2 text-sm leading-relaxed text-[#A39AA0]">
                             {activeConfig.description}
                         </p>
                     </div>
 
                     <div className="mb-3 flex items-center justify-between">
-                        <span className="text-[10px] font-bold uppercase tracking-wider text-[#A69BA2]">
+                        <span className="text-[13px] font-bold uppercase tracking-wider text-[#A69BA2]">
                             AVAILABLE SERVICES
                         </span>
 
-                        <span className="rounded-full bg-[#FFF1F6] px-2.5 py-1 text-[10px] font-bold text-[#E62E77]">
+                        <span className="rounded-full bg-[#FFF1F6] px-2.5 py-1 text-[13px] font-bold text-[#E62E77]">
                             {activeServices.length} Services
                         </span>
                     </div>
@@ -648,7 +648,7 @@ export default function Megamenu({
                                     }`}
                                 >
                                     <div
-                                        className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold ${
+                                        className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-sm font-extrabold ${
                                             isActive
                                                 ? "bg-[#FFE5EF] text-[#E62E77]"
                                                 : "bg-[#F6F2F4] text-[#A69BA2]"
@@ -659,7 +659,7 @@ export default function Megamenu({
 
                                     <div className="min-w-0 flex-1">
                                         <p
-                                            className={`text-[12px] font-bold ${
+                                            className={`text-[14px] font-bold ${
                                                 isActive
                                                     ? "text-[#E62E77]"
                                                     : "text-[#51464E] group-hover:text-[#E62E77]"
@@ -668,7 +668,7 @@ export default function Megamenu({
                                             {service.name}
                                         </p>
 
-                                        <p className="mt-1 text-[10px] text-[#AAA0A6]">
+                                        <p className="mt-1 text-[13px] text-[#AAA0A6]">
                                             {service.children?.length || 0}{" "}
                                             options available
                                         </p>
@@ -701,7 +701,7 @@ export default function Megamenu({
 
                         <div className="mb-5 flex items-center justify-between">
                             <div>
-                                <p className="text-[10px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
+                                <p className="text-[13px] font-extrabold uppercase tracking-[2px] text-[#E62E77]">
                                     FIND YOUR SERVICE
                                 </p>
 
@@ -709,7 +709,7 @@ export default function Megamenu({
                                     {activeService?.name || "Explore Services"}
                                 </h3>
 
-                                <p className="mt-1 text-xs text-[#A39AA0]">
+                                <p className="mt-1 text-sm text-[#A39AA0]">
                                     Choose the service that fits your needs.
                                 </p>
                             </div>
@@ -746,11 +746,11 @@ export default function Megamenu({
                                         </div>
 
                                         <div>
-                                            <p className="text-[12px] font-bold leading-relaxed text-[#443840] transition-colors group-hover:text-[#E62E77]">
+                                            <p className="text-[14px] font-bold leading-relaxed text-[#443840] transition-colors group-hover:text-[#E62E77]">
                                                 {child.name}
                                             </p>
 
-                                            <p className="mt-1 text-[10px] text-[#AAA0A6]">
+                                            <p className="mt-1 text-[13px] text-[#AAA0A6]">
                                                 Explore service
                                             </p>
                                         </div>
@@ -771,7 +771,7 @@ export default function Megamenu({
                         <div className="overflow-hidden rounded-2xl bg-gradient-to-r from-[#E62E77] to-[#CB1B65] p-4">
                             <div className="flex items-center justify-between gap-3">
                                 <div>
-                                    <p className="text-[10px] font-bold uppercase tracking-wider text-white/75">
+                                    <p className="text-[13px] font-bold uppercase tracking-wider text-white/75">
                                         MAKE IT MEMORABLE
                                     </p>
 
@@ -797,12 +797,12 @@ export default function Megamenu({
                 <div className="flex items-center gap-2">
                     <span className="h-2 w-2 rounded-full bg-[#E62E77]" />
 
-                    <p className="text-[10px] font-medium text-[#9B9097]">
+                    <p className="text-[13px] font-medium text-[#9B9097]">
                         Explore our available event services
                     </p>
                 </div>
 
-                <div className="flex items-center gap-2 text-[10px] font-bold text-[#E62E77]">
+                <div className="flex items-center gap-2 text-[13px] font-bold text-[#E62E77]">
                     MADE FOR YOUR SPECIAL MOMENTS
                     <FaArrowRight size={12} />
                 </div>

@@ -79,12 +79,12 @@ const WeddingDesignGallery = ({
 
                                 {/* Card Details */}
                                 <div className="px-3 py-2.5">
-                                    <h3 className="truncate text-[12px] font-bold text-gray-900 sm:text-[14px]">
+                                    <h3 className="truncate text-[14px] font-bold text-gray-900 sm:text-[14px]">
                                         {design.title}
                                     </h3>
 
                                     {design.description && (
-                                        <p className="mt-1 line-clamp-1 text-[12px] text-gray-500">
+                                        <p className="mt-1 line-clamp-1 text-[14px] text-gray-500">
                                             {design.description}
                                         </p>
                                     )}
@@ -93,7 +93,7 @@ const WeddingDesignGallery = ({
                                         type="button"
                                         onClick={() => setSelectedIndex(index)}
                                         style={{ color: accentColor }}
-                                        className="mt-1.5 text-[12px] font-medium transition-opacity hover:opacity-70"
+                                        className="mt-1.5 text-[14px] font-medium transition-opacity hover:opacity-70"
                                     >
                                         View larger
                                     </button>

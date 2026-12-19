@@ -63,7 +63,7 @@ const QRCard = ({
             <div  className="min-w-0 flex flex-col gap-y-1">
                 {label && (
                     <p
-                        className="text-[12px] font-medium leading-[16px]"
+                        className="text-[14px] font-medium leading-[16px]"
                         style={{ color: theme.accent }}
                     >
                         {label}
@@ -83,7 +83,7 @@ const QRCard = ({
                     <div className="space-y-0.5">
                         {androidText && (
                             <p
-                                className="text-[12px] leading-[18px]"
+                                className="text-[14px] leading-[18px]"
                                 style={{ color: theme.description }}
                             >
                                 {androidText}
@@ -92,7 +92,7 @@ const QRCard = ({
 
                         {iosText && (
                             <p
-                                className="text-[12px] leading-normal"
+                                className="text-[14px] leading-normal"
                                 style={{ color: theme.description }}
                             >
                                 {iosText}
@@ -103,7 +103,7 @@ const QRCard = ({
 
                 {actionText && (
                     <p
-                        className="mt-1 text-[12px] leading-normal"
+                        className="mt-1 text-[14px] leading-normal"
                         style={{ color: theme.description }}
                     >
                         {actionText}

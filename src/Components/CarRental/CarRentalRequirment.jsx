@@ -77,7 +77,7 @@ export default function CarRentalRequirment() {
 
                 {/* Header Section */}
                 <div className="space-y-2">
-                    <span className="text-[12px] font-bold tracking-normal text-[#D61F68] uppercase">
+                    <span className="text-[14px] font-bold tracking-normal text-[#D61F68] uppercase">
                         TELL PARTNERS EXACTLY WHAT YOU NEED
                     </span>
                     <h2 className="text-xl sm:text-3xl font-bold text-[#111318]">

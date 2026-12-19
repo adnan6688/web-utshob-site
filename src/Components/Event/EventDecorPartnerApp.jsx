@@ -17,7 +17,7 @@ const EventDecorPartnerApp = () => {
                     <div className="w-full md:w-[70%] flex flex-col items-start justify-center gap-4 lg:gap-5">
 
                         {/* Tag */}
-                        <span className="text-[12px] sm:text-sm font-bold uppercase tracking-normal text-[#E62E77]">
+                        <span className="text-[14px] sm:text-sm font-bold uppercase tracking-normal text-[#E62E77]">
                             FOR SERVICE PROVIDERS
                         </span>
 
@@ -46,7 +46,7 @@ const EventDecorPartnerApp = () => {
                                 <IoLogoGooglePlaystore className="text-2xl text-[#34A853] shrink-0" />
 
                                 <div className="flex flex-col text-left leading-none">
-                                    <span className="text-[9px] text-white uppercase">
+                                    <span className="text-[14px] text-white uppercase">
                                         GET IT ON
                                     </span>
                                     <span className="text-sm font-semibold mt-1">
@@ -65,7 +65,7 @@ const EventDecorPartnerApp = () => {
                                 <FaApple className="text-2xl text-white shrink-0" />
 
                                 <span className="flex flex-col text-left leading-none">
-                                    <span className="text-[9px] text-white uppercase">
+                                    <span className="text-[14px] text-white uppercase">
                                         Coming Soon
                                     </span>
 

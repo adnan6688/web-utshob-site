@@ -77,16 +77,16 @@ const EventDecorPackage = () => {
                                 {/* White Formula Box with Pink Text */}
                                 <p className="bg-white rounded-xl p-3 text-sm font-semibold text-[#E62E77] leading[145%] flex flex-wrap items-center gap-x-2 gap-y-2">
                                     <span>Wedding Stage</span>
-                                    <FaPlus className="shrink-0 text-[9px]" />
+                                    <FaPlus className="shrink-0 text-[14px]" />
 
                                     <span>Gate Decoration</span>
-                                    <FaPlus className="shrink-0 text-[9px]" />
+                                    <FaPlus className="shrink-0 text-[14px]" />
 
                                     <span>Walkway</span>
-                                    <FaPlus className="shrink-0 text-[9px]" />
+                                    <FaPlus className="shrink-0 text-[14px]" />
 
                                     <span>Wedding Car</span>
-                                    <FaPlus className="shrink-0 text-[9px]" />
+                                    <FaPlus className="shrink-0 text-[14px]" />
 
                                     <span>Photography</span>
                                 </p>
@@ -119,7 +119,7 @@ const EventDecorPackage = () => {
                                     Your event does not have to fit into one fixed package.
                                 </p>
                                 {/* Dates Box */}
-                                <div className="bg-[#F5F6F8] rounded-xl p-4 text-[12px] text-[#59606C]   space-y-1">
+                                <div className="bg-[#F5F6F8] rounded-xl p-4 text-[14px] text-[#59606C]   space-y-1">
                                     <p>Gaye Holud — Date 1</p>
                                     <p>Wedding — Date 2</p>
                                     <p>Reception — Date 3</p>

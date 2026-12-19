@@ -18,7 +18,7 @@ export default function WeddingCarRentalEventsapp() {
                     <div>
                         {/* Top Tag */}
                         <div className="mb-2">
-                            <span className="inline-block bg-pink-50 text-pink-600 text-[12px] font-bold tracking-normal uppercase px-3 py-1 rounded-full border border-pink-100">
+                            <span className="inline-block bg-pink-50 text-pink-600 text-[14px] font-bold tracking-normal uppercase px-3 py-1 rounded-full border border-pink-100">
                                 UTSHOB.XYZ
                             </span>
                         </div>
@@ -81,7 +81,7 @@ export default function WeddingCarRentalEventsapp() {
                                 key={step.number}
                                 className="bg-[#FFF1F6] rounded-2xl p-4 flex flex-col justify-between min-h-[96px] border border-pink-100/50"
                             >
-                                <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white text-[12px] font-semibold text-pink-600 mb-2">
+                                <span className="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white text-[14px] font-semibold text-pink-600 mb-2">
                                     {step.number}
                                 </span>
                                 <span className="text-sm font-semibold text-[#111318] leading-[145%] ">

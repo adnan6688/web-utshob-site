@@ -80,7 +80,7 @@ export default function MicroBusHero({
       >
         <div className="mb-3">
           <span
-            className={`inline-block rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-[12px] font-bold uppercase tracking-normal text-pink-600 sm:text-sm ${styles.badge || ''}`}
+            className={`inline-block rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-[14px] font-bold uppercase tracking-normal text-pink-600 sm:text-sm ${styles.badge || ''}`}
           >
             {data.asset.badge}
           </span>

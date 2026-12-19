@@ -50,7 +50,7 @@ const EventDecorBD = () => {
                                     1
                                 </div>
 
-                                <p className="text-[12px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
+                                <p className="text-[14px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
                                     Define Your Requirement
                                 </p>
 
@@ -68,7 +68,7 @@ const EventDecorBD = () => {
                                     2
                                 </div>
 
-                                <p className="text-[12px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
+                                <p className="text-[14px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
                                     Relevant Partners Bid
                                 </p>
 
@@ -86,9 +86,9 @@ const EventDecorBD = () => {
                                     3
                                 </div>
 
-                                <p className="flex flex-wrap items-center gap-x-2 text-[12px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
+                                <p className="flex flex-wrap items-center gap-x-2 text-[14px] font-semibold leading-[1.4] text-[#171B20] md:text-[13px]">
                                     Compare
-                                    <FaArrowRight className="text-[12px]" />
+                                    <FaArrowRight className="text-[14px]" />
                                     <span>Book</span>
                                 </p>
 

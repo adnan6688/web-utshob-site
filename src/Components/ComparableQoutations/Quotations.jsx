@@ -11,7 +11,7 @@ export default function Quotations() {
 
                 <div className='w-full md:w-[40%] flex flex-col gap-y-3'>
 
-                    <span className="inline-flex w-fit max-w-full flex-wrap items-center gap-x-1 sm:gap-x-2 rounded-md bg-[#FFF1F6] p-2.5 sm:pr-10 rounded-l-full rounded-r-full font-inter text-[12px] font-semibold leading-[16px] tracking-normal text-[#E62E77]">
+                    <span className="inline-flex w-fit max-w-full flex-wrap items-center gap-x-1 sm:gap-x-2 rounded-md bg-[#FFF1F6] p-2.5 sm:pr-10 rounded-l-full rounded-r-full font-inter text-[14px] font-semibold leading-[16px] tracking-normal text-[#E62E77]">
                         <span className="mr-1 flex items-center gap-2">
                             <span className="h-2 w-2 shrink-0 rounded-full bg-[#E62E77]" />
                             Same Requirement

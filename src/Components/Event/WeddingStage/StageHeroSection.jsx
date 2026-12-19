@@ -72,14 +72,14 @@ const StageHeroSection = ({
                                                 />
                                             )}
 
-                                            <span className="whitespace-nowrap text-[12px] font-medium text-[#5E6878] sm:text-sm">
+                                            <span className="whitespace-nowrap text-[14px] font-medium text-[#5E6878] sm:text-sm">
                                                 {step.label}
                                             </span>
                                         </div>
 
                                         {index < steps.length - 1 && (
                                             <FaArrowRight
-                                                className="hidden shrink-0 text-[12px] text-[#E62E77] sm:block"
+                                                className="hidden shrink-0 text-[14px] text-[#E62E77] sm:block"
                                                 aria-hidden="true"
                                             />
                                         )}

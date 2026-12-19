@@ -99,7 +99,7 @@ export default function CarRentalEventApp({ data = {} }) {
                         {/* Request Flow Card */}
                         <div className="w-full min-h-[198px] rounded-[15px] border border-[#E2E5E9] bg-white px-5 sm:px-[21px] py-5 shadow-[0_4px_20px_rgba(17,19,24,0.04)]">
 
-                            <p className="text-[12px] font-bold text-[#F02678] mb-6">
+                            <p className="text-[14px] font-bold text-[#F02678] mb-6">
                                 {requestFlowTitle}
                             </p>
 
@@ -111,7 +111,7 @@ export default function CarRentalEventApp({ data = {} }) {
                                         <div className="flex flex-col items-start flex-1">
 
                                             <div
-                                                className={`w-[30px] h-[30px] rounded-full flex items-center justify-center text-[12px] font-semibold mb-3 ${step.highlight
+                                                className={`w-[30px] h-[30px] rounded-full flex items-center justify-center text-[14px] font-semibold mb-3 ${step.highlight
                                                         ? "bg-[#E92D79] text-white"
                                                         : "bg-[#FFF0F5] text-[#F02678]"
                                                     }`}
@@ -120,15 +120,15 @@ export default function CarRentalEventApp({ data = {} }) {
                                             </div>
 
                                             {step.highlight ? (
-                                                <p className="flex flex-wrap items-center gap-x-1 text-[12px] font-semibold leading-[1.4] text-[#171B20]">
+                                                <p className="flex flex-wrap items-center gap-x-1 text-[14px] font-semibold leading-[1.4] text-[#171B20]">
                                                     {step.title}
-                                                    <FaArrowRight className="text-[12px]" />
+                                                    <FaArrowRight className="text-[14px]" />
                                                     <span className="w-full">
                                                         {step.subtitle}
                                                     </span>
                                                 </p>
                                             ) : (
-                                                <p className="text-[12px] font-semibold leading-[1.4] text-[#171B20]">
+                                                <p className="text-[14px] font-semibold leading-[1.4] text-[#171B20]">
                                                     {step.title}
                                                     <br />
                                                     {step.subtitle}
@@ -150,11 +150,11 @@ export default function CarRentalEventApp({ data = {} }) {
                         {/* Compare Card */}
                         <div className="w-full rounded-[15px] border border-[#E2E5E9] bg-white px-5 sm:px-[21px] py-5 shadow-[0_4px_20px_rgba(17,19,24,0.04)]">
 
-                            <p className="text-[12px] font-bold text-[#F02678] mb-3">
+                            <p className="text-[14px] font-bold text-[#F02678] mb-3">
                                 {compareTitle}
                             </p>
 
-                            <p className="text-[12px] text-[#59606C] leading-[22px]">
+                            <p className="text-[14px] text-[#59606C] leading-[22px]">
                                 {compareDescription}
                             </p>
 

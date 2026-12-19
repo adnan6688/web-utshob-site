@@ -38,7 +38,7 @@ const DecoratedWeddingCompare = () => {
             >
               {/* Pink Pill Badge */}
               <div className="self-start">
-                <span className="bg-[#FFF0F5] text-[#E9337D] font-bold text-[12px] uppercase tracking-normal px-2.5 py-0.5 rounded-full inline-block">
+                <span className="bg-[#FFF0F5] text-[#E9337D] font-bold text-[14px] uppercase tracking-normal px-2.5 py-0.5 rounded-full inline-block">
                   CAR
                 </span>
               </div>

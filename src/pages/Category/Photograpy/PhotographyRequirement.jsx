@@ -129,7 +129,7 @@ export default function PhotographyRequirement({
                             >
                                 <div className="mb-2 flex items-center gap-2">
                                     <span
-                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[12px] font-bold ${isActive
+                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[14px] font-bold ${isActive
                                             ? "bg-white text-[#e62e77]"
                                             : "bg-[#e62e77] text-white"
                                             }`}
@@ -143,14 +143,14 @@ export default function PhotographyRequirement({
                                 </div>
 
                                 <p
-                                    className={`text-[12px] leading-relaxed sm:text-sm ${isActive ? "text-white/90" : "text-gray-500"
+                                    className={`text-[14px] leading-relaxed sm:text-sm ${isActive ? "text-white/90" : "text-gray-500"
                                         }`}
                                 >
                                     {step.description}
                                 </p>
 
                                 <div
-                                    className={`mt-3 rounded-md px-2 py-1.5 text-[9px] leading-relaxed sm:text-[12px] ${isActive
+                                    className={`mt-3 rounded-md px-2 py-1.5 text-[14px] leading-relaxed sm:text-[14px] ${isActive
                                         ? "bg-white/15 text-white"
                                         : "bg-[#f8f8f8] text-gray-500"
                                         }`}
@@ -169,7 +169,7 @@ export default function PhotographyRequirement({
                         {/* Left Content */}
                         <div className="flex flex-col justify-between">
                             <div>
-                                <p className="mb-2 text-[9px] font-bold uppercase tracking-wide text-[#e62e77]">
+                                <p className="mb-2 text-[14px] font-bold uppercase tracking-wide text-[#e62e77]">
                                     Tell Providers Exactly What You Need
                                 </p>
 
@@ -193,7 +193,7 @@ export default function PhotographyRequirement({
                             </div>
 
                             <div className="mt-5 rounded-lg border border-[#e9e9e9] bg-[#fcfcfc] p-3">
-                                <p className="text-[12px] font-semibold leading-relaxed text-gray-600">
+                                <p className="text-[14px] font-semibold leading-relaxed text-gray-600">
                                     The clearer your requirement, the easier it becomes to
                                     compare different quotations against the same scope.
                                 </p>
@@ -210,11 +210,11 @@ export default function PhotographyRequirement({
                                         : "bg-white"
                                         }`}
                                 >
-                                    <h4 className="text-[12px] font-bold leading-snug text-[#252525] sm:text-sm">
+                                    <h4 className="text-[14px] font-bold leading-snug text-[#252525] sm:text-sm">
                                         {item.title}
                                     </h4>
 
-                                    <p className="mt-2 text-[12px] leading-[1.7] text-gray-500 sm:text-[13px]">
+                                    <p className="mt-2 text-[14px] leading-[1.7] text-gray-500 sm:text-[13px]">
                                         {item.description}
                                     </p>
                                 </div>

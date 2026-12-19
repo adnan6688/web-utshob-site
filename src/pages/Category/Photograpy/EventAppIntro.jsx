@@ -19,7 +19,7 @@ const EventAppIntro = ({
 
                 {/* Header */}
                 <div className="mb-5">
-                    <span className="mb-2 inline-block text-[12px] font-bold uppercase tracking-wider text-[#E62E77]">
+                    <span className="mb-2 inline-block text-[14px] font-bold uppercase tracking-wider text-[#E62E77]">
                         UTSHOB.XYZ
                     </span>
 

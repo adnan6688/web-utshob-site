@@ -60,7 +60,7 @@ const MultipleWeddingPrograms = ({
                             }`}
                         >
                             {/* Number */}
-                            <span className={`mb-2 flex h-8 w-8 items-center justify-center rounded-full text-[12px] font-bold ${
+                            <span className={`mb-2 flex h-8 w-8 items-center justify-center rounded-full text-[14px] font-bold ${
                                 card.theme === 'pink'
                                     ? 'bg-[#E62E77] text-white'
                                     : 'bg-white text-[#E62E77]'
@@ -84,7 +84,7 @@ const MultipleWeddingPrograms = ({
                                     {card.services.map((service, serviceIndex) => (
                                         <span
                                             key={`${service}-${serviceIndex}`}
-                                            className="flex min-h-[27px] items-center justify-center rounded-full border border-[#E1E6EA] bg-white px-2 py-1 text-center text-[12px] font-medium text-[#303640]"
+                                            className="flex min-h-[27px] items-center justify-center rounded-full border border-[#E1E6EA] bg-white px-2 py-1 text-center text-[14px] font-medium text-[#303640]"
                                         >
                                             {service}
                                         </span>
@@ -112,7 +112,7 @@ const MultipleWeddingPrograms = ({
                         {programs.map((program, index) => (
                             <span
                                 key={`${program}-${index}`}
-                                className="flex min-h-[30px] items-center justify-center rounded-full border border-[#E0E3E7] bg-white px-4 py-1.5 text-[12px] font-semibold text-[#303640] transition-colors duration-200 hover:border-[#E62E77] hover:text-[#E62E77]"
+                                className="flex min-h-[30px] items-center justify-center rounded-full border border-[#E0E3E7] bg-white px-4 py-1.5 text-[14px] font-semibold text-[#303640] transition-colors duration-200 hover:border-[#E62E77] hover:text-[#E62E77]"
                             >
                                 {program}
                             </span>

@@ -39,7 +39,7 @@ const quotations = [
 function NumberBadge({ number, variant = "pink" }) {
   return (
     <span
-      className={`inline-flex px-2.5 py-[6px] tracking-normal leading-[100%] shrink-0 items-center justify-center rounded-full text-[12px] font-bold ${variant === "pink"
+      className={`inline-flex px-2.5 py-[6px] tracking-normal leading-[100%] shrink-0 items-center justify-center rounded-full text-[14px] font-bold ${variant === "pink"
         ? "bg-[#E62E77] text-white"
         : "bg-transparent text-[#111318]"
         }`}
@@ -86,7 +86,7 @@ function WorkflowCard({ number, title, description, children, pink = false }) {
         {title}
       </h3>
 
-      <p className=" text-[12px] tracking-normal  leading-[140%] text-[#626773]">
+      <p className=" text-[14px] tracking-normal  leading-[140%] text-[#626773]">
         {description}
       </p>
 
@@ -107,7 +107,7 @@ function BrowseDesigns() {
           (design, index) => (
             <div
               key={design}
-              className={`flex min-h-[48px] items-center justify-center rounded-[9px] px-1 text-center text-[9px] font-medium text-[#111318] ${index === 1 ? "bg-[#FFF1F6]" : "bg-[#F1F7F6]"
+              className={`flex min-h-[48px] items-center justify-center rounded-[9px] px-1 text-center text-[14px] font-medium text-[#111318] ${index === 1 ? "bg-[#FFF1F6]" : "bg-[#F1F7F6]"
                 }`}
             >
               {design}
@@ -130,11 +130,11 @@ function SelectDesign() {
       <div className="flex flex-col gap-y-2 sm:flex-row sm:gap-y-0 justify-between rounded-[9px] border border-[#C7CAD1] bg-white p-2">
         <div className="flex gap-x-2 p-2.5 justify-center sm:justify-start items-center bg-[#FFF1F6] rounded-[10px]">
           <HiOutlinePhotograph size={19} className="text-[#DF266F]"></HiOutlinePhotograph>
-          <span className="text-[12px] font-semibold leading-[135%] tracking-normal">Select design</span>
+          <span className="text-[14px] font-semibold leading-[135%] tracking-normal">Select design</span>
         </div>
         <div className="flex gap-x-2 items-center justify-center sm:justify-start  p-2.5 text-[#DF266F] border border-[#DF266F] rounded-[10px]">
           <FiUpload size={19} className="text-[#DF266F]"></FiUpload>
-          <span className="text-[12px] font-semibold leading-[135%] tracking-normal">Upload reference</span>
+          <span className="text-[14px] font-semibold leading-[135%] tracking-normal">Upload reference</span>
         </div>
       </div>
     </WorkflowCard>
@@ -154,11 +154,11 @@ function CompareQuotations() {
             key={quotation.id}
             className={`flex min-h-[28px]  items-center justify-between gap-2 rounded-[7px] px-[10px] py-[7px] ${quotation.background}`}
           >
-            <span className="text-[12px] font-medium text-[#111318]">
+            <span className="text-[14px] font-medium text-[#111318]">
               Quotation {quotation.id}
             </span>
 
-            <span className="inline-flex shrink-0 items-center gap-2 leading-[140%] text-[12px] font-medium text-[#E62E77]">
+            <span className="inline-flex shrink-0 items-center gap-2 leading-[140%] text-[14px] font-medium text-[#E62E77]">
               Compare scope
               <FaArrowRight size={10} aria-hidden="true" />
             </span>
@@ -213,7 +213,7 @@ export default function DesignLedFeature() {
             target="_blank"
             rel="noopener noreferrer"
             img={logoIcon}
-            className="w-[80%] sm:w-auto rounded-[9px] bg-[#E62E77] px-3.5 flex gap-x-2 py-3 text-center text-[12px] sm:text-sm font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166]"
+            className="w-[80%] sm:w-auto rounded-[9px] bg-[#E62E77] px-3.5 flex gap-x-2 py-3 text-center text-[14px] sm:text-sm font-semibold text-white hover:bg-[#CC0166] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#CC0166]"
           >
             Explore Designs in the Utshob App
           </Button>

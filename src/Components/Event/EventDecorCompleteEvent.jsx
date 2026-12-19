@@ -171,7 +171,7 @@ const EventDecorCompleteEvent = ({
                                     className="inline-flex items-center gap-1.5 text-[#E62E77] font-semibold text-sm group transition-colors duration-300 hover:text-[#CC0166]"
                                 >
                                     Explore
-                                    <FaArrowRight className="text-[12px] transition-transform duration-300 group-hover:translate-x-1" />
+                                    <FaArrowRight className="text-[14px] transition-transform duration-300 group-hover:translate-x-1" />
                                 </a>
                             </div>
                         )}

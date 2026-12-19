@@ -180,7 +180,7 @@ export default function EventDecorationHowWork({
                         <span>{tag}</span>
 
                         {tagIndex < step.tags.length - 1 && (
-                          <FaArrowRight className="shrink-0 text-[9px] text-[#E62E77]" />
+                          <FaArrowRight className="shrink-0 text-[14px] text-[#E62E77]" />
                         )}
                       </React.Fragment>
                     ))}

@@ -56,7 +56,7 @@ const EventsPoweredByUtshob = ({
                 {stat.value}
               </h3>
 
-              <p className="text-[12px] font-semibold leading-[18px] text-[#111318]">
+              <p className="text-[14px] font-semibold leading-[18px] text-[#111318]">
                 {stat.label}
               </p>
             </div>
@@ -66,7 +66,7 @@ const EventsPoweredByUtshob = ({
 
         {/* Source Note */}
         {sourceNote && (
-          <p className="mt-1 text-[12px] leading-[14px] text-[#737373]">
+          <p className="mt-1 text-[14px] leading-[14px] text-[#737373]">
             {sourceNote}
           </p>
         )}

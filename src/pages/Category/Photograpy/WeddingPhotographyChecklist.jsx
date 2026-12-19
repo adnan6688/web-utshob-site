@@ -32,7 +32,7 @@ const WeddingPhotographyChecklist = ({
 
                 {/* Section Heading */}
                 <div className="mb-4">
-                    <h2 className="text-xl font-bold leading-normal tracking-tight text-[#171C24] sm:text-2xl">
+                    <h2 className="text-xl font-bold leading-normal  text-[#171C24] sm:text-3xl">
                         {title}
                     </h2>
 
@@ -55,7 +55,7 @@ const WeddingPhotographyChecklist = ({
                             </span>
 
                             {/* Label */}
-                            <span className="text-[12px] font-medium leading-5 text-[#111318]">
+                            <span className="text-[14px] font-medium leading-5 text-[#111318]">
                                 {item.label}
                             </span>
                         </div>

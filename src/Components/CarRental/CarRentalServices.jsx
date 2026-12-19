@@ -133,7 +133,7 @@ export default function CarRentalServices({
                         {title}
                     </h2>
 
-                    <p className="text-[12px] leading-[18px] text-[#59606C] sm:text-[13px]">
+                    <p className="text-[14px] leading-[18px] text-[#59606C] sm:text-[13px]">
                         {subtitle}
                     </p>
                 </div>
@@ -163,7 +163,7 @@ export default function CarRentalServices({
                                     </div>
 
                                     <div className="flex flex-col gap-0.5">
-                                        <span className="text-[12px] font-bold uppercase leading-4 text-[#D61F68]">
+                                        <span className="text-[14px] font-bold uppercase leading-4 text-[#D61F68]">
                                             SERVICE GROUP
                                         </span>
 

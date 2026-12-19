@@ -23,7 +23,7 @@ const MobileFooter = () => {
                             Download App
                         </p>
 
-                        <p className="text-[9px] font-semibold">
+                        <p className="text-[14px] font-semibold">
                             2,000+ Event Services provided all over Bangladesh
                         </p>
                     </div>
@@ -35,7 +35,7 @@ const MobileFooter = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Download Utshob app from Google Play Store"
-                    className="mt-1 inline-flex w-[85px] shrink-0 items-center justify-center rounded-md border-2 px-1 py-1 text-[12px] font-semibold transition-colors hover:bg-[#FFF1F6] focus-visible:outline-2 border-[#E62E77] focus-visible:outline-offset-2 text-[#E62E77]"
+                    className="mt-1 inline-flex w-[85px] shrink-0 items-center justify-center rounded-md border-2 px-1 py-1 text-[14px] font-semibold transition-colors hover:bg-[#FFF1F6] focus-visible:outline-2 border-[#E62E77] focus-visible:outline-offset-2 text-[#E62E77]"
                 >
                     Download
                 </a>
