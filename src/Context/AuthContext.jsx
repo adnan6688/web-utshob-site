@@ -9,6 +9,7 @@ const defaultAuthContext = {
   partnerRef: { current: null },
   customerRef: { current: null },
   howRef: { current: null },
+  serviceCarOptionsRef : {current : null}
 };
 
 export const AuthContext = createContext(defaultAuthContext);

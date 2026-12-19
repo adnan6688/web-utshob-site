@@ -84,21 +84,18 @@ const CarRentalChoice = () => {
                     {/* App Store / Play Store */}
                     <div className="flex  flex-row items-stretch gap-3 mt-3 w-full">
 
+
                         {/* Google Play */}
                         <a
-                            href="#google-play"
-                            aria-label="Get Utshob on Google Play"
+                            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Download Utshob on Google Play"
                             className="flex items-center justify-center sm:justify-start gap-2.5 bg-[#151719] text-white px-4 py-3 rounded-lg w-full sm:w-auto sm:min-w-[145px] hover:bg-black transition-colors"
                         >
                             <IoLogoGooglePlaystore className="text-2xl text-[#34A853] shrink-0" />
 
-                            <a
-                                href="https://play.google.com/store/apps/details?id=xyz.Utshob"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                aria-label="Download Utshob on Google Play"
-                                className="flex flex-col text-left leading-none"
-                            >
+                            <span className="flex flex-col text-left leading-none">
                                 <span className="text-[9px] text-white uppercase">
                                     GET IT ON
                                 </span>
@@ -106,8 +103,9 @@ const CarRentalChoice = () => {
                                 <span className="text-sm font-semibold mt-1">
                                     Google Play
                                 </span>
-                            </a>
+                            </span>
                         </a>
+
 
 
 

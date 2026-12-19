@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, {  useState } from 'react';
 import { Car, Sparkles, Heart, Bus, ShieldCheck, Image as ImageIcon } from 'lucide-react';
 import { Link } from 'react-router';
+import AuthHooks from '../Shared/Hook/AuthHooks';
 
 export default function CarRentalExploreOptions() {
   const vehicleCategories = [
@@ -15,9 +16,10 @@ export default function CarRentalExploreOptions() {
     { name: 'Luxury Car', icon: Car, bg: 'bg-[#FFF1F6]', link: "" },
   ];
   const [activeCategory, setActiveCategory] = useState(null);
+  const { serviceCarOptionsRef } = AuthHooks();
 
   return (
-    <section className="w-full   bg-white text-[#111318]">
+    <section ref={serviceCarOptionsRef} id="service-car-options" className="w-full   bg-white text-[#111318]">
       {/* Header Section */}
       <div className="mb-8 text-left">
         <span className="text-sm tracking-normalr uppercase font-semibold text-pink-600 block mb-2">
@@ -38,8 +40,8 @@ export default function CarRentalExploreOptions() {
           const isActive = activeCategory === index;
 
           const cardClass = `${item.bg} rounded-2xl p-5 flex items-center gap-4 border-2 transition-all duration-200 ${isActive
-              ? "border-[#E62E77]"
-              : "border-transparent hover:border-[#E62E77]"
+            ? "border-[#E62E77]"
+            : "border-transparent hover:border-[#E62E77]"
             } ${item.link ? "cursor-pointer" : ""}`;
 
           return item.link ? (

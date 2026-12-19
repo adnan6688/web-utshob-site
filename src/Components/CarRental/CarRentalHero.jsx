@@ -3,6 +3,7 @@ import React from 'react';
 import { FaArrowRight } from 'react-icons/fa6';
 import gari from '../../../public/images/car/car-rental-hero.webp';
 import Button from '../Shared/Button';
+import AuthHooks from '../Shared/Hook/AuthHooks';
 
 const DEFAULT_DATA = {
     title: 'Car Rental in Bangladesh',
@@ -23,11 +24,12 @@ const DEFAULT_DATA = {
         {
             label: 'Get Car Rental Quotations in the App',
             variant: 'primary',
-            link: "https://play.google.com/store/apps/details?id=xyz.Utshob"
+            link: 'https://play.google.com/store/apps/details?id=xyz.Utshob',
         },
         {
             label: 'Explore Car Rental Options',
             variant: 'secondary',
+            action: 'scroll-car-options',
         },
     ],
 
@@ -53,8 +55,11 @@ export default function CarRentalHero({ data = {} }) {
         imageTitle,
     } = heroData;
 
+    const { scroll, serviceCarOptionsRef } = AuthHooks();
+console.log('Options Section Ref:', serviceCarOptionsRef);
+
     return (
-        <section className="w-full ">
+        <section className="w-full">
             <div className="flex flex-col gap-8 lg:flex-row lg:items-stretch">
 
                 {/* Left Content */}
@@ -89,21 +94,32 @@ export default function CarRentalHero({ data = {} }) {
                             <Button
                                 key={`${button.label}-${index}`}
                                 type="button"
-                                onClick={
-                                    button.link
-                                        ? () => window.open(button.link, "_blank", "noopener,noreferrer")
-                                        : button.onClick
-                                }
-                                className={`rounded-xl px-5 py-3 w-full sm:w-fit text-sm font-semibold transition-all duration-300 sm:text-sm ${button.variant === "primary"
-                                        ? "bg-[#E62E77] text-white shadow-sm"
-                                        : "border border-rose-300 bg-white text-[#E62E77]"
+                                onClick={() => {
+                                    if (button.action === 'scroll-car-options') {
+                                        scroll(serviceCarOptionsRef);
+                                        return;
+                                    }
+
+                                    if (button.link) {
+                                        window.open(
+                                            button.link,
+                                            '_blank',
+                                            'noopener,noreferrer'
+                                        );
+                                        return;
+                                    }
+
+                                    button.onClick?.();
+                                }}
+                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${button.variant === 'primary'
+                                        ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
+                                        : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
                                     }`}
                             >
                                 {button.label}
                             </Button>
                         ))}
                     </div>
-
                 </div>
 
                 {/* Right Image */}
