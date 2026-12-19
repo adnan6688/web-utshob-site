@@ -19,11 +19,11 @@ const MobileFooter = () => {
                     />
 
                     <div className="min-w-0">
-                        <p className="text-[16px] font-semibold">
+                        <p className="text-[14px] font-semibold">
                             Download App
                         </p>
 
-                        <p className="text-[14px] font-semibold">
+                        <p className="text-[12px] font-semibold">
                             2,000+ Event Services provided all over Bangladesh
                         </p>
                     </div>
