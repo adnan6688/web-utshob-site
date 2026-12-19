@@ -791,7 +791,7 @@ export default function PhotograpyPage() {
 
             <PhotographyRequirement
                 onGetQuotations={() => {
-                    console.log("Navigate to quotation page");
+                    
                 }}
             />
 
@@ -804,11 +804,11 @@ export default function PhotograpyPage() {
 
             <div className={`${sectionClass} my-5 sm:my-10`}>
                 <EventCoverageOptions
-                    onOptionChange={(option) => {
-                        console.log("Selected option:", option);
+                    onOptionChange={() => {
+                        
                     }}
-                    onButtonClick={(selectedOption) => {
-                        console.log("Continue with option:", selectedOption);
+                    onButtonClick={() => {
+                        
                     }}
                 />
             </div>

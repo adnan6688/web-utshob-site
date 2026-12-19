@@ -2,13 +2,17 @@
 import React from "react";
 import { Link } from "react-router";
 import { FaArrowRight } from "react-icons/fa6";
+import AuthHooks from "./Hook/AuthHooks";
 
 const ServiceHero = ({
     data,
     onPrimaryClick,
+    // eslint-disable-next-line no-unused-vars
     onSecondaryClick,
 }) => {
     if (!data) return null;
+
+    const { scroll, Event_Decoration_ServicesRef } = AuthHooks();
 
     const {
         label,
@@ -21,6 +25,15 @@ const ServiceHero = ({
         secondaryButton,
     } = data;
 
+
+    const onSecondaryClickFn = (e) => {
+        if (secondaryButton?.type === "scroll") {
+            e.preventDefault();
+            scroll(Event_Decoration_ServicesRef);
+        }
+    };
+
+    console.log("safsdfas",Event_Decoration_ServicesRef);
     return (
         <section className="w-full bg-white">
             <div className="w-full">
@@ -85,13 +98,22 @@ const ServiceHero = ({
                                 )}
 
                                 {secondaryButton && (
-                                    <Link
-                                        to={secondaryButton.href}
-                                        onClick={onSecondaryClick}
-                                        className="inline-flex min-h-11 items-center justify-center rounded-lg border w-full sm:w-fit border-[#E62E77] bg-white px-4 py-3 font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6]"
-                                    >
-                                        {secondaryButton.text}
-                                    </Link>
+                                    secondaryButton.type === "scroll" ? (
+                                        <button
+                                            type="button"
+                                            onClick={onSecondaryClickFn}
+                                            className="inline-flex min-h-11 items-center justify-center rounded-lg border w-full sm:w-fit border-[#E62E77] bg-white px-4 py-3 font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6]"
+                                        >
+                                            {secondaryButton.text}
+                                        </button>
+                                    ) : (
+                                        <Link
+                                            to={secondaryButton.href}
+                                            className="inline-flex min-h-11 items-center justify-center rounded-lg border w-full sm:w-fit border-[#E62E77] bg-white px-4 py-3 font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6]"
+                                        >
+                                            {secondaryButton.text}
+                                        </Link>
+                                    )
                                 )}
 
                             </div>

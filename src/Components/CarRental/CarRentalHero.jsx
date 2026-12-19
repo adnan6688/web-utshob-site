@@ -56,7 +56,6 @@ export default function CarRentalHero({ data = {} }) {
     } = heroData;
 
     const { scroll, serviceCarOptionsRef } = AuthHooks();
-console.log('Options Section Ref:', serviceCarOptionsRef);
 
     return (
         <section className="w-full">

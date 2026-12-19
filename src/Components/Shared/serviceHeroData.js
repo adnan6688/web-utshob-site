@@ -21,7 +21,8 @@ export const serviceHeroData = {
     },
     secondaryButton: {
       text: "Explore Decoration Services",
-      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
+      // href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
+      type : "scroll"
     },
   },
 

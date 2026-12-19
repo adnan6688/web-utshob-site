@@ -146,9 +146,7 @@ export default function EventCoverageOptions({
             onClick={() => {
               if (onButtonClick) {
                 onButtonClick(selectedOption);
-              } else {
-                console.log("Selected option:", selectedOption);
-              }
+              } 
             }}
             className="inline-flex w-full items-center justify-center gap-3 rounded-lg bg-[#E62E77] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#CC1766] hover:shadow-md active:scale-[0.98] sm:w-auto sm:min-w-[185px]"
           >

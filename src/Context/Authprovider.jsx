@@ -10,12 +10,13 @@ const Authprovider = ({ children }) => {
     const customerRef = useRef(null);
     const howRef = useRef(null);
     const serviceCarOptionsRef = useRef(null);
+    const Event_Decoration_ServicesRef = useRef(null);
+
 
     const scroll = (value) => {
         const element = value?.current;
 
         if (!element) {
-            console.warn('Scroll target not found:', value);
             return;
         }
 
@@ -41,6 +42,7 @@ const Authprovider = ({ children }) => {
         customerRef,
         howRef,
         serviceCarOptionsRef,
+        Event_Decoration_ServicesRef
     };
 
     return (

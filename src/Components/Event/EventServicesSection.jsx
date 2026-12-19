@@ -120,12 +120,12 @@ const servicesData = [
 
 const EventServicesSection = () => {
 
-const {Event_Decoration_ServicesRef} = AuthHooks()
+  const { Event_Decoration_ServicesRef } = AuthHooks()
 
 
 
   return (
-    <section className="bg-[#F8F9FA] px-0 sm:px-4 lg:px-0">
+    <section ref={Event_Decoration_ServicesRef} className="bg-[#F8F9FA] px-0 sm:px-4 lg:px-0">
       <div className="">
         {/* Section Header */}
         <div className="mb-8">
