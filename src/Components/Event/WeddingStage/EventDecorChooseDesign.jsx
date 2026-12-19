@@ -7,7 +7,7 @@ import inddor from '../../../../public/images/wedding_stage/inddor.webp'
 const EventDecorChooseDesign = () => {
   return (
     <section className="w-full ">
-      
+
       {/* Header Section */}
       <div className="mb-8">
         <h2 className="text-2xl sm:text-3xl font-bold text-[#111318] tracking-normal leading-[38px]">
@@ -25,7 +25,7 @@ const EventDecorChooseDesign = () => {
 
       {/* Two Column Cards */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-        
+
         {/* Card 1: Choose an Existing Design */}
         <div className="bg-white rounded-2xl border border-[#E1E5EA] p-6  flex flex-col justify-between transition-all duration-300 ease-out  shadow-[0_8px_28px_rgba(0,0,0,0.08)] hover:border-gray-200">
           <div>
@@ -72,9 +72,14 @@ const EventDecorChooseDesign = () => {
 
               {/* Tag overlay */}
               <div className="mt-3">
-                <span className="inline-block bg-white border border-pink-200 text-[#E91E63] text-sm font-semibold px-3 py-1 rounded-full shadow-sm">
+                <a
+                  href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block bg-white border border-pink-200 text-[#E91E63] text-sm font-semibold px-3 py-1 rounded-full shadow-sm transition-all duration-200 hover:bg-pink-50 hover:shadow-md active:scale-95"
+                >
                   Design collection in app
-                </span>
+                </a>
               </div>
             </div>
 
