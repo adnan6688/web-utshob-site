@@ -20,7 +20,7 @@ export default function ServiceCategoryPage() {
   const selectedData = serviceHeroData[category] || serviceHeroData['Event Decoration'];
 
   return (
-    <div id={location.pathname.replace('/', '') || 'event-decoration'} className='mx-auto max-w-[1180px] px-3 sm:px-0'>
+    <div id={location.pathname.replace('/', '') || 'event-decoration'} className='mx-auto max-w-[1180px] px-3 md:px-0'>
       <Path from={'Home'} to={category} />
       <div className='mt-2'>
         <ServiceHero data={selectedData} />

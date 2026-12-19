@@ -117,7 +117,7 @@ export default function EventDecor() {
           <ServiceHero data={selectedData} />
         </div>
 
-        <div className='w-full mt-3'>
+        <div className='w-full mt-3 '>
           <EventDecorBD />
         </div>
 

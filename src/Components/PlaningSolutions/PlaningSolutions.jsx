@@ -83,7 +83,7 @@ export default function PlanningSolutions() {
     <section
       id="planning-solutions"
       aria-labelledby="planning-solutions-heading"
-      className="w-full bg-white px-2 sm:px-0"
+      className="w-full bg-white px-2 md:px-0"
     >
       <div className="flex flex-col gap-y-[22px]">
         <h2

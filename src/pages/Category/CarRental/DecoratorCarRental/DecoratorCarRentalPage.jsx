@@ -175,7 +175,7 @@ export const meta = () => {
 
 export default function DecoratorCarRentalPage() {
 
-  const sectionClass = "mx-auto max-w-[1180px] px-4 sm:px-0 py-8";
+  const sectionClass = "mx-auto max-w-[1180px] px-4 md:px-0 py-8";
 
 
   return (
@@ -186,7 +186,7 @@ export default function DecoratorCarRentalPage() {
         <Path from={'Home'} to={'  Car Rental / Wedding Car Rental / Decorated Wedding Car'}></Path>
       </div>
 
-      <div className={`mx-auto  px-4 sm:px-0 max-w-[1180px] `}>
+      <div className={`mx-auto  px-4 md:px-0 max-w-[1180px] `}>
         <DecoratedHeroCar></DecoratedHeroCar>
       </div>
 

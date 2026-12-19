@@ -7,7 +7,6 @@ import AuthHooks from "./Hook/AuthHooks";
 const ServiceHero = ({
     data,
     onPrimaryClick,
-    // eslint-disable-next-line no-unused-vars
     onSecondaryClick,
 }) => {
     if (!data) return null;
@@ -25,41 +24,62 @@ const ServiceHero = ({
         secondaryButton,
     } = data;
 
-
     const onSecondaryClickFn = (e) => {
         if (secondaryButton?.type === "scroll") {
             e.preventDefault();
-            scroll(Event_Decoration_ServicesRef);
+
+            if (onSecondaryClick) {
+                onSecondaryClick(e);
+            } else {
+                scroll(Event_Decoration_ServicesRef);
+            }
         }
     };
 
     return (
         <section className="w-full bg-white">
             <div className="w-full">
-                <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-10">
+                <div className="grid grid-cols-1 items-center gap-6 sm:gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-10">
 
-                    {/* Left Content */}
-                    <div className="flex h-full min-w-0 flex-col">
+                    {/* Right Image - Mobile Top, Desktop Right */}
+                    {image && (
+                        <div className="order-1 flex w-full items-center justify-center overflow-hidden rounded-xl border border-[#F1DCE5] bg-[#FFF1F6] lg:order-2">
+                            <img
+                                src={image}
+                                alt={imageAlt}
+                                loading="lazy"
+                                decoding="async"
+                                width="550"
+                                height="390"
+                                className="block aspect-[16/10] w-full object-cover sm:aspect-[16/9] lg:aspect-[550/390]"
+                            />
+                        </div>
+                    )}
 
+                    {/* Left Content - Mobile Bottom, Desktop Left */}
+                    <div className="order-2 flex min-w-0 flex-col lg:order-1">
+
+                        {/* Label */}
                         {label && (
-                            <span className="mb-3 block text-[13px] font-semibold text-[#E62E77]">
+                            <span className="mb-2 block text-[12px] font-semibold text-[#E62E77] sm:mb-3 sm:text-[13px]">
                                 {label}
                             </span>
                         )}
 
+                        {/* Title */}
                         {title && (
-                            <h1 className="mb-3 text-2xl font-bold leading-[46px] tracking-normal text-[#17191F] sm:text-[38px]">
+                            <h1 className="mb-3 text-2xl font-bold leading-tight tracking-normal text-[#17191F] sm:text-3xl sm:leading-[1.3] lg:text-[38px]">
                                 {title}
                             </h1>
                         )}
 
-                        {/* Dynamic Descriptions */}
+                        {/* Descriptions */}
                         {descriptions.length > 0 && (
-                            <div className="space-y-5">
+                            <div className="space-y-3 sm:space-y-4">
                                 {descriptions.map((description, index) => (
                                     <p
                                         key={index}
-                                        className="text-sm leading-[24px] tracking-normal text-[#59606C]   sm:text-[16px]"
+                                        className="text-sm leading-6 tracking-normal text-[#59606C] sm:text-base sm:leading-7"
                                     >
                                         {description}
                                     </p>
@@ -67,30 +87,30 @@ const ServiceHero = ({
                             </div>
                         )}
 
-                        {/* Dynamic Workflow */}
+                        {/* Workflow */}
                         {workflow.length > 0 && (
-                            <div className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-2 text-[13px] font-semibold text-[#111318]">
+                            <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[12px] font-semibold text-[#111318] sm:mt-5 sm:text-[13px]">
                                 {workflow.map((step, index) => (
                                     <React.Fragment key={step}>
                                         <span>{step}</span>
 
                                         {index !== workflow.length - 1 && (
-                                            <FaArrowRight />
+                                            <FaArrowRight className="shrink-0 text-[#E62E77]" />
                                         )}
                                     </React.Fragment>
                                 ))}
                             </div>
                         )}
 
-                        {/* Dynamic Buttons */}
+                        {/* Buttons */}
                         {(primaryButton || secondaryButton) && (
-                            <div className="mt-6 flex flex-wrap gap-2 text-[14px]">
+                            <div className="mt-5 flex w-full flex-col gap-3 text-sm sm:mt-6 sm:w-fit sm:flex-row sm:flex-wrap">
 
                                 {primaryButton && (
                                     <Link
                                         to={primaryButton.href}
                                         onClick={onPrimaryClick}
-                                        className="inline-flex min-h-11 hover:cursor-pointer  items-center justify-center rounded-lg bg-[#E62E77] w-full sm:w-fit px-4 py-3 font-semibold text-white transition-all duration-300 hover:bg-[#CC0166] hover:shadow-md"
+                                        className="inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-[#E62E77] px-5 py-3 text-center font-semibold text-white transition-all duration-300 hover:bg-[#CC0166] hover:shadow-md sm:w-fit"
                                     >
                                         {primaryButton.text}
                                     </Link>
@@ -101,14 +121,14 @@ const ServiceHero = ({
                                         <button
                                             type="button"
                                             onClick={onSecondaryClickFn}
-                                            className="inline-flex min-h-11 hover:cursor-pointer  items-center justify-center rounded-lg border w-full sm:w-fit border-[#E62E77] bg-white px-4 py-3 font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6]"
+                                            className="inline-flex min-h-11 w-full items-center justify-center rounded-lg border border-[#E62E77] bg-white px-5 py-3 text-center font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6] sm:w-fit"
                                         >
                                             {secondaryButton.text}
                                         </button>
                                     ) : (
                                         <Link
                                             to={secondaryButton.href}
-                                            className="inline-flex min-h-11 hover:cursor-pointer items-center justify-center rounded-lg border w-full sm:w-fit border-[#E62E77] bg-white px-4 py-3 font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6]"
+                                            className="inline-flex min-h-11 w-full items-center justify-center rounded-lg border border-[#E62E77] bg-white px-5 py-3 text-center font-semibold text-[#E62E77] transition-all duration-300 hover:bg-[#FFF1F6] sm:w-fit"
                                         >
                                             {secondaryButton.text}
                                         </Link>
@@ -118,21 +138,6 @@ const ServiceHero = ({
                             </div>
                         )}
                     </div>
-
-                    {/* Right Image */}
-                    {image && (
-                        <div className="flex h-full min-h-[260px] w-full items-center justify-center overflow-hidden rounded-xl border border-[#F1DCE5] bg-[#FFF1F6] sm:min-h-[320px]">
-                            <img
-                                src={image}
-                                alt={imageAlt}
-                                loading="lazy"
-                                decoding="async"
-                                width="550"
-                                height="390"
-                                className="block h-full min-h-[260px] w-full object-cover sm:min-h-[320px]"
-                            />
-                        </div>
-                    )}
 
                 </div>
             </div>
