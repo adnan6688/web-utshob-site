@@ -306,7 +306,7 @@ export default function WeddingPhotography() {
 
             <div className={`${sectionClass}  sm:py-5 `}>
                 <QuestionAns
-                    title="Wedding Photography FAQ"
+                    title="Wedding Photography - FAQs"
                     faqs={weddingPhotographyFaqs}
                     en_Or_bn="en"
                     limit={5}
@@ -318,7 +318,7 @@ export default function WeddingPhotography() {
             <div className='bg-[#EDF8FF] py-4  mt-4'>
                 <div className={`${sectionClass}  sm:py-5 `}>
                     <QuestionAns
-                        title="বাংলা AEO — Wedding Photography"
+                        title="Wedding Photography নিয়ে  প্রশ্ন ও উত্তর"
                         faqs={weddingPhotographyFaqsBn}
                         en_Or_bn="bn"
                         limit={5}
