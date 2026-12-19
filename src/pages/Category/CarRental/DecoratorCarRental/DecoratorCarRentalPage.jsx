@@ -112,8 +112,6 @@ export default function DecoratorCarRentalPage() {
   const sectionClass = "mx-auto max-w-[1180px] px-4 sm:px-0 py-8";
 
 
-
-  https://play.google.com/store/apps/details?id=xyz.utshob.partner
   return (
     <div id="decoratore-car-rental" >
 
