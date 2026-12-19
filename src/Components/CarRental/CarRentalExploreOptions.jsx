@@ -1,18 +1,20 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Car, Sparkles, Heart, Bus, ShieldCheck, Image as ImageIcon } from 'lucide-react';
+import { Link } from 'react-router';
 
 export default function CarRentalExploreOptions() {
   const vehicleCategories = [
-    { name: 'Sedan', icon: Car, bg: 'bg-[#FFF1F6]' },
-    { name: 'Wedding / Groom\'s Car', icon: Heart, bg: 'bg-[#FFF1F6]' },
-    { name: 'Decorated Wedding Car', icon: Sparkles, bg: 'bg-[#FFF1F6]' },
-    { name: 'Noah', icon: Car, bg: 'bg-[#EDF8FF]' },
-    { name: 'HiAce', icon: Car, bg: 'bg-[#EDF8FF]' },
-    { name: 'Minibus', icon: Bus, bg: 'bg-[#EDF8FF]' },
-    { name: 'Coaster', icon: Bus, bg: 'bg-[#FFF1F6]' },
-    { name: 'Bus', icon: Bus, bg: 'bg-[#FFF1F6]' },
-    { name: 'Luxury Car', icon: Car, bg: 'bg-[#FFF1F6]' },
+    { name: 'Sedan', icon: Car, bg: 'bg-[#FFF1F6]', link: "" },
+    { name: 'Wedding / Groom\'s Car', icon: Heart, bg: 'bg-[#FFF1F6]', link: "" },
+    { name: 'Decorated Wedding Car', icon: Sparkles, bg: 'bg-[#FFF1F6]', link: "decoratore-car-rental" },
+    { name: 'Noah', icon: Car, bg: 'bg-[#EDF8FF]', link: "noah-rental" },
+    { name: 'HiAce', icon: Car, bg: 'bg-[#EDF8FF]', link: "micro-bus-rental" },
+    { name: 'Minibus', icon: Bus, bg: 'bg-[#EDF8FF]', link: "" },
+    { name: 'Coaster', icon: Bus, bg: 'bg-[#FFF1F6]', link: "" },
+    { name: 'Bus', icon: Bus, bg: 'bg-[#FFF1F6]', link: "" },
+    { name: 'Luxury Car', icon: Car, bg: 'bg-[#FFF1F6]', link: "" },
   ];
+  const [activeCategory, setActiveCategory] = useState(null);
 
   return (
     <section className="w-full   bg-white text-[#111318]">
@@ -33,14 +35,34 @@ export default function CarRentalExploreOptions() {
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mb-8">
         {vehicleCategories.map((item, index) => {
           const Icon = item.icon;
-          return (
-            <div
+          const isActive = activeCategory === index;
+
+          const cardClass = `${item.bg} rounded-2xl p-5 flex items-center gap-4 border-2 transition-all duration-200 ${isActive
+              ? "border-[#E62E77]"
+              : "border-transparent hover:border-[#E62E77]"
+            } ${item.link ? "cursor-pointer" : ""}`;
+
+          return item.link ? (
+            <Link
               key={index}
-              className={`${item.bg} rounded-2xl p-5 flex items-center gap-4 transition-all hover:shadow-xs`}
+              to={item.link}
+              onClick={() => setActiveCategory(index)}
+              className={cardClass}
             >
               <div className="bg-pink-600 text-white rounded-full p-2.5 flex items-center justify-center shrink-0 shadow-xs">
                 <Icon className="w-5 h-5" />
               </div>
+
+              <span className="text-sm font-bold text-[#111318]">
+                {item.name}
+              </span>
+            </Link>
+          ) : (
+            <div key={index} className={cardClass}>
+              <div className="bg-pink-600 text-white rounded-full p-2.5 flex items-center justify-center shrink-0 shadow-xs">
+                <Icon className="w-5 h-5" />
+              </div>
+
               <span className="text-sm font-bold text-[#111318]">
                 {item.name}
               </span>

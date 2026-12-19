@@ -23,6 +23,7 @@ const DEFAULT_DATA = {
         {
             label: 'Get Car Rental Quotations in the App',
             variant: 'primary',
+            link: "https://play.google.com/store/apps/details?id=xyz.Utshob"
         },
         {
             label: 'Explore Car Rental Options',
@@ -88,10 +89,14 @@ export default function CarRentalHero({ data = {} }) {
                             <Button
                                 key={`${button.label}-${index}`}
                                 type="button"
-                                onClick={button.onClick}
-                                className={`rounded-xl px-5 py-3 w-full sm:w-fit text-sm font-semibold transition-all duration-300 sm:text-sm ${button.variant === 'primary'
-                                        ? 'bg-[#E62E77] text-white shadow-sm'
-                                        : 'border border-rose-300 bg-white text-[#E62E77]'
+                                onClick={
+                                    button.link
+                                        ? () => window.open(button.link, "_blank", "noopener,noreferrer")
+                                        : button.onClick
+                                }
+                                className={`rounded-xl px-5 py-3 w-full sm:w-fit text-sm font-semibold transition-all duration-300 sm:text-sm ${button.variant === "primary"
+                                        ? "bg-[#E62E77] text-white shadow-sm"
+                                        : "border border-rose-300 bg-white text-[#E62E77]"
                                     }`}
                             >
                                 {button.label}
