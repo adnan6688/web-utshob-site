@@ -5,8 +5,13 @@ import bannar from "../../assets/web Images/Hero image/heroimage.webp";
 import logoIcon from "../../assets/apple-touch-icon.png";
 import Button from "../Shared/Button";
 import { APP_DOWNLOAD_URL } from '../../constants/seoHome';
+import AuthHooks from "../Shared/Hook/AuthHooks";
 
 const Bannar = () => {
+
+
+  const { scroll, eventServicesRef } = AuthHooks();
+
   return (
     <section
       aria-labelledby="hero-heading"
@@ -58,9 +63,9 @@ const Bannar = () => {
           >
             Get Quotations in App
           </Button>
-
           <Button
-
+            type="button"
+            onClick={() => scroll(eventServicesRef)}
             className="inline-flex w-full items-center justify-center rounded-[10px] border border-[#E62E77] bg-white px-4 py-3 text-[14px] font-semibold leading-[145%] tracking-normal text-[#111318] transition-colors hover:bg-[#FFF1F6] sm:w-auto"
           >
             Explore Event Services
