@@ -89,7 +89,7 @@ const EventDecorYourChoice = () => {
                             <IoLogoGooglePlaystore className="text-2xl text-[#34A853] shrink-0" />
 
                             <div className="flex flex-col text-left leading-none">
-                                <span className="text-[14px] text-white uppercase">
+                                <span className="text-[12px] sm:text-sm text-white uppercase">
                                     GET IT ON
                                 </span>
                                 <span className="text-sm font-semibold mt-1">
@@ -108,7 +108,7 @@ const EventDecorYourChoice = () => {
                             <FaApple className="text-2xl text-white shrink-0" />
 
                             <span className="flex flex-col text-left leading-none">
-                                <span className="text-[14px] text-white uppercase">
+                                <span className="text-[12px] sm:text-sm text-white uppercase">
                                     Coming Soon
                                 </span>
 
