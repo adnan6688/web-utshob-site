@@ -33,7 +33,6 @@ const ServiceHero = ({
         }
     };
 
-    console.log("safsdfas",Event_Decoration_ServicesRef);
     return (
         <section className="w-full bg-white">
             <div className="w-full">
