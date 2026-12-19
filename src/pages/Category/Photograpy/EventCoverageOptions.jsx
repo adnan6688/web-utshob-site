@@ -43,6 +43,7 @@ export default function EventCoverageOptions({
   description = "Choose one shoot service, combine photography and videography, or create separate requirements for different programs.",
   options = defaultOptions,
   buttonText = "Build Your Event Request",
+  // eslint-disable-next-line no-unused-vars
   onButtonClick,
   onOptionChange,
 }) {
@@ -87,20 +88,18 @@ export default function EventCoverageOptions({
                 key={item.id || index}
                 type="button"
                 onClick={() => handleOptionClick(item)}
-                className={`group flex min-h-[245px] w-full flex-col rounded-xl border p-4 text-left transition-all duration-300 sm:p-5 lg:min-h-[270px] ${
-                  isActive
+                className={`group flex min-h-[245px] w-full flex-col rounded-xl border p-4 text-left transition-all duration-300 sm:p-5 lg:min-h-[270px] ${isActive
                     ? "border-[#F2C9D9] bg-[#FFF1F6] shadow-sm"
                     : "border-[#E2E5E9] bg-white hover:-translate-y-1 hover:border-[#E9A9C3] hover:shadow-md"
-                }`}
+                  }`}
               >
                 {/* Card Heading */}
                 <div className="flex items-start gap-3">
                   <span
-                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12px] font-bold transition-colors ${
-                      isActive
+                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[12px] font-bold transition-colors ${isActive
                         ? "bg-[#E62E77] text-white"
                         : "bg-[#FFF1F6] text-[#D62B75]"
-                    }`}
+                      }`}
                   >
                     {item.number}
                   </span>
@@ -118,11 +117,10 @@ export default function EventCoverageOptions({
                 {/* Highlight */}
                 {item.highlight && (
                   <div
-                    className={`mt-auto rounded-lg px-3 py-3  text-[13px] leading-relaxed sm:text-[12px] ${
-                      isActive
+                    className={`mt-auto rounded-lg px-3 py-3  text-[13px] leading-relaxed sm:text-[12px] ${isActive
                         ? "bg-white/80 text-[#D62B75]"
                         : "bg-[#F4F5F6] text-[#505966]"
-                    }`}
+                      }`}
                   >
                     {item.highlight}
                   </div>
@@ -141,18 +139,15 @@ export default function EventCoverageOptions({
 
         {/* CTA Button */}
         <div className="mt-6">
-          <button
-            type="button"
-            onClick={() => {
-              if (onButtonClick) {
-                onButtonClick(selectedOption);
-              } 
-            }}
+          <a
+            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex w-full items-center justify-center gap-3 rounded-lg bg-[#E62E77] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#CC1766] hover:shadow-md active:scale-[0.98] sm:w-auto sm:min-w-[185px]"
           >
             {buttonText}
-            <FaArrowRight className="text-[12px]" />
-          </button>
+            <FaArrowRight className="shrink-0 text-[12px]" />
+          </a>
         </div>
 
       </div>

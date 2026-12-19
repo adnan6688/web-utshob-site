@@ -3,6 +3,7 @@
 
 import React, { useState } from "react";
 import { FaArrowRight } from "react-icons/fa6";
+import Button from "../../../Components/Shared/Button";
 
 const steps = [
     {
@@ -78,6 +79,7 @@ export default function PhotographyRequirement({
 }) {
     const [activeStep, setActiveStep] = useState(1);
 
+    // eslint-disable-next-line no-unused-vars
     const handleGetQuotations = () => {
         if (onGetQuotations) {
             onGetQuotations();
@@ -222,16 +224,17 @@ export default function PhotographyRequirement({
                 </div>
 
                 {/* CTA */}
+                {/* CTA */}
                 <div className="mt-4">
-                    <button
-                        type="button"
-                        onClick={handleGetQuotations}
-                        className="inline-flex w-full  items-center justify-center rounded-lg bg-[#e62e77] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#cc1762]  gap-x-3 hover:shadow-md active:scale-[0.98] sm:w-auto"
+                    <a
+                        href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex w-full items-center justify-center gap-x-3 rounded-lg bg-[#e62e77] px-6 py-3 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:bg-[#cc1762] hover:shadow-md active:scale-[0.98] sm:w-auto"
                     >
                         Get Quotations in the App
-                        <FaArrowRight className="shrink-0 text-sm font-semibold text-white" />
-
-                    </button>
+                        <FaArrowRight className="shrink-0 text-sm" />
+                    </a>
                 </div>
 
             </div>
