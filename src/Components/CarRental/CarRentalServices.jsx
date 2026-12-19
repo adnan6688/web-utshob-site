@@ -145,7 +145,7 @@ export default function CarRentalServices({
                         const IconComponent =
                             service.icon === "bus"
                                 ? FaBusSimple
-                                : service.icon == 'camera' ?  MdPhotoCamera : FaCarSide;
+                                : service.icon == 'camera' ? MdPhotoCamera : FaCarSide;
 
                         return (
                             <article
@@ -154,9 +154,8 @@ export default function CarRentalServices({
                             >
                                 {/* Card Header */}
                                 <div
-                                    className={`flex min-h-[48px] items-center gap-2.5 px-3 py-2 ${
-                                        service.headerColor || "bg-[#FFF0F5]"
-                                    }`}
+                                    className={`flex min-h-[48px] items-center gap-2.5 px-3 py-2 ${service.headerColor || "bg-[#FFF0F5]"
+                                        }`}
                                 >
                                     <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#E92D79] text-white">
                                         <IconComponent className="text-base" />
@@ -223,31 +222,27 @@ export default function CarRentalServices({
                                     )}
 
                                     {/* Dynamic Links */}
-                                    {service.links?.length > 0 && (
-                                        <div className="mt-auto flex flex-wrap gap-x-1.5 gap-y-1 pt-2">
-                                            {service.links.map(
-                                                (link, linkIndex) => (
-                                                    <React.Fragment
-                                                        key={`${link.label}-${linkIndex}`}
-                                                    >
+                                    {service.title === "Wedding Shoot" &&
+                                        service.links?.length > 0 && (
+                                            <div className="mt-auto flex flex-wrap gap-x-1.5 gap-y-1 pt-2">
+                                                {service.links.map((link, linkIndex) => (
+                                                    <React.Fragment key={`${link.label}-${linkIndex}`}>
                                                         <a
-                                                            href={link.href || "#"}
+                                                            href={link.href}
                                                             className="text-sm font-semibold leading-5 text-[#D61F68] hover:underline sm:text-[13px]"
                                                         >
                                                             {link.label}
                                                         </a>
 
-                                                        {linkIndex <
-                                                            service.links.length - 1 && (
+                                                        {linkIndex < service.links.length - 1 && (
                                                             <span className="text-sm text-[#D61F68]">
                                                                 ·
                                                             </span>
                                                         )}
                                                     </React.Fragment>
-                                                )
-                                            )}
-                                        </div>
-                                    )}
+                                                ))}
+                                            </div>
+                                        )}
                                 </div>
                             </article>
                         );
