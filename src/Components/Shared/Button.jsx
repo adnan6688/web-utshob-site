@@ -1,7 +1,7 @@
 
 const Button = ({
   children,
-  className = "",
+  className = "hover:cursor-pointer",
   onClick,
   type = "button",
   img = "",

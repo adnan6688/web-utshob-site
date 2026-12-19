@@ -1,7 +1,8 @@
-import React, {  useState } from 'react';
+import React, { useState } from 'react';
 import { Car, Sparkles, Heart, Bus, ShieldCheck, Image as ImageIcon } from 'lucide-react';
 import { Link } from 'react-router';
 import AuthHooks from '../Shared/Hook/AuthHooks';
+import Button from '../Shared/Button';
 
 export default function CarRentalExploreOptions() {
   const vehicleCategories = [
@@ -133,12 +134,14 @@ export default function CarRentalExploreOptions() {
 
       {/* CTA Button */}
       <div>
-        <button
-          type="button"
-          className="bg-pink-600 hover:bg-pink-700 text-white font-medium text-sm sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
+        <Button
+          href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-pink-600 hover:bg-pink-700 text-white text-sm sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
         >
           Find Available Car Options in the App
-        </button>
+        </Button>
       </div>
     </section>
   );

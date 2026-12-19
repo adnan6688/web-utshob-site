@@ -1,6 +1,7 @@
 import React from 'react';
 import { Car, Truck, Bus, ArrowRight } from 'lucide-react';
 import { FaPlus } from "react-icons/fa6";
+import Button from '../Shared/Button';
 
 export default function CarRentalPlayCard() {
   const options = [
@@ -126,12 +127,14 @@ export default function CarRentalPlayCard() {
 
       {/* CTA Button */}
       <div>
-        <button
-          type="button"
+        <Button
+          href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+          target="_blank"
+          rel="noopener noreferrer"
           className="bg-[#D61F68] w-full sm:w-fit hover:bg-pink-700 text-white font-medium text-sm sm:text-sm px-6 py-3 rounded-xl shadow-md transition-colors duration-200"
         >
           Build Your Car Rental Requirement
-        </button>
+        </Button>
       </div>
     </section>
   );

@@ -127,7 +127,7 @@ const DEFAULT_NOAH_FAQ_DATA = {
 };
 
 const DEFAULT_NOAH_BANGLA_FAQ_DATA = {
-  title: 'Noah Car Rental নিয়ে প্রশ্ন ও উত্তর',
+  title: 'Noah Car Rental নিয়ে বিভিন্ন প্রশ্ন ও উত্তর',
 
   faqs: [
     {

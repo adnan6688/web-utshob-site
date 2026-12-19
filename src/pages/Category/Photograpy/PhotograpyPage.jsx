@@ -981,7 +981,7 @@ export default function PhotograpyPage() {
             <div className={`${sectionClass} my-5 sm:my-10`}>
 
                 <QuestionAns
-                    title="Photography & Videography নিয়ে প্রশ্ন ও উত্তর"
+                    title="Photography & Videography নিয়ে বিভিন্ন প্রশ্ন ও উত্তর"
                     faqs={photographyFaqsBn}
                     limit={8}
                 />

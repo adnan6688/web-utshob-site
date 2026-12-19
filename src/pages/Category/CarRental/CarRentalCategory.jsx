@@ -245,7 +245,7 @@ export default function CarRentalCategory() {
 
 
             <div className={`${sectionClass} sm:my-16 my-5 `}>
-                <QuestionAns faqs={carRentalFAQsBn} limit={10} title={'Car Rental নিয়ে প্রশ্ন ও উত্তর'} en_Or_bn={'en'} ></QuestionAns>
+                <QuestionAns faqs={carRentalFAQsBn} limit={10} title={'Car Rental নিয়ে বিভিন্ন প্রশ্ন ও উত্তর'} en_Or_bn={'en'} ></QuestionAns>
             </div>
 
             <div className="bg-[#FFF1F6] sm:mt-16 mt-10 py-10 ">
