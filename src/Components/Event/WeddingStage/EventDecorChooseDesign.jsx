@@ -1,6 +1,9 @@
 import React from 'react';
 import { Upload } from 'lucide-react';
-
+import tow_chairdecor from '../../../../public/images/wedding_stage/tow_chairdecor.webp'
+import floral_weddding from '../../../../public/images/wedding_stage/floral_weddding.webp'
+import premium from '../../../../public/images/wedding_stage/premium.webp'
+import inddor from '../../../../public/images/wedding_stage/inddor.webp'
 const EventDecorChooseDesign = () => {
   return (
     <section className="w-full ">
@@ -31,7 +34,7 @@ const EventDecorChooseDesign = () => {
               <div className="grid grid-cols-2 gap-3">
                 <div className="bg-pink-100/70 h-24 rounded-lg overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=400&q=80"
+                    src={tow_chairdecor}
                     alt="Utshob App Wedding Stage Design Template"
                     loading="lazy"
                     decoding="async"
@@ -40,7 +43,7 @@ const EventDecorChooseDesign = () => {
                 </div>
                 <div className="bg-blue-50/70 h-24 rounded-lg overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=400&q=80"
+                    src={floral_weddding}
                     alt="Floral Stage Setup Design Collection"
                     loading="lazy"
                     decoding="async"
@@ -49,7 +52,7 @@ const EventDecorChooseDesign = () => {
                 </div>
                 <div className="bg-[#F3E8FF] h-24 rounded-lg overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=400&q=80"
+                    src={premium}
                     alt="Traditional Bangladesh Wedding Decoration"
                     loading="lazy"
                     decoding="async"
@@ -58,7 +61,7 @@ const EventDecorChooseDesign = () => {
                 </div>
                 <div className="bg-amber-50 h-24 rounded-lg overflow-hidden">
                   <img
-                    src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=400&q=80"
+                    src={inddor}
                     alt="Premium Customized Stage Setup"
                     loading="lazy"
                     decoding="async"
