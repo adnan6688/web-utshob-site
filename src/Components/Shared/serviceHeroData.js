@@ -17,11 +17,11 @@ export const serviceHeroData = {
     imageAlt: "Utshob event decoration services",
     primaryButton: {
       text: "Get Multiple Quotations",
-      href: "/get-quotations",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
     secondaryButton: {
       text: "Explore Decoration Services",
-      href: "/event-decoration",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
   },
 
@@ -42,11 +42,11 @@ export const serviceHeroData = {
     imageAlt: "Photography and videography services",
     primaryButton: {
       text: "Get Multiple Quotations",
-      href: "/get-quotations",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
     secondaryButton: {
       text: "Explore Photography Services",
-      href: "/photography",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
   },
 
@@ -67,7 +67,7 @@ export const serviceHeroData = {
     imageAlt: "Utshob car rental services",
     primaryButton: {
       text: "Get Multiple Quotations",
-      href: "/get-quotations",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
     secondaryButton: {
       text: "Explore Car Rental",
@@ -92,7 +92,7 @@ export const serviceHeroData = {
     imageAlt: "Rides and band party services",
     primaryButton: {
       text: "Get Multiple Quotations",
-      href: "/get-quotations",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
     secondaryButton: {
       text: "Explore Services",
@@ -117,7 +117,7 @@ export const serviceHeroData = {
     imageAlt: "Utshob cake services",
     primaryButton: {
       text: "Get Multiple Quotations",
-      href: "/get-quotations",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
     secondaryButton: {
       text: "Explore Cakes",
@@ -142,7 +142,7 @@ export const serviceHeroData = {
     imageAlt: "Event rental and support services",
     primaryButton: {
       text: "Get Multiple Quotations",
-      href: "/get-quotations",
+      href: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
     secondaryButton: {
       text: "Explore Rental Services",

@@ -35,6 +35,9 @@ const EventDecorYourChoice = () => {
                     {/* Action Buttons */}
                     <div className="flex flex-wrap items-center gap-4 w-full">
                         <Button
+                            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="w-full text-[14px] sm:w-auto px-6 py-3.5 bg-[#E62E77] hover:bg-[#d42c5f] text-white rounded-lg"
                         >
                             Get Multiple Quotations
