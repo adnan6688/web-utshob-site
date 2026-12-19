@@ -70,6 +70,69 @@ const microbusRentalBannerData = [{
     buttonAction: () => console.log('Find Microbus Options clicked'),
     bgColor: 'bg-sky-50/60',
 }];
+
+
+
+// eslint-disable-next-line react-refresh/only-export-components
+export const meta = () => {
+    const title =
+        "Microbus Rental in Dhaka & Bangladesh | Noah or HiAce | Utshob";
+
+    const description =
+        "Need a microbus in Dhaka or Bangladesh? Compare Noah and HiAce based on passengers, luggage and trip needs, then receive relevant partner quotations.";
+
+    const canonical =
+        "https://www.utshob.xyz/car-rental/micro-bus-rental"
+
+    return [
+        { title },
+        {
+            name: "description",
+            content: description,
+        },
+        {
+            name: "robots",
+            content: "index, follow",
+        },
+        {
+            tagName: "link",
+            rel: "canonical",
+            href: canonical,
+        },
+        {
+            property: "og:type",
+            content: "website",
+        },
+        {
+            property: "og:title",
+            content: title,
+        },
+        {
+            property: "og:description",
+            content: description,
+        },
+        {
+            property: "og:url",
+            content: canonical,
+        },
+        {
+            property: "og:site_name",
+            content: "Utshob",
+        },
+        {
+            name: "twitter:card",
+            content: "summary_large_image",
+        },
+        {
+            name: "twitter:title",
+            content: title,
+        },
+        {
+            name: "twitter:description",
+            content: description,
+        },
+    ];
+};
 export default function MicroBusPage() {
     const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';
     return (

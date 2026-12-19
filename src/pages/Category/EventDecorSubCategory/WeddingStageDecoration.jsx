@@ -1,3 +1,4 @@
+/* eslint-disable react-refresh/only-export-components */
 import React from 'react'
 import StageHeroSection from '../../../Components/Event/WeddingStage/StageHeroSection'
 import WeddingDecoration from '../../../Components/Event/WeddingStage/WeddingDecoration';
@@ -16,6 +17,7 @@ import WeddingStageRelativeService from '../../../Components/Event/WeddingStage/
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import Path from '../../../Components/Shared/Path';
 import WeddingDesignGallery from './WeddingDesignGallery';
+import { Helmet } from 'react-helmet-async';
 
 const weddingStageFAQs = [
     {
@@ -88,6 +90,28 @@ const weddingDesigns = [
         id: 6,
         title: "Selected real wedding stage",
         image: "/images/wedding_stage/indoorpremium.webp",
+    },
+];
+
+
+
+export const meta = () => [
+    {
+        title: "Wedding Stage Decoration in Dhaka | Compare Quotes | Utshob",
+    },
+    {
+        name: "description",
+        content:
+            "Find wedding stage decoration in Dhaka. Choose a design or upload your own, compare provider bids, ratings, reviews and portfolios on Utshob.",
+    },
+    {
+        name: "robots",
+        content: "index, follow",
+    },
+    {
+        tagName: "link",
+        rel: "canonical",
+        href: "https://www.utshob.xyz/event-decoration-wedding-stage",
     },
 ];
 

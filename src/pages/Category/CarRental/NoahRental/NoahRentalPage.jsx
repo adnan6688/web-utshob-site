@@ -176,6 +176,67 @@ const DEFAULT_NOAH_BOOKING_DATA = {
 };
 
 
+// eslint-disable-next-line react-refresh/only-export-components
+export const meta = () => {
+  const title =
+    "Noah Car Rental in Dhaka & Bangladesh | Toyota Noah | Utshob";
+
+  const description =
+    "Request Toyota Noah rental with driver for family trips, weddings and groups. Check actual vehicle capacity and compare partner quotations in the Utshob app.";
+
+  const canonical =
+    "https://www.utshob.xyz/car-rental/noah-rental";
+
+  return [
+    { title },
+    {
+      name: "description",
+      content: description,
+    },
+    {
+      name: "robots",
+      content: "index, follow",
+    },
+    {
+      tagName: "link",
+      rel: "canonical",
+      href: canonical,
+    },
+    {
+      property: "og:type",
+      content: "website",
+    },
+    {
+      property: "og:title",
+      content: title,
+    },
+    {
+      property: "og:description",
+      content: description,
+    },
+    {
+      property: "og:url",
+      content: canonical,
+    },
+    {
+      property: "og:site_name",
+      content: "Utshob",
+    },
+    {
+      name: "twitter:card",
+      content: "summary_large_image",
+    },
+    {
+      name: "twitter:title",
+      content: title,
+    },
+    {
+      name: "twitter:description",
+      content: description,
+    },
+  ];
+};
+
 
 export default function NoahRentalPage() {
 

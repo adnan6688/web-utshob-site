@@ -758,6 +758,70 @@ const photographyFaqsBn = [
     },
 ];
 
+
+
+// eslint-disable-next-line react-refresh/only-export-components
+export const meta = () => {
+  const title =
+    "Photography & Videography in Dhaka | Compare Quotes | Utshob";
+
+  const description =
+    "Find photography and videography services in Dhaka. Define your requirements, receive provider quotations and compare portfolios, ratings and service scope with Utshob.";
+
+  const canonical =
+    "https://www.utshob.xyz/photography-videography/";
+
+  return [
+    { title },
+    {
+      name: "description",
+      content: description,
+    },
+    {
+      name: "robots",
+      content: "index, follow",
+    },
+    {
+      tagName: "link",
+      rel: "canonical",
+      href: canonical,
+    },
+    {
+      property: "og:type",
+      content: "website",
+    },
+    {
+      property: "og:title",
+      content: title,
+    },
+    {
+      property: "og:description",
+      content: description,
+    },
+    {
+      property: "og:url",
+      content: canonical,
+    },
+    {
+      property: "og:site_name",
+      content: "Utshob",
+    },
+    {
+      name: "twitter:card",
+      content: "summary_large_image",
+    },
+    {
+      name: "twitter:title",
+      content: title,
+    },
+    {
+      name: "twitter:description",
+      content: description,
+    },
+  ];
+};
+
+
 export default function PhotograpyPage() {
 
     const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';

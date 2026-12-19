@@ -107,6 +107,66 @@ const carRentalFAQsBn = [
 ];
 
 
+// eslint-disable-next-line react-refresh/only-export-components
+export const meta = () => {
+  const title =
+    "Car Rental in Bangladesh | Compare Cars & Quotations | Utshob";
+
+  const description =
+    "Find car rental with driver in Bangladesh for weddings, family trips, tours, events and groups. Define your trip, receive partner quotations and compare cars before booking.";
+
+  const canonical = "https://www.utshob.xyz/car-rental/";
+
+  return [
+    { title },
+    {
+      name: "description",
+      content: description,
+    },
+    {
+      name: "robots",
+      content: "index, follow",
+    },
+    {
+      tagName: "link",
+      rel: "canonical",
+      href: canonical,
+    },
+    {
+      property: "og:type",
+      content: "website",
+    },
+    {
+      property: "og:title",
+      content: title,
+    },
+    {
+      property: "og:description",
+      content: description,
+    },
+    {
+      property: "og:url",
+      content: canonical,
+    },
+    {
+      property: "og:site_name",
+      content: "Utshob",
+    },
+    {
+      name: "twitter:card",
+      content: "summary_large_image",
+    },
+    {
+      name: "twitter:title",
+      content: title,
+    },
+    {
+      name: "twitter:description",
+      content: description,
+    },
+  ];
+};
+
 
 export default function CarRentalCategory() {
     const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';

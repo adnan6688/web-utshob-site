@@ -107,6 +107,72 @@ const DEFAULT_DECORATED_WEDDING_CAR_NEED_HELP_DATA = {
   },
   layout: 'column',
 };
+
+
+
+
+
+// eslint-disable-next-line react-refresh/only-export-components
+export const meta = () => {
+  const title =
+    "Decorated Wedding Car | Groom Car Decoration Bangladesh | Utshob";
+
+  const description =
+    "Need a decorated wedding or groom’s car? Define the car, decoration requirement and preparation time, then compare partner vehicle and quotation proposals in Utshob.";
+
+  const canonical =
+    "https://www.utshob.xyz/car-rental/decoratore-car-rental";
+
+  return [
+    { title },
+    {
+      name: "description",
+      content: description,
+    },
+    {
+      name: "robots",
+      content: "index, follow",
+    },
+    {
+      tagName: "link",
+      rel: "canonical",
+      href: canonical,
+    },
+    {
+      property: "og:type",
+      content: "website",
+    },
+    {
+      property: "og:title",
+      content: title,
+    },
+    {
+      property: "og:description",
+      content: description,
+    },
+    {
+      property: "og:url",
+      content: canonical,
+    },
+    {
+      property: "og:site_name",
+      content: "Utshob",
+    },
+    {
+      name: "twitter:card",
+      content: "summary_large_image",
+    },
+    {
+      name: "twitter:title",
+      content: title,
+    },
+    {
+      name: "twitter:description",
+      content: description,
+    },
+  ];
+};
+
 export default function DecoratorCarRentalPage() {
 
   const sectionClass = "mx-auto max-w-[1180px] px-4 sm:px-0 py-8";
