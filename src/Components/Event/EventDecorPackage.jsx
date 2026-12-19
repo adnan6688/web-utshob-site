@@ -1,4 +1,5 @@
 import { FaPlus } from "react-icons/fa6";
+import Button from "../Shared/Button";
 
 const EventDecorPackage = () => {
     return (
@@ -133,9 +134,13 @@ const EventDecorPackage = () => {
 
                 {/* Action Button */}
                 <div>
-                    <button className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg w-full sm:w-fit hover:cursor-pointer transition-colors shadow-sm">
+                    <Button
+                        className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg w-full sm:w-fit hover:cursor-pointer transition-colors shadow-sm"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
                         Build Your Event Request
-                    </button>
+                    </Button>
                 </div>
             </div>
         </section>

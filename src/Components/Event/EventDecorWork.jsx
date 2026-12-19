@@ -1,5 +1,6 @@
 
 import React from "react";
+import Button from "../Shared/Button";
 
 const defaultProjects = [
   {
@@ -52,7 +53,6 @@ export default function EventDecorWork({
   description = "Decoration is highly visual. A provider's previous work can help you understand their style, execution and experience before making a decision. Explore real event decoration work and use previous setups as inspiration when creating your own requirement.",
   projects = defaultProjects,
   buttonText = "Request a Similar Setup",
-  onButtonClick,
   columns = 4,
   showButton = true,
   imageAspectRatio = "aspect-[4/3]",
@@ -69,13 +69,6 @@ export default function EventDecorWork({
     4: "grid-cols-2 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4",
   };
 
-  const handleButtonClick = () => {
-    if (onButtonClick) {
-      onButtonClick();
-    } else {
-      console.log("Request a Similar Setup clicked");
-    }
-  };
 
   return (
     <section className={`w-full ${className}`}>
@@ -104,16 +97,14 @@ export default function EventDecorWork({
 
         {/* Portfolio Grid */}
         <div
-          className={`mb-8 grid gap-3 sm:gap-5 lg:gap-6 ${
-            gridColumns[columns] || gridColumns[4]
-          }`}
+          className={`mb-8 grid gap-3 sm:gap-5 lg:gap-6 ${gridColumns[columns] || gridColumns[4]
+            }`}
         >
           {portfolioProjects.map((project, index) => (
             <div
               key={project.id || index}
-              className={`overflow-hidden rounded-2xl ${
-                project.bgColor || "bg-[#FFF0F5]"
-              } shadow-[0_2px_10px_rgba(0,0,0,0.02)] transition-all duration-500 ease-in-out hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.10)]`}
+              className={`overflow-hidden rounded-2xl ${project.bgColor || "bg-[#FFF0F5]"
+                } shadow-[0_2px_10px_rgba(0,0,0,0.02)] transition-all duration-500 ease-in-out hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.10)]`}
             >
               {project.image && (
                 <img
@@ -123,13 +114,12 @@ export default function EventDecorWork({
                   decoding="async"
                   width={project.width || 600}
                   height={project.height || 450}
-                  className={`w-full ${
-                    project.aspectRatio || imageAspectRatio
-                  } object-cover transition-transform duration-500 hover:scale-105`}
+                  className={`w-full ${project.aspectRatio || imageAspectRatio
+                    } object-cover transition-transform duration-500 hover:scale-105`}
                 />
               )}
 
-           
+
             </div>
           ))}
         </div>
@@ -137,13 +127,14 @@ export default function EventDecorWork({
         {/* Action Button */}
         {showButton && buttonText && (
           <div>
-            <button
-              type="button"
-              onClick={handleButtonClick}
+            <Button
+              target="_blank"
+              rel="noopener noreferrer"
+
               className="w-full rounded-lg border-2 border-[#E62E77] px-6 py-3 text-sm font-semibold text-[#E62E77] transition-colors duration-300 hover:bg-[#FFF0F5] sm:w-fit"
             >
               {buttonText}
-            </button>
+            </Button>
           </div>
         )}
 

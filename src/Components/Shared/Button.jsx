@@ -6,7 +6,7 @@ const Button = ({
   type = "button",
   img = "",
   disabled = false,
-  href,
+  href="https://play.google.com/store/apps/details?id=xyz.Utshob",
   target,
   rel,
 }) => {

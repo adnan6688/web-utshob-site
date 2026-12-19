@@ -1,4 +1,5 @@
 import { MdCheck } from "react-icons/md";
+import Button from "../Shared/Button";
 
 const EventCompare = () => {
   const compareItems = [
@@ -71,9 +72,13 @@ const EventCompare = () => {
 
         {/* Action Button */}
         <div>
-          <button className="bg-[#E62E77] w-full sm:w-fit hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm">
+          <Button
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-[#E62E77] w-full sm:w-fit hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm"
+          >
             Compare Decoration Quotations
-          </button>
+          </Button>
         </div>
       </div>
     </section>

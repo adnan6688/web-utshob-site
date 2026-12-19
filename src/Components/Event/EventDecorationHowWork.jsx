@@ -1,6 +1,7 @@
 
 import React from "react";
 import { FaArrowRight } from "react-icons/fa6";
+import Button from "../Shared/Button";
 
 const defaultSteps = [
   {
@@ -86,7 +87,6 @@ export default function EventDecorationHowWork({
   steps = defaultSteps,
   flowItems = defaultFlowItems,
   buttonText = "Start Your Decoration Request",
-  onButtonClick,
   columns = 3,
   showFlow = true,
   showButton = true,
@@ -108,13 +108,7 @@ export default function EventDecorationHowWork({
     4: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4",
   };
 
-  const handleButtonClick = () => {
-    if (onButtonClick) {
-      onButtonClick();
-    } else {
-      console.log("Start request clicked");
-    }
-  };
+
 
   return (
     <section className={`w-full ${className}`}>
@@ -146,9 +140,8 @@ export default function EventDecorationHowWork({
 
         {/* Steps Grid */}
         <div
-          className={`mb-8 grid gap-4 sm:gap-5 lg:mb-12 lg:gap-6 ${
-            gridColumns[columns] || gridColumns[3]
-          }`}
+          className={`mb-8 grid gap-4 sm:gap-5 lg:mb-12 lg:gap-6 ${gridColumns[columns] || gridColumns[3]
+            }`}
         >
           {workSteps.map((step, index) => (
             <div
@@ -202,13 +195,13 @@ export default function EventDecorationHowWork({
         {/* Action Button */}
         {showButton && buttonText && (
           <div>
-            <button
-              type="button"
-              onClick={handleButtonClick}
+            <Button
+              target="_blank"
+              rel="noopener noreferrer"
               className={`w-full rounded-lg bg-[#E62E77] px-6 py-3.5 text-sm font-medium text-white shadow-sm transition-colors duration-300 hover:bg-[#d02b5e] sm:w-fit ${buttonClassName}`}
             >
               {buttonText}
-            </button>
+            </Button>
           </div>
         )}
 
