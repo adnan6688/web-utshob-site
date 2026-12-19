@@ -35,7 +35,7 @@ const DefineTheCardecoration = () => {
         
         {/* Header Section */}
         <div className="space-y-3">
-          <h2 className="text-xl max-w-3xl sm:text-2xl md:text-[42px] font-bold text-slate-900 tracking-normal">
+          <h2 className="text-xl max-w-3xl sm:text-2xl md:text-3xl font-bold text-slate-900 tracking-normal">
             Define the Car and Decoration Requirement Together
           </h2>
           <p className="text-[#5E6878]  text-[17px]">

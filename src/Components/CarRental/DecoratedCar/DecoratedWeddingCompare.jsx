@@ -21,7 +21,7 @@ const DecoratedWeddingCompare = () => {
         
         {/* Header Section */}
         <div className="space-y-3">
-          <h2 className="text-xl sm:text-2xl  md:text-[42px] font-bold text-slate-900 tracking-normal max-w-3xl">
+          <h2 className="text-xl sm:text-2xl  md:text-3xl font-bold text-slate-900 tracking-normal max-w-3xl">
             Choose the Vehicle First—or Keep It Flexible
           </h2>
           <p className="text-slate-500 font-medium text-base">

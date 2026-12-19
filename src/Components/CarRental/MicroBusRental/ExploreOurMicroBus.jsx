@@ -1,4 +1,5 @@
 import React from 'react';
+import Button from '../../Shared/Button';
 
 // Default mock data (Dynamic Props না পাঠালেও এগুলো কাজ করবে)
 const DEFAULT_EXPLORE_CARDS = [
@@ -38,13 +39,13 @@ export default function ExploreOurMicroBus({ cards = DEFAULT_EXPLORE_CARDS }) {
 
             {/* Action Button */}
             <div>
-              <button
-                type="button"
-                onClick={card.buttonAction}
+              <Button
+                href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                target="_blank"
                 className="bg-pink-600 hover:bg-pink-700 text-white font-medium text-sm sm:text-sm px-6 py-3 rounded-xl shadow-md transition-all duration-200"
               >
                 {card.buttonText}
-              </button>
+              </Button>
             </div>
           </div>
         </div>

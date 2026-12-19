@@ -34,7 +34,7 @@ const CompareDecoratedCar = () => {
         
         {/* Header Section */}
         <div className="space-y-3">
-          <h2 className="text-xl sm:text-2xl  md:text-[42px] font-bold text-slate-900 tracking-normal max-w-2xl">
+          <h2 className="text-xl sm:text-2xl  md:text-3xl font-bold text-slate-900 tracking-normal max-w-2xl">
             What to Compare for a Decorated Wedding Car
           </h2>
           <div className="text-slate-500 font-medium text-sm md:text-base leading-relaxed">

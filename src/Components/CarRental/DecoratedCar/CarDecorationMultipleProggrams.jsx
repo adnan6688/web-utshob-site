@@ -22,7 +22,7 @@ const CarDecorationMultipleProggrams = () => {
   return (
     <section className="">
       {/* Title */}
-      <h2 className="text-xl sm:text-2xl  md:text-[42px] font-bold text-slate-900 mb-3 max-w-3xl leading-[145%] tracking-normal">
+      <h2 className="text-xl sm:text-2xl  md:text-3xl font-bold text-slate-900 mb-3 max-w-3xl leading-[145%] tracking-normal">
         Wedding Car Decoration and Multiple Programs
       </h2>
 

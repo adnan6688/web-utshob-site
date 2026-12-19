@@ -1,5 +1,6 @@
 
 import React from 'react';
+import Button from '../../Shared/Button';
 
 const defaultContent = {
   title: 'Microbus Rental in Dhaka & Bangladesh',
@@ -64,13 +65,12 @@ export default function MicroBusHero({
 
         {/* CTA */}
         <div>
-          <button
-            type="button"
+          <Button
             onClick={data.cta.onClick}
-            className={`rounded-xl bg-pink-600 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-colors duration-200 hover:bg-pink-700 sm:text-sm ${styles.button || ''}`}
+            className={`w-full sm:w-fit rounded-xl bg-pink-600 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-colors duration-200 hover:bg-pink-700 ${styles.button || ""}`}
           >
             {data.cta.text}
-          </button>
+          </Button>
         </div>
       </div>
 

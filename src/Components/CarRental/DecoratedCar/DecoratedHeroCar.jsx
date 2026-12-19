@@ -1,6 +1,7 @@
 import React from 'react';
 
 import decoratedCar from '../../../../public/images/event/carDecor.webp';
+import Button from '../../Shared/Button';
 
 
 
@@ -35,12 +36,13 @@ const DecoratedHeroCar = () => {
           </div>
 
           <div className="pt-2 flex justify-center sm:justify-start">
-            <button
-              type="button"
+            <Button
+              href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+              target="_blank"
               className="bg-[#E9337D] hover:bg-[#d6256c] text-white font-semibold py-3.5 px-5 sm:px-6 rounded-lg transition-colors duration-200 text-sm sm:text-base"
             >
               Get Decorated Wedding Car Quotations
-            </button>
+            </Button>
           </div>
         </div>
 

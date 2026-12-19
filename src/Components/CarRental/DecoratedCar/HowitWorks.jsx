@@ -14,7 +14,7 @@ const HowitWorks = () => {
     return (
         <section className="">
             {/* Title */}
-            <h2 className="text-xl sm:text-2xl md:text-[42px] font-bold text-slate-900 mb-3">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 mb-3">
                 How It Works
             </h2>
 

@@ -11,7 +11,7 @@ const RelatedCarRentalServices = () => {
     return (
         <section className="">
             {/* Title */}
-            <h2 className="text-xl sm:text-2xl md:text-[42px] font-bold text-slate-900 mb-2">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 mb-2">
                 Related Car Rental Services
             </h2>
 

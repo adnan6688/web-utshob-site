@@ -20,7 +20,7 @@ export default function WeddingCarRentalTellPartners() {
     <section className=" bg-white text-[#111318]">
       {/* Header Section */}
       <div className="mb-8 text-left">
-        <h2 className="text-xl sm:text-2xl md:text-[42px] font-bold text-[#111318] mb-3 tracking-normal">
+        <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#111318] mb-3 tracking-normal">
           Tell Partners Exactly What Your Wedding Needs
         </h2>
         <p className="text-[#5E6878] text-sm sm:text-base leading-[145%] mb-2">
