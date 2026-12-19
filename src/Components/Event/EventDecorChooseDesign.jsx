@@ -72,9 +72,14 @@ const EventDecorChooseDesign = () => {
 
         {/* Action Button */}
         <div>
-          <button className="bg-[#E62E77] w-full sm:w-fit hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm">
+          <a
+            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex bg-[#E62E77] w-full sm:w-fit hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg transition-colors shadow-sm justify-center items-center"
+          >
             Explore Designs in the Utshob App
-          </button>
+          </a>
         </div>
       </div>
     </section>
