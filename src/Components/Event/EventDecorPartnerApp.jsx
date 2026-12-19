@@ -65,7 +65,7 @@ const EventDecorPartnerApp = () => {
                                 <FaApple className="text-2xl text-white shrink-0" />
 
                                 <span className="flex flex-col text-left leading-none">
-                                    <span className="text-[14px] text-white uppercase">
+                                    <span className="text-[12px] sm:text-sm text-white uppercase">
                                         Coming Soon
                                     </span>
 
