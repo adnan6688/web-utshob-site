@@ -22,79 +22,79 @@ import EventDecorPartnerApp from '../../Components/Event/EventDecorPartnerApp';
 import NeedHelp from '../../Components/Event/NeedHelp';
 
 export function meta() {
-    return [
-        {
-            title: "Event Decoration in Dhaka | Compare Quotations | Utshob",
-        },
-        {
-            name: "description",
-            content:
-                "Explore event decoration in Dhaka for weddings, holud and birthdays. Choose or upload a design, get provider quotations, and compare portfolios and service details before booking.",
-        },
-        {
-            name: "keywords",
-            content:
-                "event decoration services, event decoration, wedding decoration, birthday decoration, customized event decoration, event decoration dhaka, event decorator dhaka, ইভেন্ট ডেকোরেশন ঢাকা, বিয়ের ডেকোরেশন",
-        },
-        {
-            tagName: "link",
-            rel: "canonical",
-            href: "https://www.utshob.xyz/event-decoration/",
-        },
-        {
-            name: "robots",
-            content: "index, follow",
-        },
+  return [
+    {
+      title: "Event Decoration in Dhaka | Compare Quotations | Utshob",
+    },
+    {
+      name: "description",
+      content:
+        "Explore event decoration in Dhaka for weddings, holud and birthdays. Choose or upload a design, get provider quotations, and compare portfolios and service details before booking.",
+    },
+    {
+      name: "keywords",
+      content:
+        "event decoration services, event decoration, wedding decoration, birthday decoration, customized event decoration, event decoration dhaka, event decorator dhaka, ইভেন্ট ডেকোরেশন ঢাকা, বিয়ের ডেকোরেশন",
+    },
+    {
+      tagName: "link",
+      rel: "canonical",
+      href: "https://www.utshob.xyz/event-decoration/",
+    },
+    {
+      name: "robots",
+      content: "index, follow",
+    },
 
-        // Open Graph
-        {
-            property: "og:type",
-            content: "website",
-        },
-        {
-            property: "og:title",
-            content: "Event Decoration in Dhaka | Compare Quotations | Utshob",
-        },
-        {
-            property: "og:description",
-            content:
-                "Explore event decoration in Dhaka for weddings, holud and birthdays. Choose or upload a design, get provider quotations, and compare portfolios and service details before booking.",
-        },
-        {
-            property: "og:url",
-            content: "https://www.utshob.xyz/event-decoration/",
-        },
-        {
-            property: "og:image",
-            content:
-                "https://www.utshob.xyz/images/event/hall.webp",
-        },
-        {
-            property: "og:image:alt",
-            content:
-                "Event Decoration Services in Dhaka by Utshob",
-        },
+    // Open Graph
+    {
+      property: "og:type",
+      content: "website",
+    },
+    {
+      property: "og:title",
+      content: "Event Decoration in Dhaka | Compare Quotations | Utshob",
+    },
+    {
+      property: "og:description",
+      content:
+        "Explore event decoration in Dhaka for weddings, holud and birthdays. Choose or upload a design, get provider quotations, and compare portfolios and service details before booking.",
+    },
+    {
+      property: "og:url",
+      content: "https://www.utshob.xyz/event-decoration/",
+    },
+    {
+      property: "og:image",
+      content:
+        "https://www.utshob.xyz/images/event/hall.webp",
+    },
+    {
+      property: "og:image:alt",
+      content:
+        "Event Decoration Services in Dhaka by Utshob",
+    },
 
-        // Twitter
-        {
-            name: "twitter:card",
-            content: "summary_large_image",
-        },
-        {
-            name: "twitter:title",
-            content: "Event Decoration in Dhaka | Compare Quotations | Utshob",
-        },
-        {
-            name: "twitter:description",
-            content:
-                "Explore event decoration designs, receive provider quotations and compare prices, portfolios, ratings and service details through Utshob.",
-        },
-        {
-            name: "twitter:image",
-            content:
-                "https://www.utshob.xyz/images/event/hall.webp",
-        },
-    ];
+    // Twitter
+    {
+      name: "twitter:card",
+      content: "summary_large_image",
+    },
+    {
+      name: "twitter:title",
+      content: "Event Decoration in Dhaka | Compare Quotations | Utshob",
+    },
+    {
+      name: "twitter:description",
+      content:
+        "Explore event decoration designs, receive provider quotations and compare prices, portfolios, ratings and service details through Utshob.",
+    },
+    {
+      name: "twitter:image",
+      content:
+        "https://www.utshob.xyz/images/event/hall.webp",
+    },
+  ];
 }
 
 
@@ -121,9 +121,12 @@ export default function EventDecor() {
           <EventDecorBD />
         </div>
 
-        <div className={`${sectionClass}  my-2 sm:my-5 `}>
-          <EventServicesSection></EventServicesSection>
+        <div className='bg-[#F8F9FA]'>
+          <div className={`${sectionClass}  py-2 sm:py-0 sm:my-5 `}>
+            <EventServicesSection></EventServicesSection>
+          </div>
         </div>
+
 
         <div className='bg-[#FFF1F6] py-16'>
           <div className={sectionClass}>
