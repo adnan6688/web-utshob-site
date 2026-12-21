@@ -3,7 +3,9 @@ import React from 'react';
 
 const DEFAULT_USES_DATA = {
   title: 'Popular Microbus Uses',
+
   subtitle: '',
+
   uses: [
     'Wedding guests',
     'Family trips',
@@ -12,60 +14,72 @@ const DEFAULT_USES_DATA = {
     'Event transport',
     'Picnics and group outings',
   ],
+
   footerText: '',
-  bgColor: '',
+
+  bgColor: 'bg-[#F3F4F6]',
 };
 
 export default function PopularMicrobusUses({
-  data = DEFAULT_USES_DATA,
+  data = {},
 }) {
+  const content = {
+    ...DEFAULT_USES_DATA,
+    ...data,
+  };
+
   const {
     title,
     subtitle,
     uses = [],
     footerText,
-    bgColor = '',
-  } = data;
+
+  } = content;
 
   return (
     <section
-      className={`w-full ${bgColor}  text-[#111318] `}
+      className={`w-full`}
     >
-      <div className="text-left">
+      <div className="">
 
         {/* Section Heading */}
-        <h2 className="mb-4 text-2xl font-bold tracking-normal text-[#111318] sm:text-3xl">
-          {title}
-        </h2>
+        <div className="mb-5">
+          <h2 className="text-xl font-bold tracking-normal text-[#202536] sm:text-2xl">
+            {title}
+          </h2>
 
-        {/* Optional Subtitle */}
-        {subtitle && (
-          <p className="mb-6 text-sm leading[145%] text-[#5C6370] sm:text-base">
-            {subtitle}
-          </p>
-        )}
+          {subtitle && (
+            <p className="mt-2 text-sm leading-6 text-[#747B87] sm:text-base">
+              {subtitle}
+            </p>
+          )}
+        </div>
 
-        {/* Dynamic Bullet Points */}
+        {/* Uses Grid */}
         {uses.length > 0 && (
-          <ul className="space-y-3">
-            {uses.map((item, index) => (
-              <li
-                key={index}
-                className="flex items-center gap-2.5"
-              >
-                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-gray-900" />
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
 
-                <span className="text-sm font-medium text-[#5C6370] sm:text-sm">
+            {uses.map((item, index) => (
+              <div
+                key={`${item}-${index}`}
+                className="flex min-h-[48px] items-center rounded-lg border border-[#E5E7EB] bg-white px-4 py-3  transition-all duration-200 hover:border-[#E62E77]/40 "
+              >
+                <span className="mr-2 text-sm font-semibold text-[#202536]">
+                  •
+                </span>
+
+                <span className="text-xs font-medium leading-5 text-[#202536] sm:text-sm">
                   {item}
                 </span>
-              </li>
+              </div>
             ))}
-          </ul>
+
+          </div>
         )}
 
         {/* Optional Footer */}
         {footerText && (
-          <p className="mt-6 text-sm leading[145%] text-[#5C6370]">
+          <p className="mt-5 text-sm leading-6 text-[#747B87]">
             {footerText}
           </p>
         )}

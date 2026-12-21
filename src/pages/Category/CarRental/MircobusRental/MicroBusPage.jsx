@@ -1,11 +1,13 @@
 import React from 'react'
-import MicroBusHero from '../../../../Components/CarRental/MicroBusRental/MicroBusHero'
-import NoahHiceTellPartners from '../../../../Components/CarRental/MicroBusRental/NoahHiceTellPartners';
 import ExploreOurMicroBus from '../../../../Components/CarRental/MicroBusRental/ExploreOurMicroBus';
 import PopularMicrobusUses from '../../../../Components/CarRental/MicroBusRental/PopularMicrobusUses';
 import QuestionAns from '../../../../Components/QuestionAns/QuestionAns';
 import Path from '../../../../Components/Shared/Path';
+import CarRentalHero from '../../../../Components/CarRental/CarRentalHero';
+import MicrobusComparison from './MicrobusComparison';
+import EventsPoweredByUtshob from '../../../../Components/CarRental/MicroBusRental/EventsPoweredByUtshob';
 
+import mobile from '../../../../assets/mobile.png';
 
 const microbusRentalFAQs = [
     {
@@ -62,14 +64,6 @@ const faqsEn = [
 ];
 
 
-const microbusRentalBannerData = [{
-    id: 'noah-vs-hiace-banner',
-    title: 'Not Sure Whether You Need Noah or HiAce?',
-    description: 'Define your passenger and trip requirement first, then compare available options.',
-    buttonText: 'Find Microbus Options in the App',
-    buttonAction: () => console.log('Find Microbus Options clicked'),
-    bgColor: 'bg-sky-50/60',
-}];
 
 
 
@@ -133,6 +127,56 @@ export const meta = () => {
         },
     ];
 };
+
+
+
+
+const microbusHeroData = {
+    title: 'Microbus Rental in Dhaka & Bangladesh',
+
+    description: [
+        'Need a Microbus but not sure whether Noah or HiAce is the better fit?',
+        'Start with your passenger count, luggage, route and trip requirement instead of choosing only by vehicle name.',
+        'Explore relevant Noah or HiAce options and submit your actual requirement in the Utshob app.',
+    ],
+
+    steps: [],
+
+    buttons: [
+        {
+            label: 'Find Microbus Options',
+            variant: 'primary',
+            action: 'scroll-car-options',
+        },
+    ],
+
+    image: '/images/car/mircobus.webp',
+
+    imageAlt: 'Microbus rental options in Bangladesh',
+
+    imageTitle: 'Microbus Rental in Dhaka & Bangladesh - Utshob.xyz',
+};
+
+
+
+
+const microbusRequirementData = {
+    title: 'Tell Partners What You Need',
+
+    subtitle: 'Specify:',
+
+    requirements: [
+        'Passenger count',
+        'Luggage requirement',
+        'Noah / HiAce preference, if any',
+        'Number of vehicles',
+        'Pickup/destination',
+        'Start/end/return time',
+        'One Way/Round Trip',
+        'Stops',
+        'Extra trips',
+    ],
+};
 export default function MicroBusPage() {
     const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';
     return (
@@ -145,13 +189,25 @@ export default function MicroBusPage() {
 
 
             <div className={`${sectionClass} mt-3 mb-10`}>
-                <MicroBusHero></MicroBusHero>
+                <CarRentalHero data={microbusHeroData} />
             </div>
 
 
 
+            <div className='bg-[#F3F4F6]'>
 
-            <NoahHiceTellPartners />
+                <div className={`${sectionClass} py-4 sm:py-6`}>
+                    <MicrobusComparison></MicrobusComparison>
+                </div>
+            </div>
+
+
+            <div className='bg-[#FFF1F6]'>
+
+                <div className={`${sectionClass} py-4 sm:py-6`}>
+                    <MicrobusComparison content={microbusRequirementData}></MicrobusComparison>
+                </div>
+            </div>
 
             <ExploreOurMicroBus></ExploreOurMicroBus>
 
@@ -171,13 +227,54 @@ export default function MicroBusPage() {
 
             <div className='bg-[#EDF8FF] py-10'>
                 <div className={`${sectionClass} `}>
-                    <QuestionAns bg='white' faqs={microbusRentalFAQs} en_Or_bn={'en'} title={'HiAce Rental নিয়ে বিভিন্ন প্রশ্ন ও উত্তর'} limit={10}></QuestionAns>
+                    <QuestionAns bg='white' faqs={microbusRentalFAQs} en_Or_bn={'en'} title={'Microbus Rental নিয়ে বিভিন্ন প্রশ্ন ও উত্তর'} limit={10}></QuestionAns>
                 </div>
 
             </div>
 
-            <div>
-                <ExploreOurMicroBus cards={microbusRentalBannerData} ></ExploreOurMicroBus>
+            <div className="overflow-hidden bg-[#E62E77] mb-4">
+                <div className={`${sectionClass} flex flex-col items-center justify-between gap-6 py-8 sm:flex-row sm:py-10`}>
+
+                    {/* Content */}
+                    <div className="w-full sm:w-[65%]">
+                        <h2 className="mb-4 max-w-xl text-2xl font-bold leading-tight text-white sm:text-3xl">
+                            Not Sure Whether You Need Noah or HiAce?
+                        </h2>
+
+                        <p className="mb-7 max-w-xl text-sm leading-6 text-white/90 sm:text-base">
+                            Define your passenger and trip requirement first, then compare available options.
+                        </p>
+
+                        <button
+                            type="button"
+                            onClick={() =>
+                                window.open(
+                                    'https://play.google.com/store/apps/details?id=xyz.Utshob',
+                                    '_blank',
+                                    'noopener,noreferrer'
+                                )
+                            }
+                            className="rounded-xl w-full sm:w-auto hover:cursor-pointer bg-white px-5 py-3 text-sm font-semibold text-[#E62E77] transition hover:bg-[#FFF1F6]"
+                        >
+                            Find Microbus Options in the App
+                        </button>
+                    </div>
+
+                    {/* Mobile App Image */}
+                    <div className="flex w-full justify-center sm:w-[35%]">
+                        <img
+                            src={mobile}
+                            alt="Utshob mobile app"
+                            loading="lazy"
+                            className="h-[400px] w-auto object-contain sm:h-[300px]"
+                        />
+                    </div>
+
+                </div>
+            </div>
+
+            <div className={`${sectionClass} my-6 `}>
+                <EventsPoweredByUtshob></EventsPoweredByUtshob>
             </div>
 
         </div>

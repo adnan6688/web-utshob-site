@@ -34,8 +34,10 @@ const DEFAULT_DATA = {
     ],
 
     image: gari,
+
     imageAlt:
         'Car rental vehicles in Bangladesh for events, weddings and transportation',
+
     imageTitle: 'Car Rental Services in Bangladesh - Utshob.xyz',
 };
 
@@ -59,33 +61,49 @@ export default function CarRentalHero({ data = {} }) {
 
     return (
         <section className="w-full">
-            <div className="flex flex-col gap-8 lg:flex-row lg:items-stretch">
+            <div className="flex flex-col gap-8 lg:flex-row lg:items-start">
 
                 {/* Left Content */}
                 <div className="flex w-full flex-col gap-5 lg:w-[52%]">
 
+                    {/* Heading & Description */}
                     <div>
                         <h1 className="mb-3 text-2xl font-bold text-[#111318] sm:text-3xl lg:leading-[52px]">
                             {title}
                         </h1>
 
-                        <p className="text-sm leading-[145%] text-[#5E6878] sm:text-base">
-                            {description}
-                        </p>
+                        <div className="space-y-7">
+                            {Array.isArray(description) ? (
+                                description.map((item, index) => (
+                                    <p
+                                        key={index}
+                                        className="text-sm leading-[145%] text-[#5E6878] sm:text-base"
+                                    >
+                                        {item}
+                                    </p>
+                                ))
+                            ) : (
+                                <p className="text-sm leading-[145%] text-[#5E6878] sm:text-base">
+                                    {description}
+                                </p>
+                            )}
+                        </div>
                     </div>
 
                     {/* Process Steps */}
-                    <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-[14px] font-semibold text-[#111318] sm:mt-9 sm:text-sm">
-                        {steps.map((step, index) => (
-                            <React.Fragment key={`${step}-${index}`}>
-                                <span>{step}</span>
+                    {steps?.length > 0 && (
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-[14px] font-semibold text-[#111318] sm:mt-9 sm:text-sm">
+                            {steps.map((step, index) => (
+                                <React.Fragment key={`${step}-${index}`}>
+                                    <span>{step}</span>
 
-                                {index !== steps.length - 1 && (
-                                    <FaArrowRight className="shrink-0 text-[#E62E77]" />
-                                )}
-                            </React.Fragment>
-                        ))}
-                    </div>
+                                    {index !== steps.length - 1 && (
+                                        <FaArrowRight className="shrink-0 text-[#E62E77]" />
+                                    )}
+                                </React.Fragment>
+                            ))}
+                        </div>
+                    )}
 
                     {/* Action Buttons */}
                     <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -110,26 +128,28 @@ export default function CarRentalHero({ data = {} }) {
 
                                     button.onClick?.();
                                 }}
-                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${button.variant === 'primary'
+                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${
+                                    button.variant === 'primary'
                                         ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
                                         : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
-                                    }`}
+                                }`}
                             >
                                 {button.label}
                             </Button>
                         ))}
                     </div>
+
                 </div>
 
                 {/* Right Image */}
-                <div className="w-full overflow-hidden rounded-[28px] border border-[#F1DCE5] bg-[#FFF5F9] lg:min-h-[400px] lg:w-[48%]">
+                <div className="w-full overflow-hidden rounded-[28px] border border-[#F1DCE5] bg-[#FFF5F9] lg:w-[48%]">
                     <img
                         src={image}
                         alt={imageAlt}
                         title={imageTitle}
                         loading="lazy"
                         decoding="async"
-                        className="h-[240px] w-full object-cover sm:h-[300px] lg:h-full"
+                        className="h-[240px] w-full object-cover sm:h-[300px] lg:h-[350px]"
                     />
                 </div>
 

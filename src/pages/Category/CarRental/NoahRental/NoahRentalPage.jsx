@@ -261,16 +261,20 @@ export default function NoahRentalPage() {
       </div>
 
       <div className="bg-[#EDF8FF] py-5 sm:py-10">
-          <div className={`${sectionClass} mb-5 sm:mb-10`}>
+        <div className={`${sectionClass} mb-5 sm:mb-10`}>
           <PopularMicrobusUses data={DEFAULT_USES_DATA}></PopularMicrobusUses>
         </div>
       </div>
 
 
-     <div className={`${sectionClass} mb-5 sm:mb-10 mt-5`}>
-       <PopularMicrobusUses data={DEFAULT_NOAH_BOOKING_DATA}></PopularMicrobusUses>
+      <div className='bg-[#F3F4F6] border border-white'>
+        <div className={`${sectionClass} mb-5 sm:mb-10 mt-5`}>
+          <PopularMicrobusUses data={DEFAULT_NOAH_BOOKING_DATA}></PopularMicrobusUses>
 
-     </div>
+        </div>
+
+      </div>
+
 
 
       <div className='bg-[#EDF8FF] py-10'>
