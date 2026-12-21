@@ -121,8 +121,8 @@ export default function EventDecor() {
           <EventDecorBD />
         </div>
 
-        <div className='bg-[#F8F9FA]'>
-          <div className={`${sectionClass}  py-2 sm:py-0 sm:my-5 `}>
+        <div className='sm:bg-[#F8F9FA] '>
+          <div className={`${sectionClass}   py-2 sm:py-0 sm:my-5 `}>
             <EventServicesSection></EventServicesSection>
           </div>
         </div>
