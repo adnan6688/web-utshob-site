@@ -89,7 +89,7 @@ const Navbar = () => {
                                 <Link
                                     key={item.label}
                                     to="/"
-                                    className="whitespace-nowrap text-sm font-medium text-gray-600 hover:text-[#E62E77]"
+                                    className="whitespace-nowrap hover:cursor-pointer text-sm font-semibold text-gray-600 hover:text-[#E62E77]"
                                 >
                                     {item.label}
                                 </Link>
@@ -98,7 +98,7 @@ const Navbar = () => {
                                     key={item.label}
                                     type="button"
                                     onClick={() => handleNavigation(item)}
-                                    className="whitespace-nowrap text-sm font-medium text-gray-600 hover:text-[#E62E77]"
+                                    className="whitespace-nowrap text-sm hover:cursor-pointer font-semibold text-gray-600 hover:text-[#E62E77]"
                                 >
                                     {item.label}
                                 </button>
@@ -157,7 +157,7 @@ const Navbar = () => {
                                         key={item.label}
                                         to="/"
                                         onClick={() => setMobileMenuOpen(false)}
-                                        className="rounded-lg px-3 py-3 text-sm font-medium text-gray-600 hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                        className="rounded-lg px-3 py-3 text-sm font-semibold text-gray-600 hover:bg-[#FFF1F6] hover:text-[#E62E77]"
                                     >
                                         {item.label}
                                     </Link>
@@ -166,7 +166,7 @@ const Navbar = () => {
                                         key={item.label}
                                         type="button"
                                         onClick={() => handleNavigation(item)}
-                                        className="rounded-lg px-3 py-3 text-left text-sm font-medium text-gray-600 hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                        className="rounded-lg px-3 py-3 text-left text-sm font-semibold text-gray-600 hover:bg-[#FFF1F6] hover:text-[#E62E77]"
                                     >
                                         {item.label}
                                     </button>
