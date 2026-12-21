@@ -130,11 +130,11 @@ function SelectDesign() {
       <div className="flex flex-col gap-y-2 sm:flex-row sm:gap-y-0 justify-between rounded-[9px] border border-[#C7CAD1] bg-white p-2">
         <div className="flex gap-x-2 p-2.5 justify-center sm:justify-start items-center bg-[#FFF1F6] rounded-[10px]">
           <HiOutlinePhotograph size={19} className="text-[#DF266F]"></HiOutlinePhotograph>
-          <span className="text-[14px] font-semibold leading-[135%] tracking-normal">Select design</span>
+          <span className="text-[13px] font-semibold leading-[135%] tracking-normal">Select design</span>
         </div>
         <div className="flex gap-x-2 items-center justify-center sm:justify-start  p-2.5 text-[#DF266F] border border-[#DF266F] rounded-[10px]">
           <FiUpload size={19} className="text-[#DF266F]"></FiUpload>
-          <span className="text-[14px] font-semibold leading-[135%] tracking-normal">Upload reference</span>
+          <span className="text-[13px] font-semibold leading-[135%] tracking-normal">Upload reference</span>
         </div>
       </div>
     </WorkflowCard>
