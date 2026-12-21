@@ -8,6 +8,7 @@ import AuthHooks from "../Components/Shared/Hook/AuthHooks";
 
 const Navbar = () => {
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+    const [activeMenu, setActiveMenu] = useState(null);
 
     const {
         scroll,
@@ -43,6 +44,7 @@ const Navbar = () => {
     ];
 
     const handleNavigation = (item) => {
+        setActiveMenu(item.label);
         setMobileMenuOpen(false);
 
         if (location.pathname !== "/") {
@@ -69,7 +71,10 @@ const Navbar = () => {
                     {/* Logo */}
                     <Link
                         to="/"
-                        onClick={() => setMobileMenuOpen(false)}
+                        onClick={() => {
+                            setMobileMenuOpen(false);
+                            setActiveMenu(null);
+                        }}
                         className="shrink-0"
                     >
                         <img
@@ -89,7 +94,12 @@ const Navbar = () => {
                                 <Link
                                     key={item.label}
                                     to="/"
-                                    className="whitespace-nowrap hover:cursor-pointer text-sm font-semibold text-gray-600 hover:text-[#E62E77]"
+                                    onClick={() => setActiveMenu(item.label)}
+                                    className={`whitespace-nowrap text-sm font-semibold transition-colors duration-200 ${
+                                        activeMenu === item.label
+                                            ? "text-[#E62E77]"
+                                            : "text-gray-600 hover:cursor-pointer hover:text-[#E62E77]"
+                                    }`}
                                 >
                                     {item.label}
                                 </Link>
@@ -98,7 +108,11 @@ const Navbar = () => {
                                     key={item.label}
                                     type="button"
                                     onClick={() => handleNavigation(item)}
-                                    className="whitespace-nowrap text-sm hover:cursor-pointer font-semibold text-gray-600 hover:text-[#E62E77]"
+                                    className={`whitespace-nowrap text-sm hover:cursor-pointer font-semibold transition-colors duration-200 ${
+                                        activeMenu === item.label
+                                            ? "text-[#E62E77]"
+                                            : "text-gray-600 hover:text-[#E62E77]"
+                                    }`}
                                 >
                                     {item.label}
                                 </button>
@@ -110,11 +124,12 @@ const Navbar = () => {
                     {/* Right Actions */}
                     <div className="flex items-center gap-3">
 
+                        {/* Download App */}
                         <a
                             href="https://play.google.com/store/apps/details?id=xyz.Utshob"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hidden rounded-lg border border-[#E62E77] px-4 py-2.5 text-sm font-semibold text-[#E62E77] hover:bg-[#FFF1F6] sm:inline-flex"
+                            className="hidden rounded-lg border border-[#E62E77] px-4 py-2.5 text-sm font-semibold text-[#E62E77] transition-colors hover:bg-[#FFF1F6] sm:inline-flex"
                         >
                             Download App
                         </a>
@@ -130,7 +145,7 @@ const Navbar = () => {
                             }
                             aria-expanded={mobileMenuOpen}
                             aria-controls="mobile-navigation"
-                            className="flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50 lg:hidden"
+                            className="flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-700 transition-colors hover:bg-gray-50 lg:hidden"
                         >
                             {mobileMenuOpen ? (
                                 <FiX size={22} />
@@ -156,8 +171,15 @@ const Navbar = () => {
                                     <Link
                                         key={item.label}
                                         to="/"
-                                        onClick={() => setMobileMenuOpen(false)}
-                                        className="rounded-lg px-3 py-3 text-sm font-semibold text-gray-600 hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                        onClick={() => {
+                                            setActiveMenu(item.label);
+                                            setMobileMenuOpen(false);
+                                        }}
+                                        className={`rounded-lg px-3 py-3 hover:cursor-pointer text-sm font-semibold transition-colors duration-200 ${
+                                            activeMenu === item.label
+                                                ? "bg-[#FFF1F6] text-[#E62E77]"
+                                                : "text-gray-600 hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                        }`}
                                     >
                                         {item.label}
                                     </Link>
@@ -166,19 +188,24 @@ const Navbar = () => {
                                         key={item.label}
                                         type="button"
                                         onClick={() => handleNavigation(item)}
-                                        className="rounded-lg px-3 py-3 text-left text-sm font-semibold text-gray-600 hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                        className={`rounded-lg px-3 py-3 text-left text-sm font-semibold transition-colors duration-200 ${
+                                            activeMenu === item.label
+                                                ? "bg-[#FFF1F6] text-[#E62E77]"
+                                                : "text-gray-600 hover:cursor-pointer hover:bg-[#FFF1F6] hover:text-[#E62E77]"
+                                        }`}
                                     >
                                         {item.label}
                                     </button>
                                 )
                             ))}
 
+                            {/* Mobile Download App */}
                             <a
                                 href="https://play.google.com/store/apps/details?id=xyz.Utshob"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={() => setMobileMenuOpen(false)}
-                                className="mt-2 rounded-lg bg-[#E62E77] px-4 py-3 text-center text-sm font-semibold text-white hover:bg-[#CC0166] sm:hidden"
+                                className="mt-2 rounded-lg bg-[#E62E77] px-4 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-[#CC0166] sm:hidden"
                             >
                                 Download App
                             </a>
