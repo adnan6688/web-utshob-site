@@ -7,7 +7,7 @@ import CarRentalHero from '../../../../Components/CarRental/CarRentalHero';
 import MicrobusComparison from './MicrobusComparison';
 import EventsPoweredByUtshob from '../../../../Components/CarRental/MicroBusRental/EventsPoweredByUtshob';
 
-import mobile from '../../../../assets/mobile.png';
+import mobile from '../../../../assets/web Images/Hero image/heroimage.webp';
 
 const microbusRentalFAQs = [
     {
