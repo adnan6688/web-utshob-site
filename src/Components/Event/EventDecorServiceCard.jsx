@@ -39,7 +39,7 @@ const EventDecorServiceCard = ({
         {link && (
           <a
             href={link}
-            className="text-left text-[14px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto leading-[16px]"
+            className="text-left text-xs sm:text-[14px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto leading-[16px]"
           >
             {linkText || `View ${title}`}
           </a>
