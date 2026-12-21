@@ -62,7 +62,7 @@ const WeddingRequirementSection = ({
 
                 {/* Section Header */}
                 <div className="mb-5">
-                    <h2 className="text-xl font-bold leading-normal tracking-tight text-[#171C24] sm:text-2xl md:text-[26px]">
+                    <h2 className="text-xl font-bold leading-normal tracking-normal text-[#171C24] sm:text-2xl md:text-[26px]">
                         {title}
                     </h2>
 

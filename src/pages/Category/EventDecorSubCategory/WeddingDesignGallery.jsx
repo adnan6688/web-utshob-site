@@ -38,7 +38,7 @@ const WeddingDesignGallery = ({
 
                 {/* Section Heading */}
                 <div className="mb-5">
-                    <h2 className="text-xl font-extrabold tracking-tight text-gray-900 sm:text-2xl lg:text-[26px]">
+                    <h2 className="text-xl font-extrabold tracking-normal text-gray-900 sm:text-2xl lg:text-[26px]">
                         {title}
                     </h2>
 

@@ -40,7 +40,7 @@ const WhyChooseUtshobWeddingPhotography = ({
 
                 {/* Header */}
                 <div className="mb-4">
-                    <h2 className="text-xl font-extrabold leading-normal tracking-tight text-[#171C24] sm:text-2xl lg:text-[26px]">
+                    <h2 className="text-xl font-extrabold leading-normal tracking-normal text-[#171C24] sm:text-2xl lg:text-[26px]">
                         {title}
                     </h2>
 

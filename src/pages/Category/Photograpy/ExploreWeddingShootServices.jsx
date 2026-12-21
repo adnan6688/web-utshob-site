@@ -68,7 +68,7 @@ const ExploreWeddingShootServices = () => {
 
                 {/* Section Heading */}
                 <div className="mb-4">
-                    <h2 className="text-[19px] font-bold tracking-tight text-[#171B24] sm:text-3xl">
+                    <h2 className="text-[19px] font-bold tracking-normal text-[#171B24] sm:text-3xl">
                         Explore Wedding Shoot Services
                     </h2>
 

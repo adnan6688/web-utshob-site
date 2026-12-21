@@ -42,7 +42,7 @@ const MultipleWeddingPrograms = ({
 
                 {/* Section Heading */}
                 <div className="mb-3 border-b border-[#DCE5EA] pb-2">
-                    <h2 className="text-xl font-bold tracking-tight text-[#171C24] sm:text-2xl">
+                    <h2 className="text-xl font-bold tracking-normal text-[#171C24] sm:text-2xl">
                         {title}
                     </h2>
                 </div>

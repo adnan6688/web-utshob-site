@@ -29,7 +29,7 @@ const HowPhotographersBid = ({
 
                 {/* Left Content */}
                 <div className="space-y-3">
-                    <h2 className="text-xl font-bold tracking-tight text-[#171C24] sm:text-2xl">
+                    <h2 className="text-xl font-bold tracking-normal text-[#171C24] sm:text-2xl">
                         {title}
                     </h2>
 

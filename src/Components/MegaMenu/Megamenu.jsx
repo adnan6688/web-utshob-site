@@ -493,7 +493,7 @@ export default function Megamenu({
                             </span>
                         </div>
 
-                        <h3 className="text-xl font-extrabold tracking-tight text-[#302832]">
+                        <h3 className="text-xl font-extrabold tracking-normal text-[#302832]">
                             What are you
                             <br />
                             planning?
@@ -597,7 +597,7 @@ export default function Megamenu({
                             EXPLORE CATEGORY
                         </p>
 
-                        <h3 className="mt-2 text-xl font-extrabold tracking-tight text-[#302832]">
+                        <h3 className="mt-2 text-xl font-extrabold tracking-normal text-[#302832]">
                             {activeCategory}
                         </h3>
 

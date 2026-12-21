@@ -48,7 +48,7 @@ const RelatedServices = ({
             <div className="mx-auto max-w-6xl">
 
                 {/* Section Heading */}
-                <h2 className="mb-4 text-xl font-bold tracking-tight text-[#171C24] sm:text-2xl">
+                <h2 className="mb-4 text-xl font-bold tracking-normal text-[#171C24] sm:text-2xl">
                     {title}
                 </h2>
 

@@ -19,7 +19,7 @@ const ExploreMorePortfolios = ({
                 {/* Content */}
                 <div className="max-w-5xl">
 
-                    <h2 className="text-2xl font-extrabold tracking-tight text-[#171C24] sm:text-3xl">
+                    <h2 className="text-2xl font-extrabold tracking-normal text-[#171C24] sm:text-3xl">
                         {title}
                     </h2>
 
