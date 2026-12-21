@@ -23,8 +23,8 @@ const defaultRentalServices = [
         footerText:
             "Define each Wedding, Holud or Reception transport requirement and compare partner quotations.",
         links: [
-            { label: "Explore Wedding Car Rental", href: "#explore" },
-            { label: "Explore Decorated Wedding Car", href: "#explore" },
+            { label: "Explore Wedding Car Rental", href: "car-rental/decoratore-car-rental" },
+            { label: "Explore Decorated Wedding Car", href: "car-rental/decoratore-car-rental" },
         ],
         icon: "car",
         headerColor: "bg-[#FFF0F5]",
@@ -74,8 +74,8 @@ const defaultRentalServices = [
             "Choose Noah for smaller groups or HiAce where group or capacity requirements are larger.",
         exploreItems: [],
         links: [
-            { label: "Explore Noah Car Rental", href: "#explore" },
-            { label: "Explore HiAce Car Rental", href: "#explore" },
+            { label: "Explore Noah Car Rental", href: "car-rental/noah-rental" },
+            { label: "Explore HiAce Car Rental", href: "car-rental/micro-bus-rental" },
         ],
         icon: "bus",
         headerColor: "bg-[#EAF7FF]",
@@ -222,7 +222,7 @@ export default function CarRentalServices({
                                     )}
 
                                     {/* Dynamic Links */}
-                                    {service.title === "Wedding Shoot" &&
+                                    {["wedding-shoot", 'wedding-car','noah-hiace'].includes(service.id) &&
                                         service.links?.length > 0 && (
                                             <div className="mt-auto flex flex-wrap gap-x-1.5 gap-y-1 pt-2">
                                                 {service.links.map((link, linkIndex) => (
