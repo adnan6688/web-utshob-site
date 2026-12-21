@@ -88,7 +88,7 @@ export default function PlanningSolutions() {
       <div className="flex flex-col gap-y-[22px]">
         <h2
           id="planning-solutions-heading"
-          className="text-2xl sm:text-[37px] font-bold leading-[145%] tracking-normal text-[#111318]"
+          className="text-2xl sm:text-3xl font-bold leading-[145%] tracking-normal text-[#111318]"
         >
           Planning an Entire Event?
         </h2>

@@ -44,7 +44,7 @@ export default function CarRentalPlayCard() {
         <span className="text-sm tracking-normalr uppercase font-semibold text-pink-600 block mb-2">
           BOOK ONE VEHICLE OR MULTIPLE VEHICLES
         </span>
-        <h2 className="text-xl sm:text-[32px] font-bold text-[#111318] mb-4 tracking-normal">
+        <h2 className="text-xl sm:text-3xl font-bold text-[#111318] mb-4 tracking-normal">
           Build the Transport Plan Your Event Actually Needs
         </h2>
         <p className="text-[#59606C] max-w-4xl text-sm sm:text-[15px] leading-[145%] tracking-normal">

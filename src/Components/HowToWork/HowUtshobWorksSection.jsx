@@ -79,7 +79,7 @@ export const HowUtshobWorksSection = () => {
     <section id="how-utshob-works" className="">
       <div className="flex flex-col gap-y-[22px]">
         {/* Exact H2 Heading matching SEO & AEO Hand-off specs */}
-        <h2 className="text-[30px] sm:text-[38px] font-bold sm:font-semibold text-[#111318] tracking-normal leading-[145%] text-left">
+        <h2 className="text-[30px] sm:text-3xl font-bold sm:font-semibold text-[#111318] tracking-normal leading-[145%] text-left">
           How Utshob Works
         </h2>
 

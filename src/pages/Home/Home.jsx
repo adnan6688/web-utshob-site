@@ -132,14 +132,14 @@ const Home = () => {
             {/* Event Services */}
             <div
                 ref={eventServicesRef}
-                className="scroll-mt-[96px] mx-auto w-full max-w-[1180px] px-4 py-6 sm:px-6 sm:py-10 xl:px-0"
+                className="scroll-mt-[96px] mx-auto w-full max-w-[1180px] px-4 py-6 sm:px-6 sm:py-8 xl:px-0"
             >
                 <EventService />
             </div>
 
             {/* Quotations */}
             <div ref={whyRef} className="bg-[#EDF6F5]">
-                <div className="mx-auto w-full max-w-[1180px] px-4 py-8 sm:px-6 sm:py-12 xl:px-0">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-8 sm:px-6 sm:py-6 xl:px-0">
                     <Quotations />
                 </div>
             </div>
@@ -147,7 +147,7 @@ const Home = () => {
             {/* Design */}
 
             <div className='bg-[#F7F8FA]'>
-                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 xl:px-0">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-6 xl:px-0">
                     <DesignLedFeature />
                 </div>
             </div>
@@ -155,7 +155,7 @@ const Home = () => {
 
             <div className='bg-[#EDF6F5]'>
                 {/* Counter */}
-                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 xl:px-0">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-6 xl:px-0">
                     <Count />
                 </div>
             </div>
@@ -163,7 +163,7 @@ const Home = () => {
             {/* How Utshob Works */}
             <div
                 ref={howRef}
-                className="scroll-mt-[96px] mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-16 xl:px-0"
+                className="scroll-mt-[96px] mx-auto w-full max-w-[1180px] px-4 py-6 sm:px-6 sm:py-16 xl:px-0"
             >
                 <HowUtshobWorksSection />
             </div>
@@ -180,7 +180,7 @@ const Home = () => {
 
             {/* Why Utshob */}
             <div className="mt-12 bg-[#F3F4F6] sm:mt-16">
-                <div className="mx-auto w-full max-w-[1180px] px-4 py-0 sm:px-6 sm:py-0 xl:px-0">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-0 sm:px-6 sm:py-6 xl:px-0">
                     <WhyUseUtshobSection />
                 </div>
             </div>
@@ -191,7 +191,7 @@ const Home = () => {
 
             {/* Customer App Conversion */}
             <div className="bg-[#EDF8FF] ">
-                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-8 xl:px-0">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-12 sm:px-6 sm:py-6 xl:px-0">
                     <AppConversionSection
                         title="Your Event Services, in One App"
                         des="Create service requests, receive quotations, compare providers and manage confirmed bookings through the Utshob app."
@@ -201,7 +201,7 @@ const Home = () => {
             </div>
 
             {/* English FAQ */}
-            <div className="mx-auto w-full max-w-[1180px] px-4 py-10 sm:px-6 sm:py-13 xl:px-0">
+            <div className="mx-auto w-full max-w-[1180px] px-4 py-10 sm:px-6 sm:py-8 xl:px-0">
                 <QuestionAns
                     title="Frequently Asked Questions About Utshob"
                     faqs={faqs}
@@ -211,7 +211,7 @@ const Home = () => {
 
             {/* Bangla FAQ */}
             <div className="bg-[#F3F4F6]" lang="bn">
-                <div className="mx-auto w-full max-w-[1180px] px-4 py-10 sm:px-6 sm:py-13 xl:px-0">
+                <div className="mx-auto w-full max-w-[1180px] px-4 py-10 sm:px-6 sm:py-8 xl:px-0">
                     <QuestionAns
                         title="Utshob.xyz নিয়ে বিভিন্ন প্রশ্নোত্তর"
                         faqs={faqsBn}

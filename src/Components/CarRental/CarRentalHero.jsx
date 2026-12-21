@@ -65,7 +65,7 @@ export default function CarRentalHero({ data = {} }) {
                 <div className="flex w-full flex-col gap-5 lg:w-[52%]">
 
                     <div>
-                        <h1 className="mb-3 text-2xl font-bold text-[#111318] sm:text-[32px] lg:leading-[52px]">
+                        <h1 className="mb-3 text-2xl font-bold text-[#111318] sm:text-3xl lg:leading-[52px]">
                             {title}
                         </h1>
 

@@ -39,7 +39,7 @@ const ServiceHero = ({
     return (
         <section className="w-full bg-white">
             <div className="w-full">
-                <div className="grid grid-cols-1 items-center gap-6 sm:gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-10">
+                <div className="grid grid-cols-1 items-center gap-6 sm:gap-4 lg:grid-cols-[1.2fr_1fr] lg:gap-10">
 
                     {/* Right Image - Mobile Top, Desktop Right */}
                     {image && (
@@ -75,7 +75,7 @@ const ServiceHero = ({
 
                         {/* Descriptions */}
                         {descriptions.length > 0 && (
-                            <div className="space-y-3 sm:space-y-4">
+                            <div className="space-y-3 sm:space-y-2">
                                 {descriptions.map((description, index) => (
                                     <p
                                         key={index}
@@ -89,7 +89,7 @@ const ServiceHero = ({
 
                         {/* Workflow */}
                         {workflow.length > 0 && (
-                            <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[12px] font-semibold text-[#111318] sm:mt-5 sm:text-[13px]">
+                            <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-2 text-[12px] font-semibold text-[#111318] sm:mt-3 sm:text-[13px]">
                                 {workflow.map((step, index) => (
                                     <React.Fragment key={step}>
                                         <span>{step}</span>

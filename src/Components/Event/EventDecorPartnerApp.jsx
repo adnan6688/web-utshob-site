@@ -22,7 +22,7 @@ const EventDecorPartnerApp = () => {
                         </span>
 
                         {/* Heading */}
-                        <h1 className="text-2xl sm:text-3xl font-bold text-[#202020] leading-[43px] sm:max-w-[550px]">
+                        <h1 className="text-2xl sm:text-3xl font-bold text-[#202020] leading-[38px] sm:max-w-[550px]">
                             Grow Your Event Service Business with Utshob
                         </h1>
 
