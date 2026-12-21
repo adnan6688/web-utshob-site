@@ -15,14 +15,6 @@ const defaultContent = {
     text: 'Find Microbus Options',
     onClick: null,
   },
-
-  asset: {
-    badge: 'VERIFIED ASSET REQUIRED',
-    title:
-      'Verified Noah and HiAce examples; representative until partner bid identifies actual capacity, model and vehicle photos.',
-    disclaimer:
-      'Representative discovery image only. It must not imply exact model, availability, condition, decoration or owned-fleet status.',
-  },
 };
 
 export default function MicroBusHero({
@@ -33,13 +25,13 @@ export default function MicroBusHero({
   const data = {
     ...defaultContent,
     ...content,
+
+    descriptions:
+      content.descriptions ?? defaultContent.descriptions,
+
     cta: {
       ...defaultContent.cta,
       ...content.cta,
-    },
-    asset: {
-      ...defaultContent.asset,
-      ...content.asset,
     },
   };
 
@@ -47,56 +39,35 @@ export default function MicroBusHero({
     <section
       className={`w-full bg-white text-[#111318] ${className}`}
     >
-      {/* Hero Content */}
-      <div className={`mb-8 text-left ${styles.header || ''}`}>
+      <div className={`text-left ${styles.header || ''}`}>
+
+        {/* Heading */}
         <h1
           className={`mb-4 text-2xl font-bold leading-normal tracking-normal text-[#111318] sm:text-3xl ${styles.title || ''}`}
         >
           {data.title}
         </h1>
 
+        {/* Description */}
         <div
-          className={`mb-8 max-w-4xl space-y-3 text-sm leading[145%] text-gray-600 sm:text-base ${styles.description || ''}`}
+          className={`mb-8 max-w-4xl space-y-3 text-sm leading-[145%] text-gray-600 sm:text-base ${styles.description || ''}`}
         >
           {data.descriptions.map((description, index) => (
-            <p key={index}>{description}</p>
+            <p key={index}>
+              {description}
+            </p>
           ))}
         </div>
 
-        {/* CTA */}
-        <div>
-          <Button
-            onClick={data.cta.onClick}
-            className={`w-full sm:w-fit rounded-xl bg-pink-600 px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-colors duration-200 hover:bg-pink-700 ${styles.button || ""}`}
-          >
-            {data.cta.text}
-          </Button>
-        </div>
-      </div>
-
-      {/* Verified Asset */}
-      <div
-        className={`flex min-h-[220px] w-full flex-col justify-start rounded-3xl border border-[#DCE3EA] bg-[#F3F4F6] p-6 sm:p-8 ${styles.asset || ''}`}
-      >
-        <div className="mb-3">
-          <span
-            className={`inline-block rounded-full border border-pink-100 bg-pink-50 px-3 py-1 text-[14px] font-bold uppercase tracking-normal text-pink-600 sm:text-sm ${styles.badge || ''}`}
-          >
-            {data.asset.badge}
-          </span>
-        </div>
-
-        <h3
-          className={`mb-2 text-base font-semibold leading-5 text-[#111318] sm:text-lg ${styles.assetTitle || ''}`}
+        {/* CTA Button */}
+        <Button
+          type="button"
+          onClick={data.cta.onClick}
+          className={`w-full rounded-xl bg-[#E62E77] px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-colors duration-200 hover:bg-[#CC0166] sm:w-fit ${styles.button || ''}`}
         >
-          {data.asset.title}
-        </h3>
+          {data.cta.text}
+        </Button>
 
-        <p
-          className={`text-sm leading-5 text-[#5C6370] ${styles.disclaimer || ''}`}
-        >
-          {data.asset.disclaimer}
-        </p>
       </div>
     </section>
   );
