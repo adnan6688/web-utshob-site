@@ -34,7 +34,7 @@ const FeatureCard = ({
         </div>
 
         {/* Card Title */}
-        <h3 className="text-lg sm:text-[18px] font-semibold text-gray-900 tracking-normal">
+        <h3 className="text-lg sm:text-[18px] font-semibold text-[#111318] tracking-normal">
           {title}
         </h3>
 
@@ -88,7 +88,7 @@ export const WhyUseUtshobSection = () => {
   ];
 
   return (
-    <section className="py-[64px]">
+    <section className="py-[30px] sm:py-[64px]">
       <div className="flex flex-col gap-y-[22px]">
         {/* Exact H2 Heading matching SEO & AEO Hand-off specs */}
         <h2 className="text-2xl sm:text-[38px] font-bold text-[#111318]  tracking-normal">

@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 export const meta = () => [
     { title: 'Delete account | Utshob.xyz' },
@@ -31,13 +31,13 @@ const DeleteAccount = () => {
                             Delete Account
                         </div>
                        
-                        <p className="text-start text-sm text-gray-600 mt-1 mb-6">
+                        <p className="text-start text-sm text-[#59606C]   mt-1 mb-6">
                             Deleting your account will automatically remove  all of your info after 30 days. You will be  able ro retrieve your account by logging back within the timeline.
                         </p>
 
                         <form onSubmit={handleSubmit} className="space-y-5">
                             <div className="flex flex-col">
-                                <label className="mb-1 text-sm font-medium text-gray-700">
+                                <label className="mb-1 text-sm font-medium text-[#5E6878]">
                                     Reason for account deletion <span className="text-red-500">*</span>
                                 </label>
                                 <select
@@ -59,8 +59,8 @@ const DeleteAccount = () => {
 
                             {reason === "other" && (
                                 <div className="flex flex-col">
-                                    <label className="mb-1 text-sm font-medium text-gray-700">
-                                        Type Your Reason <span className="text-gray-400 text-xs">(max 200 chars)</span>
+                                    <label className="mb-1 text-sm font-medium text-[#5E6878]">
+                                        Type Your Reason <span className="text-[#5E6878] text-sm">(max 200 chars)</span>
                                     </label>
                                     <textarea
                                         className="border border-gray-300 rounded-md p-2 focus:border-blue-500 focus:outline-none resize-none h-20 text-sm"
@@ -73,7 +73,7 @@ const DeleteAccount = () => {
                             )}
 
                             <div className="flex flex-col">
-                                <label className="mb-1 text-sm font-medium text-gray-700">
+                                <label className="mb-1 text-sm font-medium text-[#5E6878]">
                                     Phone Number <span className="text-red-500">*</span>
                                 </label>
                                 <input
@@ -87,8 +87,8 @@ const DeleteAccount = () => {
                             </div>
 
                             <div className="flex flex-col">
-                                <label className="mb-1 text-sm font-medium text-gray-700">
-                                    Email Address <span className="text-gray-400 text-xs">(optional)</span>
+                                <label className="mb-1 text-sm font-medium text-[#5E6878]">
+                                    Email Address <span className="text-[#5E6878] text-sm">(optional)</span>
                                 </label>
                                 <input
                                     type="email"
@@ -112,7 +112,7 @@ const DeleteAccount = () => {
                     <div className="text-center">
                         <div className="text-green-500 text-6xl mb-4">&#10003;</div>
                         <div className="text-green-600 text-2xl font-semibold mb-2">Success</div>
-                        <div className="text-gray-700 text-lg">
+                        <div className="text-[#5E6878] text-lg">
                             Your request has been submitted successfully.
                         </div>
                     </div>

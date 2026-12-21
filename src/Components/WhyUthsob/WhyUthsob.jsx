@@ -28,7 +28,7 @@ const WhyUthsob = () => {
                 <h1 className="text-[23px] sm:text-xl md:text-2xl lg:text-3xl font-semibold">
                     Why Utshob.xyz is unique
                 </h1>
-                <p className="text-[11px] sm:text-[15px] md:text-base text-gray-600 mt-1">
+                <p className="text-[14px] sm:text-[15px] md:text-base text-[#59606C]   mt-1">
                     Cost effective quality services at doorstep with utmost convenience.
                 </p>
             </div>
@@ -39,8 +39,12 @@ const WhyUthsob = () => {
                     <div className="relative w-full h-[450px] sm:h-[500px] lg:h-[530px]">
                         <img
                             src={bannar}
-                            alt="Banner"
+                            alt="Utshob event services banner"
                             className="w-full h-full object-cover rounded-xl shadow-md"
+                            width="611"
+                            height="1310"
+                            loading="lazy"
+                            decoding="async"
                         />
                     </div>
                 </div>
@@ -65,6 +69,10 @@ const WhyUthsob = () => {
                                             src={item.mobile}
                                             alt={item.text}
                                             className="w-[70px] sm:w-[80px] hover:scale-105 hover:brightness-105 transition duration-500 ease-in-out"
+                                            width="70"
+                                            height="70"
+                                            loading="lazy"
+                                            decoding="async"
                                         />
                                     </div>
 
@@ -74,11 +82,15 @@ const WhyUthsob = () => {
                                             src={item.desktop}
                                             alt={item.text}
                                             className="w-[90px] md:w-[100px] hover:scale-105 hover:brightness-105 transition duration-500 ease-in-out"
+                                            width="90"
+                                            height="90"
+                                            loading="lazy"
+                                            decoding="async"
                                         />
                                     </div>
                                 </div>
 
-                                <p className="mt-2 text-[11px] sm:text-[13px] md:text-[15px] text-center font-medium text-gray-700">
+                                <p className="mt-2 text-[14px] sm:text-[13px] md:text-[15px] text-center font-medium text-[#5E6878]">
                                     {item.text}
                                 </p>
                             </div>

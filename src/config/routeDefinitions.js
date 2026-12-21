@@ -1,0 +1,43 @@
+export const appLayout = './MainLayout/Layout.jsx';
+
+export const homeRoutes = [
+    { path: null, file: './pages/Home/Home.jsx', id: 'home' },
+    { path: 'privacy-policy', file: './pages/Home/PrivecyPolicy.jsx', id: 'privacy-policy' },
+    { path: 'refund', file: './pages/Home/Refund.jsx', id: 'refund' },
+    { path: 'terms-and-conditions', file: './pages/Home/TermsAndCondition.jsx', id: 'terms-and-conditions' },
+    { path: 'about-us', file: './pages/Home/AboutUs.jsx', id: 'about-us' },
+
+    // Category Routes
+    { path: 'event-decoration', file: './pages/Category/EventDecor.jsx', id: 'event-decor' },
+    { path: 'car-rental', file: './pages/Category/CarRental/CarRentalCategory.jsx', id: 'car_rental' },
+
+
+
+
+    // car rental
+
+    { path: 'car-rental/decoratore-car-rental', file: './pages/Category/CarRental/DecoratorCarRental/DecoratorCarRentalPage.jsx', id: 'decoratore-car-rental' },
+    { path: 'car-rental/noah-rental', file: './pages/Category/CarRental/NoahRental/NoahRentalPage.jsx', id: 'noah-rental' },
+    { path: 'car-rental/micro-bus-rental', file: './pages/Category/CarRental/MircobusRental/MicroBusPage.jsx', id: 'micro-bus' },
+
+    // event deocr
+    { path: 'event-decoration-wedding-stage', file: './pages/Category/EventDecorSubCategory/WeddingStageDecoration.jsx', id: 'wedding_stage' },
+
+
+    // photograpy
+
+    { path: 'photography-videography', file: './pages/Category/Photograpy/PhotograpyPage.jsx', id: 'photography-videography' },
+    { path: 'wedding-photography', file: './pages/Category/Photograpy/WeddingPhotography.jsx', id: 'photography' },
+
+    { path: 'wedding-shoot', file: './pages/Category/Photograpy/WeddingShoot.jsx', id: 'WeddingShoot' },
+];
+
+
+
+export const allSitemapRoutes = [
+    ...homeRoutes
+]
+    .filter(route => route.path !== null)
+    .map(route => `/${route.path}`);
+
+allSitemapRoutes.unshift('/');

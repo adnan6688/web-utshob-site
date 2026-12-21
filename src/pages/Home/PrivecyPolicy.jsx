@@ -1,17 +1,12 @@
 import React from 'react';
 
-export const meta = () => [
-    { title: 'Privacy policy | Utshob.xyz: Event Planning Platform Bangladesh' },
-    { name: 'description', content: 'Review the official Utshob.xyz Privacy Policy. Learn how we collect, use, and protect your personal information when you use our event planning and vendor booking services in Bangladesh.' },
-    { name: 'robots', content: 'index, follow' },
-    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/privacy-policy' },
-];
+
 
 const PrivecyPolicy = () => {
     return (
-        <div className='max-w-[1280px] mx-auto pt-20 px-2 sm:px-0'>
+        <div className='max-w-[1180px] mx-auto px-2 sm:px-6 lg:px-0'>
 
-            <div className="px-2  text-gray-700">
+            <div className="px-2 py-5  text-[#111318]">
                 <h1 className="text-2xl sm:text-3xl font-bold mb-4">Utshob Privacy Policy</h1>
                 <p className="mb-2">Last updated: 26 September 2025</p>
                 <p className="mb-6">

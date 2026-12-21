@@ -8,6 +8,7 @@ const QuestionAns = ({
     faqs = [],
     en_Or_bn,
     limit = 5,
+    bg = ''
 }) => {
     const [openIndex, setOpenIndex] = useState(null);
     const [showAll, setShowAll] = useState(false);
@@ -19,8 +20,8 @@ const QuestionAns = ({
     };
 
     return (
-        <div className="relative flex flex-col gap-y-3 overflow-hidden">
-            <h2 className="text-[34px] font-bold leading-[120%] tracking-normal">
+        <div className="relative flex flex-col gap-y-3 overflow-hidden" lang={en_Or_bn === 'bn' ? 'bn' : 'en'}>
+            <h2 className="text-xl  sm:text-[30px] font-bold leading-[120%] tracking-normal">
                 {title}
             </h2>
 
@@ -32,11 +33,8 @@ const QuestionAns = ({
                         return (
                             <div
                                 key={`${item.q}-${index}`}
-                                className={`relative p-4 ${
-                                    en_Or_bn === "bn"
-                                        ? "bg-[#FFFFFF] rounded-[14px]"
-                                        : "border border-[#D6E5E2] rounded-[14px]"
-                                }`}
+                                className={`relative p-4 ${isOpen && 'border border-[#F4B4CC]'} rounded-[14px] ${en_Or_bn === 'bn' ? 'bg-[#FFFFFF]' : 'border border-[#D6E5E2]'
+                                    } ${bg === 'white' ? 'bg-white' : ''}`}
                             >
                                 <button
                                     type="button"
@@ -84,11 +82,11 @@ const QuestionAns = ({
                     >
                         {showAll ? (
                             <>
-                                Show Less <FaArrowUp size={12} />
+                                {en_Or_bn === "bn" ? 'কম প্রশ্ন দেখুন' : 'Show Less'} <FaArrowUp size={12} />
                             </>
                         ) : (
                             <>
-                                Show more questions <FaArrowDown size={12} />
+                                {en_Or_bn === "bn" ? 'আরও প্রশ্ন দেখুন' : 'Show more questions'} <FaArrowDown size={12} />
                             </>
                         )}
                     </button>

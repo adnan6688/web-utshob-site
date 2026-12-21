@@ -61,7 +61,7 @@ function StepRow({ icon, title }) {
   const Icon = icon;
 
   return (
-    <div className="step-row flex items-center gap-2.5 rounded-[10px] border-2 border-[#C7CAD1] bg-white p-2.5 text-[12px] leading-4 tracking-normal font-medium text-[#111318]">
+    <div className="step-row flex items-center gap-2.5 rounded-[10px] border-2 border-[#C7CAD1] bg-white p-2.5 text-[14px] leading-4 tracking-normal font-medium text-[#111318]">
       <span className="flex size-5 shrink-0 items-center justify-center rounded-[6px] bg-[#FFF1F6] text-[#E62E77]">
         <Icon size={10} />
       </span>
@@ -86,7 +86,7 @@ function QuotationCard({ quotation, selected, onSelect }) {
     >
       <div className="mb-2 flex items-center gap-2">
         <span
-          className={`flex shrink-0 items-center justify-center rounded-full px-2.5 py-1.5 text-[10px] font-bold transition-colors duration-200 ${selected
+          className={`flex shrink-0 items-center justify-center rounded-full px-2.5 py-1.5 text-[14px] font-bold transition-colors duration-200 ${selected
             ? "bg-[#E62E77] text-white"
             : "bg-[#EDF8FF] text-[#111318]"
             }`}
@@ -94,7 +94,7 @@ function QuotationCard({ quotation, selected, onSelect }) {
           {quotation.id}
         </span>
 
-        <h4 className="text-xs font-semibold leading-[16px] tracking-normal text-[#111318]">
+        <h4 className="text-sm font-semibold leading-[16px] tracking-normal text-[#111318]">
           {quotation.title}
         </h4>
       </div>
@@ -103,7 +103,7 @@ function QuotationCard({ quotation, selected, onSelect }) {
         {quotation.details.map((detail) => (
           <li
             key={detail}
-            className="flex items-start gap-2 text-[11px] leading-4 text-[#71717A]"
+            className="flex items-start gap-2 text-[14px] leading-4 text-[#71717A]"
           >
             <span
               className={`mt-1 size-1.5 shrink-0 rounded-full transition-colors ${selected ? "bg-[#E62E77]" : "bg-[#2D58C0]"
@@ -161,7 +161,7 @@ export default function ServiceComparison() {
               </span>
 
               <div className="flex flex-col gap-y-0.5">
-                <p className="mb-1 text-[10px] font-bold uppercase  leading-[14px] tracking-[7%] text-[#367A70]">
+                <p className="mb-1 text-[14px] font-bold uppercase  leading-[14px] tracking-[7%] text-[#367A70]">
                   Compare before you choose
                 </p>
                 <h3 className="text-[17px] font-semibold leading-[22px] tracking-normal text-[#111318]">
@@ -181,7 +181,7 @@ export default function ServiceComparison() {
                   </span>
 
                   <div className="flex flex-col gap-y-0.5">
-                    <p className="text-[10px] font-bold uppercase leading-[14px] tracking-[7%] text-[#E62E77]">
+                    <p className="text-[14px] font-bold uppercase leading-[14px] tracking-[7%] text-[#E62E77]">
                       One requirement
                     </p>
                     <h3 className="text-[17px] leading-[22px] tracking-normal font-semibold text-[#111318]">
@@ -207,7 +207,7 @@ export default function ServiceComparison() {
                     title="Design / Reference (if relevant)"
                   />
 
-                  <div className="flex items-center gap-2 rounded-lg bg-[#E62E77] px-3 py-2.5 text-[11px] font-semibold text-white">
+                  <div className="flex items-center gap-2 rounded-lg bg-[#E62E77] px-3 py-2.5 text-[14px] font-semibold text-white">
                     <FaCheckCircle className="shrink-0" />
                     <span>Ready for provider matching</span>
                   </div>
@@ -242,7 +242,7 @@ export default function ServiceComparison() {
             <IoOptionsOutline size={24} />
           </span>
 
-          <p className="text-xs leading-5 tracking-normal text-white sm:text-[16px]">
+          <p className="text-sm leading-5 tracking-normal text-white sm:text-[16px]">
             Before choosing, compare the price, what is included, what is
             excluded, provider ratings, reviews and portfolio where relevant.
           </p>

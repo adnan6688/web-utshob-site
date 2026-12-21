@@ -1,17 +1,12 @@
 import React from 'react';
 
-export const meta = () => [
-    { title: 'Terms of use | Utshob.xyz: Event Planning Platform Bangladesh' },
-    { name: 'description', content: 'Read the official Terms and Conditions for using the Utshob Event Management platform. Details on service agreements, vendor responsibilities, and user rights.' },
-    { name: 'robots', content: 'index, follow' },
-    { tagName: 'link', rel: 'canonical', href: 'https://www.utshob.xyz/terms-and-conditions' },
-];
+
 
 const TermsAndCondition = () => {
     return (
-        <div className='max-w-[1280px] mx-auto' >
+        <div className='max-w-[1180px] mx-auto px-2 sm:px-6 lg:px-0' >
 
-            <div className="p-2 py-20 sm:py-20 text-gray-700">
+            <div className="p-2 py-5 text-[#111318]">
                 <h1 className="text-3xl font-bold mb-4">Utshob.xyz – Terms & Conditions</h1>
                 <p className="mb-2">Last Updated: 26 September 2025</p>
                 <p className="mb-6">
@@ -30,8 +25,8 @@ const TermsAndCondition = () => {
                 </ul>
 
                 <div>
-                    <h3 className="text-[16px] sm:text-xl font-semibold text-gray-600">2. Service Use and Booking</h3>
-                    <ul className="mt-2 text-[14px] text-gray-600 leading-relaxed list-disc list-inside space-y-1">
+                    <h3 className="text-[16px] sm:text-xl font-semibold text-[#111318]  ">2. Service Use and Booking</h3>
+                    <ul className="mt-2 text-[14px] text-[#111318]   leading[145%] list-disc list-inside space-y-1">
                         <li>Customers can browse, request, and book services through the Platform.</li>
                         <li>Partners can submit bids to provide services requested by Customers.</li>
                         <li>Bookings are subject to Partner availability and confirmation via the Platform.</li>
@@ -40,8 +35,8 @@ const TermsAndCondition = () => {
                 </div>
 
                 <div>
-                    <h3 className="text-[16px] sm:text-xl font-semibold text-gray-600">3. Bidding Model</h3>
-                    <ul className="mt-2 text-[14px] text-gray-600 leading-relaxed list-disc list-inside space-y-1">
+                    <h3 className="text-[16px] sm:text-xl font-semibold text-[#111318]  ">3. Bidding Model</h3>
+                    <ul className="mt-2 text-[14px] text-[#111318]   leading[145%] list-disc list-inside space-y-1">
                         <li>Partners submit bids for service requests posted by Customers.</li>
                         <li>The winning bid is determined based on the criteria provided by the Customer and/or Platform.</li>
                         <li>Utshob may apply a service commission to the Partner’s bid, as displayed on the Platform.</li>
@@ -191,7 +186,7 @@ const TermsAndCondition = () => {
                     <ul className="list-disc list-inside space-y-2">
                         <li>For questions, concerns, or notices:</li>
                         <li>Utsab Platform Limited (Utshob)</li>
-                        <li>Email: info@utshob.xyz</li>
+                        <li>Email: admin@utshob.xyz</li>
                         <li>Website: utshob.xyz</li>
                     </ul>
                 </section>

@@ -1,0 +1,24 @@
+
+# Utshob.xyz
+
+> Utshob.xyz is an event services marketplace in Bangladesh. Customers can submit event service requirements, receive quotations from relevant providers, compare options, and manage bookings.
+
+## Main Pages
+
+- [Homepage](https://utshob.xyz/)
+- [Event Decoration](https://utshob.xyz/event-decoration)
+- [About Utshob](https://utshob.xyz/about-us)
+- [Privacy Policy](https://utshob.xyz/privacy-policy)
+- [Cancellation and Refund Policy](https://utshob.xyz/refund)
+- [Terms and Conditions](https://utshob.xyz/terms-and-conditions)
+
+## Website Information
+
+- [XML Sitemap](https://utshob.xyz/sitemap.xml)
+- [Robots.txt](https://utshob.xyz/robots.txt)
+
+## About the Platform
+
+Utshob connects customers with event service providers. Customers can submit service requirements, receive quotations, compare providers, and select suitable services.
+
+Available service categories include event decoration, photography and videography, car rental, rides and band party, cake, and event rental and support.
