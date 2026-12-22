@@ -6,8 +6,8 @@ import Path from '../../../../Components/Shared/Path';
 import CarRentalHero from '../../../../Components/CarRental/CarRentalHero';
 import MicrobusComparison from './MicrobusComparison';
 import EventsPoweredByUtshob from '../../../../Components/CarRental/MicroBusRental/EventsPoweredByUtshob';
+import MicrobusAppCTA from './MicrobusAppCTA';
 
-import mobile from '../../../../assets/web Images/Hero image/heroimage.webp';
 
 const microbusRentalFAQs = [
     {
@@ -232,46 +232,9 @@ export default function MicroBusPage() {
 
             </div>
 
-            <div className="overflow-hidden bg-[#E62E77] mb-4">
-                <div className={`${sectionClass} flex flex-col items-center justify-between gap-6 py-8 sm:flex-row sm:py-10`}>
-
-                    {/* Content */}
-                    <div className="w-full sm:w-[65%]">
-                        <h2 className="mb-4 max-w-xl text-2xl font-bold leading-tight text-white sm:text-3xl">
-                            Not Sure Whether You Need Noah or HiAce?
-                        </h2>
-
-                        <p className="mb-7 max-w-xl text-sm leading-6 text-white/90 sm:text-base">
-                            Define your passenger and trip requirement first, then compare available options.
-                        </p>
-
-                        <button
-                            type="button"
-                            onClick={() =>
-                                window.open(
-                                    'https://play.google.com/store/apps/details?id=xyz.Utshob',
-                                    '_blank',
-                                    'noopener,noreferrer'
-                                )
-                            }
-                            className="rounded-xl w-full sm:w-auto hover:cursor-pointer bg-white px-5 py-3 text-sm font-semibold text-[#E62E77] transition hover:bg-[#FFF1F6]"
-                        >
-                            Find Microbus Options in the App
-                        </button>
-                    </div>
-
-                    {/* Mobile App Image */}
-                    <div className="flex w-full justify-center sm:w-[35%]">
-                        <img
-                            src={mobile}
-                            alt="Utshob mobile app"
-                            loading="lazy"
-                            className="h-[400px] w-auto object-contain sm:h-[300px]"
-                        />
-                    </div>
-
-                </div>
-            </div>
+          <div>
+            <MicrobusAppCTA sectionClass={sectionClass} />
+          </div>
 
             <div className={`${sectionClass} my-6 `}>
                 <EventsPoweredByUtshob></EventsPoweredByUtshob>

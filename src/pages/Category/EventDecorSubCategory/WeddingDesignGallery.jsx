@@ -32,6 +32,9 @@ const WeddingDesignGallery = ({
         );
     };
 
+
+    console.log(designs);
+
     return (
         <section className="w-full bg-white ">
             <div className="">
@@ -48,10 +51,10 @@ const WeddingDesignGallery = ({
                 </div>
 
                 {/* Gallery Grid */}
-                {designs.length > 0 ? (
+                {designs?.length > 0 ? (
                     <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
 
-                        {designs.map((design, index) => (
+                        {designs?.map((design, index) => (
                             <article
                                 key={design.id || index}
                                 className="group overflow-hidden rounded-xl border border-gray-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-gray-300 hover:shadow-lg"

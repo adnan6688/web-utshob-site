@@ -1,5 +1,4 @@
 /* eslint-disable react-refresh/only-export-components */
-import React from 'react'
 import StageHeroSection from '../../../Components/Event/WeddingStage/StageHeroSection'
 import WeddingDecoration from '../../../Components/Event/WeddingStage/WeddingDecoration';
 import EventDecorChooseDesign from '../../../Components/Event/WeddingStage/EventDecorChooseDesign';
@@ -17,7 +16,7 @@ import WeddingStageRelativeService from '../../../Components/Event/WeddingStage/
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import Path from '../../../Components/Shared/Path';
 import WeddingDesignGallery from './WeddingDesignGallery';
-import { Helmet } from 'react-helmet-async';
+
 
 const weddingStageFAQs = [
     {

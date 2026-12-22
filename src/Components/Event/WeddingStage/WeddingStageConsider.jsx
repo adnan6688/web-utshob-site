@@ -1,26 +1,42 @@
-import React from 'react';
 
-const checklistItems = [
-  'Venue & stage dimensions',
-  'Backdrop style',
-  'Flowers & materials',
-  'Lighting',
-  'Setup timing',
-  'Included & excluded items',
-  'Provider portfolio',
-  'Ratings & reviews',
+import React from "react";
+
+const defaultChecklistItems = [
+  "Venue & stage dimensions",
+  "Backdrop style",
+  "Flowers & materials",
+  "Lighting",
+  "Setup timing",
+  "Included & excluded items",
+  "Provider portfolio",
+  "Ratings & reviews",
 ];
 
-export default function WeddingStageConsider() {
+const defaultData = {
+  heading: "What to Consider Before Choosing a Wedding Stage Decorator",
+  description:
+    "Check the venue and stage dimensions, backdrop style, flowers and materials, lighting, setup timing, included and excluded items, provider portfolio, ratings and reviews.",
+  checklistItems: defaultChecklistItems,
+};
+
+export default function WeddingStageConsider({ data = {} }) {
+  const content = {
+    ...defaultData,
+    ...data,
+  };
+
+  const { heading, description, checklistItems } = content;
+
   return (
-    <section className="">
-      <div className="">
+    <section>
+      <div>
         {/* Section Heading */}
         <h2 className="text-2xl sm:text-[28px] font-bold text-[#111318] mb-2">
-          What to Consider Before Choosing a Wedding Stage Decorator
+          {heading}
         </h2>
-        <p className="text-[15px] text-[#5E6878]  mb-8 leading[145%]">
-          Check the venue and stage dimensions, backdrop style, flowers and materials, lighting, setup timing, included and excluded items, provider portfolio, ratings and reviews.
+
+        <p className="text-[15px] text-[#5E6878] mb-8 leading-[145%]">
+          {description}
         </p>
 
         {/* Checklist Grid */}
@@ -28,7 +44,7 @@ export default function WeddingStageConsider() {
           {checklistItems.map((item, index) => (
             <div
               key={index}
-              className="bg-white rounded-xl px-4 py-3 border border-gray-100  flex items-center gap-3"
+              className="bg-white rounded-xl px-4 py-3 border border-gray-100 flex items-center gap-3"
             >
               <div className="w-5 h-5 rounded-full bg-[#E62E77] text-white flex items-center justify-center flex-shrink-0">
                 <svg
@@ -38,10 +54,17 @@ export default function WeddingStageConsider() {
                   viewBox="0 0 24 24"
                   strokeWidth="3"
                 >
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M5 13l4 4L19 7"
+                  />
                 </svg>
               </div>
-              <span className="text-sm font-medium text-[#111318]">{item}</span>
+
+              <span className="text-sm font-medium text-[#111318]">
+                {item}
+              </span>
             </div>
           ))}
         </div>
