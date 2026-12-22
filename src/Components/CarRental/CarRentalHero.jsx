@@ -128,11 +128,10 @@ export default function CarRentalHero({ data = {} }) {
 
                                     button.onClick?.();
                                 }}
-                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${
-                                    button.variant === 'primary'
+                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${button.variant === 'primary'
                                         ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
                                         : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
-                                }`}
+                                    }`}
                             >
                                 {button.label}
                             </Button>
@@ -142,15 +141,17 @@ export default function CarRentalHero({ data = {} }) {
                 </div>
 
                 {/* Right Image */}
-                <div className="w-full overflow-hidden rounded-[28px] border border-[#F1DCE5] bg-[#FFF5F9] lg:w-[48%]">
-                    <img
-                        src={image}
-                        alt={imageAlt}
-                        title={imageTitle}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-[240px] w-full object-cover sm:h-[300px] lg:h-[350px]"
-                    />
+                <div className="w-full lg:w-[48%]">
+                    <div className="w-full overflow-hidden rounded-[24px] border border-[#F1DCE5] bg-[#FFF5F9]">
+                        <img
+                            src={image}
+                            alt={imageAlt}
+                            title={imageTitle}
+                            loading="lazy"
+                            decoding="async"
+                            className="block h-auto w-full object-contain"
+                        />
+                    </div>
                 </div>
 
             </div>

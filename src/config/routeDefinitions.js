@@ -36,6 +36,12 @@ export const homeRoutes = [
 
     { path: 'event-rental', file: './pages/Category/EventRental/EventRentalPage.jsx', id: 'event-rental-section' },
 
+
+    // palki
+    { path: 'palki-rides-bands', file: './pages/Category/BandParty/BandPartyPage.jsx', id: 'band-party-section' },
+
+    
+
 ];
 
 
