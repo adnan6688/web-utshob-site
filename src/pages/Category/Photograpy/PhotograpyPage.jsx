@@ -595,6 +595,7 @@ const photographyCompleteEventServices = [
         image: "/images/event/hall.webp",
         imageAlt: "Wedding and event decoration services",
         placeholderBg: "bg-[#FFF0F5]",
+        link : "event-decoration"
     },
     {
         id: 2,
@@ -604,6 +605,7 @@ const photographyCompleteEventServices = [
         image: "/images/car/car.webp",
         imageAlt: "Wedding and event car rental services",
         placeholderBg: "bg-[#F0F8FF]",
+        link : "car-rental"
     },
     {
         id: 3,
@@ -613,6 +615,7 @@ const photographyCompleteEventServices = [
         image: "/images/band/bandParty.webp",
         imageAlt: "Rides and band party services",
         placeholderBg: "bg-[#FFF0F5]",
+        link : "palki-rides-bands/"
     },
     {
         id: 4,
@@ -622,6 +625,7 @@ const photographyCompleteEventServices = [
         image: "/images/cake/cake.webp",
         imageAlt: "Customized cakes for special occasions",
         placeholderBg: "bg-[#F0F8FF]",
+        link : "cake"
     },
     {
         id: 5,
@@ -631,6 +635,7 @@ const photographyCompleteEventServices = [
         image: "/images/event/evenRental.webp",
         imageAlt: "Event rental equipment and support services",
         placeholderBg: "bg-[#FFF0F5]",
+        link : "event-rental"
     },
 ];
 
@@ -824,7 +829,8 @@ export const meta = () => {
 
 export default function PhotograpyPage() {
 
-    const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';
+    const sectionClass =
+  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
     return (
         <div id='photography-videography'>
 

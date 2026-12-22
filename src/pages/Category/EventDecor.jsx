@@ -102,7 +102,8 @@ export function meta() {
 export default function EventDecor() {
   const [selectedCategory] = useState('Event Decoration');
   const selectedData = serviceHeroData[selectedCategory];
-  const sectionClass = 'mx-auto w-full max-w-[1180px] px-4 lg:px-0';
+  const sectionClass =
+  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
 
   return (

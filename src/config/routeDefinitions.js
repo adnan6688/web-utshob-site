@@ -40,7 +40,11 @@ export const homeRoutes = [
     // palki
     { path: 'palki-rides-bands', file: './pages/Category/BandParty/BandPartyPage.jsx', id: 'band-party-section' },
 
-    
+
+
+    // cake 
+    { path: 'cake', file: './pages/Category/Cake/CakePage.jsx', id: 'cake-section' },
+
 
 ];
 
