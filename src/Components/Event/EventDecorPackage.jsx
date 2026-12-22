@@ -1,147 +1,201 @@
+
+import React from "react";
 import { FaPlus } from "react-icons/fa6";
 import Button from "../Shared/Button";
 
-const EventDecorPackage = () => {
+const defaultData = {
+    title: "Book One Service or Build Your Own Event Package",
+    subtitle: "Plan the Way You Want",
+    description:
+        "Every event has different requirements. Utshob gives you the flexibility to choose only what you need.",
+
+    cards: [
+        {
+            id: 1,
+            number: "01",
+            title: "Book a Single Service",
+            description: [
+                "Need only a wedding stage, birthday decoration, wedding car decoration or photo booth?",
+                "You can request that service separately.",
+            ],
+            examples: ["Stage", "Birthday", "Car decoration"],
+            highlighted: false,
+            exampleType: "tags",
+        },
+        {
+            id: 2,
+            number: "02",
+            title: "Combine Multiple Services",
+            description: [
+                "Need several services for the same event?",
+                "Choose multiple services and build your own package.",
+                "For example:",
+            ],
+            examples: [
+                "Wedding Stage",
+                "Gate Decoration",
+                "Walkway",
+                "Wedding Car",
+                "Photography",
+            ],
+            highlighted: true,
+            exampleType: "combination",
+        },
+        {
+            id: 3,
+            number: "03",
+            title: "Plan Multiple Programs on Different Dates",
+            description: [
+                "If your event includes several programs, you can create separate requirements for each date.",
+                "For example:",
+                "Your event does not have to fit into one fixed package.",
+            ],
+            examples: [
+                "Gaye Holud — Date 1",
+                "Wedding — Date 2",
+                "Reception — Date 3",
+            ],
+            highlighted: false,
+            exampleType: "dates",
+        },
+    ],
+
+    buttonText: "Build Your Event Request",
+    buttonUrl: "https://play.google.com/store/apps/details?id=xyz.Utshob",
+};
+
+const EventDecorPackage = ({ data = defaultData }) => {
+    const content = {
+        ...defaultData,
+        ...data,
+    };
+
     return (
-        <section className="">
-            <div className="">
+        <section className="w-full">
+            <div className="w-full">
+
                 {/* Header */}
                 <div className="mb-10">
-                    <h2 className="text-3xl  leading-[42px] font-bold text-[#111318] mb-2">
-                        Book One Service or Build Your Own Event Package
-                    </h2>
-                    <p className="text-[#E62E77] font-medium text-lg mb-3">
-                        Plan the Way You Want
-                    </p>
-                    <p className="text-[#59606C]  text-base">
-                        Every event has different requirements. Utshob gives you the flexibility to choose only what you need.
-                    </p>
+                    {content.title && (
+                        <h2 className="text-3xl leading-[42px] font-bold text-[#111318] mb-2">
+                            {content.title}
+                        </h2>
+                    )}
+
+                    {content.subtitle && (
+                        <p className="text-[#E62E77] font-medium text-lg mb-3">
+                            {content.subtitle}
+                        </p>
+                    )}
+
+                    {content.description && (
+                        <p className="text-[#59606C] text-base">
+                            {content.description}
+                        </p>
+                    )}
                 </div>
 
                 {/* Cards Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10 items-stretch">
+                <div
+                    className={
+                        content.gridClass ||
+                        "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10 items-stretch"
+                    }
+                >
+                    {content.cards?.map((card) => (
+                        <div
+                            key={card.id}
+                            className={`rounded-2xl p-6 sm:p-8 border flex flex-col justify-between min-h-full ${
+                                card.highlighted
+                                    ? "bg-[#FFF0F5] border-pink-100"
+                                    : "bg-white border-[#E2E6EB]"
+                            }`}
+                        >
+                            <div>
+                                {/* Card Header */}
+                                <div className="flex items-center gap-4 mb-6">
+                                    <span
+                                        className={`w-9 h-9 shrink-0 rounded-full flex items-center justify-center font-bold text-sm ${
+                                            card.highlighted
+                                                ? "bg-[#E62E77] text-white"
+                                                : "bg-[#FFF1F6] text-[#E62E77]"
+                                        }`}
+                                    >
+                                        {card.number}
+                                    </span>
 
-                    {/* Card 01 */}
-                    <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB]  flex flex-col justify-between sm:min-h-[360px]">
-                        <div>
-                            <div className="flex items-center gap-4 mb-6">
-                                <span className="w-9 h-9 bg-[#FFF1F6] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-sm">
-                                    01
-                                </span>
-                                <h3 className="text-xl font-bold text-[#111318]">
-                                    Book a Single Service
-                                </h3>
-                            </div>
+                                    <h3 className="text-xl font-bold text-[#111318] leading-snug">
+                                        {card.title}
+                                    </h3>
+                                </div>
 
-                            <div className="space-y-4 text-[#59606C]    text-[13px] leading-5 tracking-normal mb-6">
-                                <p>
-                                    Need only a wedding stage, birthday decoration, wedding car decoration or photo booth?
-                                </p>
-                                <p>
-                                    You can request that service separately.
-                                </p>
+                                {/* Description */}
+                                <div className="space-y-4 text-[#59606C] text-[13px] leading-5 mb-6">
+                                    {card.description?.map((paragraph, index) => (
+                                        <p key={index}>{paragraph}</p>
+                                    ))}
 
-                                {/* Gray Tag Box */}
-                                <p className="bg-[#F5F6F8] rounded-xl p-4 text-sm text-[#59606C]">
-                                    Stage · Birthday · Car decoration
-                                </p>
-                            </div>
-                        </div>
+                                    {/* Examples */}
+                                    {card.examples?.length > 0 && (
+                                        <>
+                                            {/* Tags */}
+                                            {card.exampleType === "tags" && (
+                                                <div className="bg-[#F5F6F8] rounded-xl p-4 text-sm text-[#59606C] flex flex-wrap gap-2">
+                                                    {card.examples.map((item, index) => (
+                                                        <React.Fragment key={index}>
+                                                            <span>{item}</span>
+                                                            {index !== card.examples.length - 1 && (
+                                                                <span>·</span>
+                                                            )}
+                                                        </React.Fragment>
+                                                    ))}
+                                                </div>
+                                            )}
 
+                                            {/* Combination */}
+                                            {card.exampleType === "combination" && (
+                                                <div className="bg-white rounded-xl p-3 text-sm font-semibold text-[#E62E77] leading-[145%] flex flex-wrap items-center gap-x-2 gap-y-2">
+                                                    {card.examples.map((item, index) => (
+                                                        <React.Fragment key={index}>
+                                                            <span>{item}</span>
 
-                    </div>
+                                                            {index !== card.examples.length - 1 && (
+                                                                <FaPlus className="shrink-0 text-[14px]" />
+                                                            )}
+                                                        </React.Fragment>
+                                                    ))}
+                                                </div>
+                                            )}
 
-                    {/* Card 02 (Highlighted Pink Card) */}
-                    <div className="bg-[#FFF0F5] rounded-2xl p-8 border border-pink-100 flex flex-col justify-between sm:min-h-[360px]">
-                        <div>
-                            <div className="flex items-center gap-4 mb-6">
-                                <span className="w-9 h-9 bg-[#E62E77] text-white rounded-full flex items-center justify-center font-bold text-sm">
-                                    02
-                                </span>
-                                <h3 className="text-xl font-bold text-[#111318]">
-                                    Combine Multiple Services
-                                </h3>
-                            </div>
-
-                            <div className="space-y-4 text-[#59606C]    text-[13px] leading-5 tracking-normal mb-6">
-                                <p>
-                                    Need several services for the same event?
-                                </p>
-                                <p>
-                                    Choose multiple services and build your own package.
-                                </p>
-                                <p className="">
-                                    For example:
-                                </p>
-
-                                {/* White Formula Box with Pink Text */}
-                                <p className="bg-white rounded-xl p-3 text-sm font-semibold text-[#E62E77] leading[145%] flex flex-wrap items-center gap-x-2 gap-y-2">
-                                    <span>Wedding Stage</span>
-                                    <FaPlus className="shrink-0 text-[14px]" />
-
-                                    <span>Gate Decoration</span>
-                                    <FaPlus className="shrink-0 text-[14px]" />
-
-                                    <span>Walkway</span>
-                                    <FaPlus className="shrink-0 text-[14px]" />
-
-                                    <span>Wedding Car</span>
-                                    <FaPlus className="shrink-0 text-[14px]" />
-
-                                    <span>Photography</span>
-                                </p>
-                            </div>
-                        </div>
-
-
-                    </div>
-
-                    {/* Card 03 */}
-                    <div className="bg-white rounded-2xl p-8 border border-[#E2E6EB] s flex flex-col justify-between sm:min-h-[360px]">
-                        <div>
-                            <div className="flex items-center gap-4 mb-6">
-                                <span className="w-9 h-9 bg-[#FFF0F5] text-[#E62E77] rounded-full flex items-center justify-center font-bold text-sm">
-                                    03
-                                </span>
-                                <h3 className="text-xl font-bold text-[#111318] leading-snug">
-                                    Plan Multiple Programs on Different Dates
-                                </h3>
-                            </div>
-
-                            <div className="space-y-4 text-[#59606C]    text-[13px] leading-5 tracking-normal mb-6">
-                                <p>
-                                    If your event includes several programs, you can create separate requirements for each date.
-                                </p>
-                                <p className="text-sm text-[#59606C]">
-                                    For example:
-                                </p>
-                                <p>
-                                    Your event does not have to fit into one fixed package.
-                                </p>
-                                {/* Dates Box */}
-                                <div className="bg-[#F5F6F8] rounded-xl p-4 text-[14px] text-[#59606C]   space-y-1">
-                                    <p>Gaye Holud — Date 1</p>
-                                    <p>Wedding — Date 2</p>
-                                    <p>Reception — Date 3</p>
+                                            {/* Dates */}
+                                            {card.exampleType === "dates" && (
+                                                <div className="bg-[#F5F6F8] rounded-xl p-4 text-[14px] text-[#59606C] space-y-1">
+                                                    {card.examples.map((item, index) => (
+                                                        <p key={index}>{item}</p>
+                                                    ))}
+                                                </div>
+                                            )}
+                                        </>
+                                    )}
                                 </div>
                             </div>
                         </div>
-
-
-                    </div>
-
+                    ))}
                 </div>
 
                 {/* Action Button */}
-                <div>
-                    <Button
-                        className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg w-full sm:w-fit hover:cursor-pointer transition-colors shadow-sm"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Build Your Event Request
-                    </Button>
-                </div>
+                {content.buttonText && (
+                    <div>
+                        <Button
+                            className="bg-[#E62E77] hover:bg-[#d02b5e] text-white font-medium py-3.5 px-6 rounded-lg w-full sm:w-fit hover:cursor-pointer transition-colors shadow-sm"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href={content.buttonUrl}
+                        >
+                            {content.buttonText}
+                        </Button>
+                    </div>
+                )}
             </div>
         </section>
     );

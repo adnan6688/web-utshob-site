@@ -31,7 +31,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/cake/cake.webp",
             imageAlt: "Event and birthday cakes",
             placeholderBg: "bg-[#FFF0F5]",
-            link: ""
+            link: "/cake"
         },
         {
             id: 4,
@@ -40,7 +40,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/band/bandParty.webp",
             imageAlt: "Rides and band party services",
             placeholderBg: "bg-[#F0F8FF]",
-            link: ""
+            link: "palki-rides-bands/"
         },
         {
             id: 5,
@@ -49,7 +49,7 @@ const EventDecorCompleteEvent = ({
             image: "/images/event/evenRental.webp",
             imageAlt: "Event rental and support services",
             placeholderBg: "bg-[#FFF0F5]",
-            link: ""
+            link: "event-rental"
         },
         {
             id: 6,

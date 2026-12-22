@@ -11,7 +11,7 @@ export const CATEGORY_ROUTE = (categoryKey) => {
     'photography-videography': '/photography-videography',
     'car-rental': '/car-rental',
     'rides-band-party': '/palki-rides-bands/',
-    'cake': '/',
+    'cake': '/cake',
     'event-rental-support': '/event-rental',
   };
 
