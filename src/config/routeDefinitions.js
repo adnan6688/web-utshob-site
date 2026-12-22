@@ -22,8 +22,8 @@ export const homeRoutes = [
 
     // event deocr
     { path: 'event-decoration-wedding-stage', file: './pages/Category/EventDecorSubCategory/WeddingStageDecoration.jsx', id: 'wedding_stage' },
-
-
+    { path: 'event-decoration/event-decor-holud-stage', file: './pages/Category/EventDecorSubCategory/HoludStagePage.jsx', id: 'Holud_stage' },
+    
     // photograpy
 
     { path: 'photography-videography', file: './pages/Category/Photograpy/PhotograpyPage.jsx', id: 'photography-videography' },

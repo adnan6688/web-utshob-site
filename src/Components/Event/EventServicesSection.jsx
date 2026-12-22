@@ -22,7 +22,7 @@ const servicesData = [
     description: 'Explore colourful, traditional, floral, rooftop, home-based and customized setups for gaye holud.',
     image: "/images/event/holud.webp",
     imageAlt: 'Holud stage decoration',
-    link: ""
+    link: "/event-decoration/event-decor-holud-stage"
   },
   {
     id: 3,
