@@ -71,7 +71,7 @@ const RelatedWeddingServices = ({
 
                 {/* Section Heading */}
                 <div className="mb-5">
-                    <h2 className="text-xl font-bold leading-tight text-[#171717] sm:text-3xl">
+                    <h2 className="text-xl font-bold leading-normal text-[#171717] sm:text-3xl">
                         {title}
                     </h2>
 

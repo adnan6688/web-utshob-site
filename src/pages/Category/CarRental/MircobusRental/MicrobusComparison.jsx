@@ -46,7 +46,7 @@ export default function MicrobusComparison({
                 {/* Heading */}
                 <div className={`mb-5 ${styles.header || ''}`}>
                     <h2
-                        className={`mb-3 text-xl font-bold leading-tight text-[#202536] sm:text-2xl lg:text-3xl ${styles.title || ''}`}
+                        className={`mb-3 text-xl font-bold leading-normal text-[#202536] sm:text-2xl lg:text-3xl ${styles.title || ''}`}
                     >
                         {data.title}
                     </h2>

@@ -101,11 +101,7 @@ const EventDecorCompleteEvent = ({
 
     const initialDisplayCount = 5;
 
-    // const [showAll, setShowAll] = useState(false);
 
-    // const displayedServices = showAll
-    //     ? services
-    //     : services.slice(0, initialDisplayCount);
 
     return (
         <section className="w-full">

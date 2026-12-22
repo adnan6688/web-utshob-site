@@ -23,13 +23,19 @@ export const homeRoutes = [
     // event deocr
     { path: 'event-decoration-wedding-stage', file: './pages/Category/EventDecorSubCategory/WeddingStageDecoration.jsx', id: 'wedding_stage' },
     { path: 'event-decoration/event-decor-holud-stage', file: './pages/Category/EventDecorSubCategory/HoludStagePage.jsx', id: 'Holud_stage' },
-    
+
     // photograpy
 
     { path: 'photography-videography', file: './pages/Category/Photograpy/PhotograpyPage.jsx', id: 'photography-videography' },
     { path: 'wedding-photography', file: './pages/Category/Photograpy/WeddingPhotography.jsx', id: 'photography' },
 
     { path: 'wedding-shoot', file: './pages/Category/Photograpy/WeddingShoot.jsx', id: 'WeddingShoot' },
+
+
+    //event rental
+
+    { path: 'event-rental', file: './pages/Category/EventRental/EventRentalPage.jsx', id: 'event-rental-section' },
+
 ];
 
 

@@ -31,7 +31,7 @@ const MicrobusAppCTA = ({ data = {}, sectionClass = "" }) => {
       >
         {/* Content */}
         <div className="w-full sm:w-[65%]">
-          <h2 className="mb-4 max-w-xl text-2xl font-bold leading-tight text-white sm:text-3xl">
+          <h2 className="mb-4 max-w-xl text-2xl font-bold leading-normal text-white sm:text-3xl">
             {content.title}
           </h2>
 
