@@ -39,7 +39,7 @@ export const meta = () => {
         "Find holud stage decoration in Dhaka. Choose a design or upload your own, compare provider bids, ratings, reviews and portfolios on Utshob.";
 
     const canonical =
-        "https://www.utshob.xyz/event-decoration/holud-stage-decoration/";
+        "https://www.utshob.xyz/event-decoration/event-decor-holud-stage";
 
     return [
         { title },
