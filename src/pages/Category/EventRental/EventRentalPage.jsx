@@ -300,7 +300,7 @@ export default function EventRentalPage() {
                 <div className={`${sectionClass}  py-4 sm:py-8`}>
 
                     <QuestionAns
-                        title="ইভেন্ট রেন্টাল ও সাপোর্ট সার্ভিস - প্রশ্নোত্তর"
+                        title="ইভেন্ট রেন্টাল ও সাপোর্ট সার্ভিস নিয়ে বিভিন্ন প্রশ্ন ও উত্তর"
                         faqs={decoratorBanglaFaqs}
                         en_Or_bn="bn"
                         limit={5}
