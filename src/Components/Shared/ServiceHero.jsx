@@ -68,7 +68,7 @@ const ServiceHero = ({
 
                         {/* Title */}
                         {title && (
-                            <h1 className="mb-3 text-2xl font-bold leading-tight tracking-normal text-[#17191F] sm:text-3xl sm:leading-[1.3] lg:text-[38px]">
+                            <h1 className="mb-3 text-2xl font-bold leading-normal tracking-normal text-[#17191F] sm:text-3xl sm:leading-[1.3] lg:text-[38px]">
                                 {title}
                             </h1>
                         )}

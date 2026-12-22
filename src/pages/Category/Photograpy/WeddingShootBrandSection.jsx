@@ -17,7 +17,7 @@ const WeddingShootBrandSection = () => {
                         UTSHOB.XYZ
                     </span>
 
-                    <h2 className="mb-2 text-[23px] font-bold leading-tight tracking-[-0.5px] text-[#171B24] sm:text-[27px]">
+                    <h2 className="mb-2 text-[23px] font-bold leading-normal tracking-[-0.5px] text-[#171B24] sm:text-[27px]">
                         Bangladesh’s Event App
                     </h2>
 

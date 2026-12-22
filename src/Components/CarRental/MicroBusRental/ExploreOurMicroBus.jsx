@@ -90,7 +90,7 @@ export default function ExploreOurMicroBus({
               {/* Left Content */}
               <div className="flex flex-col items-start">
 
-                <h2 className={`mb-3 text-2xl font-bold leading-tight tracking-normal ${card.text || 'text-[#202536]'} sm:text-3xl`}>
+                <h2 className={`mb-3 text-2xl font-bold leading-normal tracking-normal ${card.text || 'text-[#202536]'} sm:text-3xl`}>
                   {card.title}
                 </h2>
 

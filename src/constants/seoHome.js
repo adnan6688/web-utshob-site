@@ -12,7 +12,7 @@ export const CATEGORY_ROUTE = (categoryKey) => {
     'car-rental': '/car-rental',
     'rides-band-party': '/',
     'cake': '/',
-    'event-rental-support': '/',
+    'event-rental-support': '/event-rental',
   };
 
   return routes[categoryKey] || '/';

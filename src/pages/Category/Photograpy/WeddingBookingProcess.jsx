@@ -75,7 +75,7 @@ const WeddingBookingProcess = () => {
                             </span>
 
                             {/* Title */}
-                            <h3 className="text-[14px] font-bold leading-tight text-[#222222] sm:text-[13px]">
+                            <h3 className="text-[14px] font-bold leading-normal text-[#222222] sm:text-[13px]">
                                 {step.title}
                             </h3>
 
