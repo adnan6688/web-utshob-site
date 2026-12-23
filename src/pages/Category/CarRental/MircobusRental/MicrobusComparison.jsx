@@ -102,8 +102,8 @@ export default function MicrobusComparison({
                             style={{
                                 "--item-delay": `${index * 100}ms`,
                             }}
-                            className={`mc-item  flex min-h-[48px] items-center rounded-[14px] ${data.itembg || "bg-white"
-                                } px-4 py-3 text-xs font-semibold text-[#202536] sm:min-h-[52px] sm:text-base ${styles.item || ""
+                            className={`mc-item  flex min-h-[48px] items-center rounded-[12px] ${data.itembg || "bg-white"
+                                } px-4 py-4 text-xs font-semibold text-[#202536] sm:min-h-[52px] sm:text-base ${styles.item || ""
                                 }`}
                         >
                             <span className="mc-bullet mr-2 text-2xl font-bold leading-none text-[#E62E77]">

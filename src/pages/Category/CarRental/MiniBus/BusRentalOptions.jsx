@@ -29,6 +29,9 @@ const defaultContent = {
         },
     ],
 
+
+    defaultColumnLargeDevice: "3",
+
     note: {
         title: "Seat-Capacity Requirements",
         description:
@@ -90,7 +93,9 @@ export default function BusRentalOptions({
                 )}
 
                 {/* Cards Grid */}
-                <div className="bus-options-grid grid grid-cols-1 gap-3 lg:grid-cols-3">
+                <div
+                    className={`bus-options-grid grid grid-cols-1 gap-3 lg:grid-cols-${data.defaultColumnLargeDevice}`}
+                >
 
                     {data.cards?.map((card, index) => (
                         <article
@@ -139,7 +144,7 @@ export default function BusRentalOptions({
                 </div>
 
                 {/* Bottom Information */}
-                {data.note && (
+                {(data.note?.title || data.note?.description) && (
                     <div className={`bus-options-note mt-5 ${styles.note || ""}`}>
 
                         {data.note.title && (

@@ -11,10 +11,10 @@ export default function CarRentalExploreOptions() {
     { name: 'Decorated Wedding Car', icon: Sparkles, bg: 'bg-[#FFF1F6]', link: "decoratore-car-rental" },
     { name: 'Noah', icon: Car, bg: 'bg-[#EDF8FF]', link: "noah-rental" },
     { name: 'HiAce', icon: Car, bg: 'bg-[#EDF8FF]', link: "micro-bus-rental" },
-    { name: 'Minibus', icon: Bus, bg: 'bg-[#EDF8FF]', link: "" },
+    { name: 'Minibus', icon: Bus, bg: 'bg-[#EDF8FF]', link: "/car-rental/minibus-rental" },
     { name: 'Coaster', icon: Bus, bg: 'bg-[#FFF1F6]', link: "" },
-    { name: 'Bus', icon: Bus, bg: 'bg-[#FFF1F6]', link: "" },
-    { name: 'Luxury Car', icon: Car, bg: 'bg-[#FFF1F6]', link: "" },
+    { name: 'Bus', icon: Bus, bg: 'bg-[#FFF1F6]', link: "/car-rental/minibus-rental" },
+    { name: 'Luxury Car', icon: Car, bg: 'bg-[#FFF1F6]', link: "/car-rental/luxury/" },
   ];
   const [activeCategory, setActiveCategory] = useState(null);
   const { serviceCarOptionsRef } = AuthHooks();

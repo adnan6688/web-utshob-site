@@ -20,6 +20,7 @@ export const homeRoutes = [
     { path: 'car-rental/noah-rental', file: './pages/Category/CarRental/NoahRental/NoahRentalPage.jsx', id: 'noah-rental' },
     { path: 'car-rental/micro-bus-rental', file: './pages/Category/CarRental/MircobusRental/MicroBusPage.jsx', id: 'micro-bus' },
     { path: 'car-rental/minibus-rental', file: './pages/Category/CarRental/MiniBus/MiniBusPage.jsx', id: 'minibus_rental' },
+    { path: 'car-rental/luxury/', file: './pages/Category/CarRental/LuxuryCar/LuxuryCarPage.jsx', id: 'luxury-rental-section' },
 
 
 
@@ -38,6 +39,7 @@ export const homeRoutes = [
     //event rental
 
     { path: 'event-rental', file: './pages/Category/EventRental/EventRentalPage.jsx', id: 'event-rental-section' },
+
 
 
     // palki

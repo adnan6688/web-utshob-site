@@ -9,8 +9,7 @@ const DEFAULT_DATA = {
     title: 'Car Rental in Bangladesh',
 
     description: [
-        "Find car rental services in Dhaka and across Bangladesh based on the trip or event you actually need.",
-        "Define the vehicle, passenger, route and timing.",
+        "Find car rental services in Dhaka and across Bangladesh based on the trip or event you actually need. Define the vehicle, passenger, route and timing.",
         "Receive partner quotations.",
         "Compare actual proposed vehicles before choosing.",
     ],
@@ -132,11 +131,10 @@ export default function CarRentalHero({ data = {} }) {
 
                                     button.onClick?.();
                                 }}
-                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${
-                                    button.variant === 'primary'
+                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${button.variant === 'primary'
                                         ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
                                         : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
-                                }`}
+                                    }`}
                             >
                                 {button.label}
                             </Button>

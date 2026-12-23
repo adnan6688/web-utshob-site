@@ -107,7 +107,7 @@ const defaultRentalServices = [
             "Request BMW, Mercedes-Benz, Prado or a flexible Luxury Car requirement.",
         exploreItems: [],
         links: [
-            { label: "Explore Luxury Car Rental", href: "#explore" },
+            { label: "Explore Luxury Car Rental", href: "/car-rental/luxury/" },
         ],
         icon: "car",
         headerColor: "bg-[#EAF7FF]",
