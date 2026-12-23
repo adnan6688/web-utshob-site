@@ -1,7 +1,8 @@
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { FaArrowRight } from "react-icons/fa6";
 import Button from "../Shared/Button";
+import "./../../style/EventDecorationHowWork.css";
 
 const defaultSteps = [
   {
@@ -101,6 +102,29 @@ export default function EventDecorationHowWork({
     ? flowItems
     : defaultFlowItems;
 
+  const sectionRef = useRef(null);
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.12 }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   const gridColumns = {
     1: "grid-cols-1",
     2: "grid-cols-1 md:grid-cols-2",
@@ -108,16 +132,19 @@ export default function EventDecorationHowWork({
     4: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4",
   };
 
-
-
   return (
-    <section className={`w-full ${className}`}>
+    <section
+      ref={sectionRef}
+      className={`event-how-section w-full ${
+        visible ? "event-how-visible" : ""
+      } ${className}`}
+    >
       <div className="w-full">
 
         {/* Header */}
-        <div className="mb-6 sm:mb-10">
+        <div className="event-how-header mb-6 sm:mb-10">
           {title && (
-            <h2 className="mb-2 text-2xl font-bold text-[#111318] sm:text-3xl md:text-3xl">
+            <h2 className="mb-2 text-2xl font-bold text-[#111318] sm:text-3xl">
               {title}
             </h2>
           )}
@@ -127,10 +154,18 @@ export default function EventDecorationHowWork({
             <p className="flex flex-wrap items-center gap-x-2 gap-y-2 text-sm font-medium text-[#E62E77] sm:text-base">
               {workFlow.map((item, index) => (
                 <React.Fragment key={index}>
-                  <span>{item}</span>
+                  <span
+                    className="event-how-flow-item"
+                    style={{ "--flow-index": index }}
+                  >
+                    {item}
+                  </span>
 
                   {index < workFlow.length - 1 && (
-                    <FaArrowRight className="shrink-0 text-sm" />
+                    <FaArrowRight
+                      className="event-how-flow-arrow shrink-0 text-sm"
+                      style={{ "--flow-index": index }}
+                    />
                   )}
                 </React.Fragment>
               ))}
@@ -140,21 +175,22 @@ export default function EventDecorationHowWork({
 
         {/* Steps Grid */}
         <div
-          className={`mb-8 grid gap-4 sm:gap-5 lg:mb-12 lg:gap-6 ${gridColumns[columns] || gridColumns[3]
-            }`}
+          className={`mb-8 grid gap-4 sm:gap-5 lg:mb-12 lg:gap-6 ${
+            gridColumns[columns] || gridColumns[3]
+          }`}
         >
           {workSteps.map((step, index) => (
             <div
               key={step.id || index}
-              className={`flex flex-col justify-between rounded-2xl border border-[#E2E6EB] bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:shadow-md sm:p-6 lg:p-8 ${cardClassName}`}
+              style={{ "--step-index": index }}
+              className={`event-how-card flex flex-col justify-between rounded-2xl border border-[#E2E6EB] bg-white p-5 sm:p-6 lg:p-8 ${cardClassName}`}
             >
               <div>
-
                 {/* Badge & Title */}
                 <div className="mb-4 flex items-start gap-3 sm:gap-4">
                   {step.number && (
                     <span
-                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E62E77] text-sm font-bold text-white ${badgeClassName}`}
+                      className={`event-how-number flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E62E77] text-sm font-bold text-white ${badgeClassName}`}
                     >
                       {step.number}
                     </span>
@@ -186,7 +222,6 @@ export default function EventDecorationHowWork({
                     ))}
                   </div>
                 )}
-
               </div>
             </div>
           ))}
@@ -194,7 +229,7 @@ export default function EventDecorationHowWork({
 
         {/* Action Button */}
         {showButton && buttonText && (
-          <div>
+          <div className="event-how-button">
             <Button
               target="_blank"
               rel="noopener noreferrer"
@@ -204,7 +239,6 @@ export default function EventDecorationHowWork({
             </Button>
           </div>
         )}
-
       </div>
     </section>
   );

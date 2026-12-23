@@ -1,5 +1,6 @@
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
+import "./../../../style/PalkiServicesSection.css";
 
 const DEFAULT_SERVICES = [
     {
@@ -59,60 +60,98 @@ export default function PalkiServicesSection({ data = {} }) {
         services = DEFAULT_SERVICES,
     } = data;
 
+    const sectionRef = useRef(null);
+    const [isVisible, setIsVisible] = useState(false);
+
+    useEffect(() => {
+        const section = sectionRef.current;
+
+        if (!section) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                    observer.disconnect();
+                }
+            },
+            {
+                threshold: 0.12,
+            }
+        );
+
+        observer.observe(section);
+
+        return () => observer.disconnect();
+    }, []);
+
     return (
-        <section className="">
-            <div className="">
+        <section
+            ref={sectionRef}
+            className={`palki-services-section ${
+                isVisible ? "palki-section-visible" : ""
+            }`}
+        >
+            <div className="palki-services-container">
 
                 {/* Section Heading */}
-                <div className="mb-7">
-                    <h2 className="text-[25px] font-bold leading-tight text-[#202431] sm:text-[30px] lg:text-[35px]">
+                <div className="palki-section-heading">
+
+                    <h2 className="palki-section-title">
                         {title}
                     </h2>
 
-                    <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#68717E] sm:text-base">
+                    <p className="palki-section-subtitle">
                         {subtitle}
                     </p>
                 </div>
 
                 {/* Service Cards */}
-                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-
+                <div className="palki-services-grid">
                     {services.map((service, index) => (
                         <article
                             key={`${service.title}-${index}`}
-                            className="group min-w-0 overflow-hidden rounded-[17px] border border-[#E9EBEF] bg-white p-2 transition-all duration-500 ease-out hover:-translate-y-1 hover:border-[#F0B7CE] "
+                            className={`palki-service-card ${
+                                index % 2 === 0
+                                    ? "palki-card-left"
+                                    : "palki-card-right"
+                            }`}
+                            style={{
+                                "--card-index": index,
+                            }}
                         >
                             {/* Image */}
-                            <div className="relative aspect-[16/9] w-full overflow-hidden rounded-[12px] bg-[#F3F4F6]">
+                            <div className="palki-card-image-wrap">
+                                <div className="palki-card-image">
+                                    <img
+                                        src={service.image}
+                                        alt={service.alt}
+                                        loading={index < 3 ? "eager" : "lazy"}
+                                        decoding="async"
+                                    />
+                                </div>
 
-                                <img
-                                    src={service.image}
-                                    alt={service.alt}
-                                    loading={index < 3 ? "eager" : "lazy"}
-                                    decoding="async"
-                                    className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.06]"
-                                />
-
+          
                             </div>
 
                             {/* Content */}
-                            <div className="px-1.5 pb-2 pt-4">
+                            <div className="palki-card-content">
 
-                                <h3 className="text-base font-bold text-[#202431] transition-colors duration-300 group-hover:text-[#E62E77]">
+                                <h3 className="palki-card-title">
                                     {service.title}
                                 </h3>
 
-                                <p className="mt-3 text-[13px] leading-[1.6] text-[#737B86]">
+                                <p className="palki-card-description">
                                     {service.description}
                                 </p>
 
-                                {/* Subtle Hover Indicator */}
-                                <div className="mt-3 h-[2px] w-0 rounded-full bg-[#E62E77] transition-all duration-500 ease-out group-hover:w-12" />
+                                <div className="palki-card-bottom">
+                                    <span className="palki-card-indicator" />
+                                </div>
 
                             </div>
                         </article>
                     ))}
-
                 </div>
             </div>
         </section>

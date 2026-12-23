@@ -1,0 +1,141 @@
+
+/* ======================================
+   HOW IT WORKS - 3D STAGGER ANIMATION
+====================================== */
+
+.event-how-section {
+  perspective: 1200px;
+}
+
+/* Header */
+
+.event-how-header {
+  opacity: 0;
+  transform: translateY(25px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.event-how-visible .event-how-header {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Flow Animation */
+
+.event-how-flow-item,
+.event-how-flow-arrow {
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-15px);
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+  transition-delay: calc(300ms + var(--flow-index) * 120ms);
+}
+
+.event-how-visible .event-how-flow-item,
+.event-how-visible .event-how-flow-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Step Cards */
+
+.event-how-card {
+  opacity: 0;
+  transform:
+    perspective(1000px)
+    translateY(45px)
+    rotateX(8deg)
+    scale(0.96);
+
+  transform-origin: center bottom;
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+
+  transition-delay: calc(250ms + var(--step-index) * 110ms);
+
+  will-change: transform, opacity;
+}
+
+/* Reveal Cards */
+
+.event-how-visible .event-how-card {
+  opacity: 1;
+  transform:
+    perspective(1000px)
+    translateY(0)
+    rotateX(0)
+    scale(1);
+}
+
+/* Number Animation */
+
+.event-how-number {
+  opacity: 0;
+  transform: scale(0.5) rotate(-25deg);
+
+  transition:
+    opacity 0.5s ease,
+    transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  transition-delay: calc(450ms + var(--step-index) * 110ms);
+}
+
+.event-how-visible .event-how-number {
+  opacity: 1;
+  transform: scale(1) rotate(0);
+}
+
+/* Card Hover */
+
+.event-how-card:hover {
+  transform:
+    perspective(1000px)
+    translateY(-7px)
+    rotateX(0)
+    scale(1.01);
+
+  border-color: rgba(230, 46, 119, 0.45);
+
+  box-shadow:
+    0 15px 35px rgba(230, 46, 119, 0.09),
+    0 3px 10px rgba(0, 0, 0, 0.03);
+}
+
+/* Button */
+
+.event-how-button {
+  opacity: 0;
+  transform: translateY(15px);
+
+  transition:
+    opacity 0.6s ease 1s,
+    transform 0.6s ease 1s;
+}
+
+.event-how-visible .event-how-button {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .event-how-header,
+  .event-how-flow-item,
+  .event-how-flow-arrow,
+  .event-how-card,
+  .event-how-number,
+  .event-how-button {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

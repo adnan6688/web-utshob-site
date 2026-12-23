@@ -1,7 +1,7 @@
-
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { MdCheck } from "react-icons/md";
 import Button from "../Shared/Button";
+
 
 const defaultData = {
     title: "Compare Before You Choose",
@@ -51,12 +51,47 @@ const EventCompare = ({ data = defaultData }) => {
         ...data,
     };
 
+    const sectionRef = useRef(null);
+    const [isVisible, setIsVisible] = useState(false);
+
+    useEffect(() => {
+        const section = sectionRef.current;
+
+        if (!section) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                    observer.disconnect();
+                }
+            },
+            {
+                threshold: 0.15,
+                rootMargin: "0px 0px -40px 0px",
+            }
+        );
+
+        observer.observe(section);
+
+        return () => observer.disconnect();
+    }, []);
+
     return (
-        <section className="w-full">
+        <section
+            ref={sectionRef}
+            className={`event-compare-section w-full ${
+                isVisible ? "event-compare-visible" : ""
+            }`}
+        >
             <div className="w-full">
 
                 {/* Header */}
-                <div className="mb-5">
+                <div
+                    className={`compare-header-reveal mb-5 ${
+                        isVisible ? "compare-header-visible" : ""
+                    }`}
+                >
                     {content.title && (
                         <h2 className="text-3xl font-bold text-[#111318] mb-2">
                             {content.title}
@@ -76,7 +111,7 @@ const EventCompare = ({ data = defaultData }) => {
                     )}
                 </div>
 
-                {/* Compare Items Grid */}
+                {/* Compare Items */}
                 <div
                     className={
                         content.gridClass ||
@@ -86,16 +121,21 @@ const EventCompare = ({ data = defaultData }) => {
                     {content.compareItems?.map((item, index) => (
                         <div
                             key={item.id ?? index}
-                            className={`${
-                                item.cardClass || "bg-[#F8F9FA]"
-                            } rounded-2xl p-6 border border-[#E2E6EB] flex items-start gap-4`}
+                            style={{
+                                "--card-delay": `${index * 130}ms`,
+                            }}
+                            className={`
+                                compare-card-reveal
+                                ${isVisible ? "compare-card-visible" : ""}
+                                ${item.cardClass || "bg-[#F8F9FA]"}
+                                rounded-2xl p-6 border border-[#E2E6EB]
+                                flex items-start gap-4
+                            `}
                         >
-                            {/* Check Icon */}
-                            <div className="shrink-0 w-9 h-9 bg-[#E62E77] text-white rounded-full flex items-center justify-center mt-1">
+                            <div className="compare-icon-reveal shrink-0 w-9 h-9 bg-[#E62E77] text-white rounded-full flex items-center justify-center mt-1">
                                 <MdCheck size={20} />
                             </div>
 
-                            {/* Content */}
                             <div>
                                 {item.title && (
                                     <h3 className="text-[16px] font-bold leading-[23px] text-[#111318] mb-2">
@@ -113,9 +153,13 @@ const EventCompare = ({ data = defaultData }) => {
                     ))}
                 </div>
 
-                {/* Action Button */}
+                {/* Button */}
                 {content.buttonText && (
-                    <div>
+                    <div
+                        className={`compare-button-reveal ${
+                            isVisible ? "compare-button-visible" : ""
+                        }`}
+                    >
                         <Button
                             target="_blank"
                             rel="noopener noreferrer"

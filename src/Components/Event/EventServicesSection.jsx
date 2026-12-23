@@ -1,5 +1,4 @@
-
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import EventDecorServiceCard from './EventDecorServiceCard';
 import AuthHooks from '../Shared/Hook/AuthHooks';
 
@@ -115,10 +114,36 @@ const defaultData = {
 const EventServicesSection = ({ data = defaultData }) => {
     const { Event_Decoration_ServicesRef } = AuthHooks();
 
+    const gridRef = useRef(null);
+    const [isVisible, setIsVisible] = useState(false);
+
     const content = {
         ...defaultData,
         ...data,
     };
+
+    useEffect(() => {
+        const grid = gridRef.current;
+
+        if (!grid) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                    observer.disconnect();
+                }
+            },
+            {
+                threshold: 0.08,
+                rootMargin: '0px 0px -40px 0px',
+            }
+        );
+
+        observer.observe(grid);
+
+        return () => observer.disconnect();
+    }, []);
 
     return (
         <section
@@ -140,22 +165,34 @@ const EventServicesSection = ({ data = defaultData }) => {
                     )}
                 </div>
 
-                {/* Services Grid */}
-                <div className={content.gridClass}>
-                    {content.services.map((service) => (
-                        <EventDecorServiceCard
+                {/* Animated Services Grid */}
+                <div
+                    ref={gridRef}
+                    className={`${content.gridClass} event-decor-grid ${
+                        isVisible ? 'event-decor-grid-visible' : ''
+                    }`}
+                >
+                    {content.services.map((service, index) => (
+                        <div
                             key={service.id}
-                            title={service.title}
-                            description={service.description}
-                            bgType={service.bgType}
-                            image={service.image}
-                            imageAlt={service.imageAlt}
-                            linkText={
-                                service.linkText ||
-                                `View ${service.title}`
-                            }
-                            link={service.link}
-                        />
+                            className="event-decor-card-reveal"
+                            style={{
+                                '--card-index': index,
+                            }}
+                        >
+                            <EventDecorServiceCard
+                                title={service.title}
+                                description={service.description}
+                                bgType={service.bgType}
+                                image={service.image}
+                                imageAlt={service.imageAlt}
+                                linkText={
+                                    service.linkText ||
+                                    `View ${service.title}`
+                                }
+                                link={service.link}
+                            />
+                        </div>
                     ))}
                 </div>
 

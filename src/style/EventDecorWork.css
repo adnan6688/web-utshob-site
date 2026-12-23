@@ -1,0 +1,102 @@
+
+/* =====================================
+   EVENT WORK - PREMIUM REVEAL ANIMATION
+===================================== */
+
+.event-work-card {
+  position: relative;
+  opacity: 0;
+  transform: translateY(55px) scale(0.94);
+  filter: blur(8px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.8s ease,
+    box-shadow 0.4s ease;
+
+  transition-delay: calc(var(--card-index) * 100ms);
+  will-change: transform, opacity;
+}
+
+/* Reveal */
+.event-work-section.is-visible .event-work-card {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+/* Image Wrapper */
+.event-work-image-wrap {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Image Animation */
+.event-work-image {
+  display: block;
+  transform: scale(1.12);
+  transition:
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.6s ease;
+}
+
+/* Image reveal */
+.event-work-section.is-visible .event-work-image {
+  transform: scale(1);
+}
+
+/* Hover Card */
+.event-work-card:hover {
+  transform: translateY(-8px) scale(1.015);
+  box-shadow: 0 18px 40px rgba(230, 46, 119, 0.13);
+  z-index: 2;
+}
+
+/* Hover Image */
+.event-work-card:hover .event-work-image {
+  transform: scale(1.09);
+  filter: saturate(1.12);
+}
+
+/* Header Animation */
+.event-work-header {
+  opacity: 0;
+  transform: translateY(25px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.event-work-section.is-visible .event-work-header {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Button Animation */
+.event-work-button {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.7s ease 0.7s,
+    transform 0.7s ease 0.7s;
+}
+
+.event-work-section.is-visible .event-work-button {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .event-work-card,
+  .event-work-image,
+  .event-work-header,
+  .event-work-button {
+    opacity: 1;
+    filter: none;
+    transform: none;
+    transition: none;
+  }
+}

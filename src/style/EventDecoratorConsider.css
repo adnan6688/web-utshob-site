@@ -1,0 +1,175 @@
+
+/* ==========================================
+   EVENT DECORATOR CONSIDER
+   LINE DRAW + CHECKLIST REVEAL
+========================================== */
+
+/* Header Reveal */
+
+.consider-header {
+    opacity: 0;
+    transform: translateY(-25px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.consider-visible .consider-header {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Label Reveal */
+
+.consider-label {
+    opacity: 0;
+    transform: translateX(-15px);
+
+    transition:
+        opacity 0.6s ease 0.2s,
+        transform 0.6s ease 0.2s;
+}
+
+.consider-visible .consider-label {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Category Cards */
+
+.consider-card {
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.75s ease,
+        transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+
+    transition-delay: calc(250ms + var(--category-index) * 180ms);
+}
+
+/* Card Reveal */
+
+.consider-visible .consider-card {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Card Hover */
+
+.consider-card:hover {
+    transform: translateY(-6px);
+
+    border-color: rgba(230, 46, 119, 0.35);
+
+    box-shadow: 0 14px 35px rgba(230, 46, 119, 0.08);
+}
+
+/* Category Title */
+
+.consider-category-title {
+    opacity: 0;
+    transform: translateX(-12px);
+
+    transition:
+        opacity 0.5s ease 0.65s,
+        transform 0.5s ease 0.65s;
+}
+
+.consider-visible .consider-category-title {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Animated Accent Line */
+
+.consider-accent-line {
+    transform: scaleX(0);
+    transform-origin: left center;
+
+    transition:
+        transform 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+
+    transition-delay: calc(650ms + var(--category-index) * 180ms);
+}
+
+.consider-visible .consider-accent-line {
+    transform: scaleX(1);
+}
+
+/* Checklist Item */
+
+.consider-list-item {
+    opacity: 0;
+    transform: translateX(-15px);
+
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+
+    transition-delay: calc(
+        650ms +
+        var(--category-index) * 180ms +
+        var(--item-index) * 100ms
+    );
+}
+
+.consider-visible .consider-list-item {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Checkmark Pop */
+
+.consider-check {
+    transform: scale(0) rotate(-90deg);
+
+    transition:
+        transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    transition-delay: calc(
+        750ms +
+        var(--category-index) * 180ms +
+        var(--item-index) * 100ms
+    );
+}
+
+.consider-visible .consider-check {
+    transform: scale(1) rotate(0);
+}
+
+/* Footer Reveal */
+
+.consider-footer {
+    opacity: 0;
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.7s ease 1.5s,
+        transform 0.7s ease 1.5s;
+}
+
+.consider-visible .consider-footer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .consider-header,
+    .consider-label,
+    .consider-card,
+    .consider-category-title,
+    .consider-accent-line,
+    .consider-list-item,
+    .consider-check,
+    .consider-footer {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

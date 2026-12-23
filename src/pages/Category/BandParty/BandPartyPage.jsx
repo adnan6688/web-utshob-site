@@ -311,26 +311,32 @@ const defaultServices = [
     {
         id: 1,
         title: "Event Decoration",
+        link: "/event-decoration"
     },
     {
         id: 2,
         title: "Photography & Videography",
+        link: "/photography-videography"
     },
     {
         id: 3,
         title: "Car Rental",
+        link: "/car-rental"
     },
     {
         id: 4,
-        title: "Sound & Lighting",
+        title: "Rides and Band Party",
+        link: "/palki-rides-bands/"
     },
     {
         id: 5,
         title: "Decorator / Event Rental",
+        link: "/event-rental"
     },
     {
         id: 6,
         title: "Cake",
+        link: "/cake"
     },
 ];
 
@@ -489,7 +495,7 @@ const decoratorCTAData = {
 
 export default function BandPartyPage() {
     const sectionClass =
-  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+        'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
 
     return (

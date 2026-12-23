@@ -76,30 +76,7 @@ export default function CarRentalExploreOptions() {
 
       {/* Info Cards Row */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-        {/* Card 1: Representative on the Website */}
-        <div className="bg-[#FFF1F6] rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
-          <div>
-            <div className="flex items-start gap-3 mb-4">
-              <div className="bg-pink-600 text-white rounded-full p-2 flex items-center justify-center shrink-0 mt-0.5">
-                <ImageIcon className="w-4 h-4" />
-              </div>
-              <div>
-                <h3 className="text-[14px] font-bold tracking-normalr text-pink-600 uppercase block">
-                  WEBSITE IMAGE RULE
-                </h3>
-                <h3 className="text-base font-bold text-[#111318] leading-normal">
-                  Representative on the Website
-                </h3>
-              </div>
-            </div>
-            <p className="text-sm sm:text-sm text-[#5E6878] leading[145%] mb-6">
-              A category image must not be presented as "this exact car is available" unless it is the actual vehicle proposed for that requirement.
-            </p>
-          </div>
-          <p className="text-sm font-bold text-[#111318]">
-            Shows vehicle type · Does not promise exact availability
-          </p>
-        </div>
+      
 
         {/* Card 2: Review the Actual Proposed Vehicle */}
         <div className="bg-[#EDF8FF] rounded-2xl p-6 sm:p-7 flex flex-col justify-between">

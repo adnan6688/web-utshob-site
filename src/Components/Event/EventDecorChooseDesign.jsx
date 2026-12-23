@@ -1,6 +1,10 @@
-import React from 'react';
+
+import React, { useEffect, useRef, useState } from 'react';
 
 const EventDecorChooseDesign = () => {
+  const sectionRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+
   const steps = [
     {
       number: '01',
@@ -27,44 +31,76 @@ const EventDecorChooseDesign = () => {
     },
   ];
 
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section className="">
-      <div className="">
+    <section ref={sectionRef}>
+      <div>
+
         {/* Title Header */}
         <div className="mb-5">
-          <h2 className="text-3xl  leading-[42px] tracking-normal font-bold text-[#111318] mb-2">
+          <h2 className="text-3xl leading-[42px] tracking-normal font-bold text-[#111318] mb-2">
             Choose a Design or Bring Your Own Idea
           </h2>
-          <p className="text-[#59606C]   text-[16px] mb-6 leading-6">
+
+          <p className="text-[#59606C] text-[16px] mb-6 leading-6">
             Utshob makes event decoration requests more specific before providers submit their quotations.
           </p>
-          <p className="text-[#59606C]   text-[16px] leading-6">
+
+          <p className="text-[#59606C] text-[16px] leading-6">
             You can start in two ways:
           </p>
         </div>
 
-        {/* Cards Container */}
+        {/* Animated Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
           {steps.map((step, index) => (
             <div
               key={index}
-              className="bg-white rounded-[14px] p-8  border border-[#E2E6EB] flex flex-col items-start sm:min-h-[320px]"
+              className={`design-flip-card ${
+                isVisible ? 'design-flip-card-active' : ''
+              }`}
+              style={{
+                '--flip-delay': `${index * 220}ms`,
+              }}
             >
-              {/* Header with badge number and title */}
-              <div className="flex items-center gap-4 mb-6">
-                <span className="flex-shrink-0 w-10 h-10 bg-[#E62E77] text-white rounded-full flex items-center justify-center font-bold text-sm">
-                  {step.number}
-                </span>
-                <h3 className="text-[17px] font-semibold text-[#111318] leading-6">
-                  {step.title}
-                </h3>
-              </div>
+              <div className="bg-white rounded-[14px] p-8 border border-[#E2E6EB] flex flex-col items-start sm:min-h-[320px]">
 
-              {/* Description texts */}
-              <div className="space-y-4 text-[#59606C]   text-[13px] leading-5">
-                {step.description.map((paragraph, idx) => (
-                  <p key={idx}>{paragraph}</p>
-                ))}
+                {/* Number Badge */}
+                <div className="flex items-center gap-4 mb-6">
+                  <span className="design-number-badge flex-shrink-0 w-10 h-10 bg-[#E62E77] text-white rounded-full flex items-center justify-center font-bold text-sm">
+                    {step.number}
+                  </span>
+
+                  <h3 className="text-[17px] font-semibold text-[#111318] leading-6">
+                    {step.title}
+                  </h3>
+                </div>
+
+                {/* Description */}
+                <div className="space-y-4 text-[#59606C] text-[13px] leading-5">
+                  {step.description.map((paragraph, idx) => (
+                    <p key={idx}>{paragraph}</p>
+                  ))}
+                </div>
+
               </div>
             </div>
           ))}
@@ -81,6 +117,7 @@ const EventDecorChooseDesign = () => {
             Explore Designs in the Utshob App
           </a>
         </div>
+
       </div>
     </section>
   );

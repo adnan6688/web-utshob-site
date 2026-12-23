@@ -1,5 +1,7 @@
-import React from 'react';
+
+import React, { useEffect, useRef, useState } from "react";
 import { MdCheck } from "react-icons/md";
+import "./../../style/EventDecoratorConsider.css";
 
 const EventDecoratorConsider = ({
     title = "What to Consider Before Choosing an Event Decorator",
@@ -10,7 +12,7 @@ const EventDecoratorConsider = ({
         {
             id: 1,
             categoryTitle: "Style & quality",
-            bgColor: "bg-[#F8F9FA]", // Light gray background
+            bgColor: "bg-[#F8F9FA]",
             items: [
                 "Previous work and portfolio",
                 "Proposed decoration style",
@@ -21,7 +23,7 @@ const EventDecoratorConsider = ({
         {
             id: 2,
             categoryTitle: "Scope & setup",
-            bgColor: "bg-[#FFF0F5]", // Light pink highlight background
+            bgColor: "bg-[#FFF0F5]",
             items: [
                 "What is included in the quotation",
                 "What is excluded",
@@ -31,7 +33,7 @@ const EventDecoratorConsider = ({
         {
             id: 3,
             categoryTitle: "Trust & timing",
-            bgColor: "bg-[#F8F9FA]", // Light gray background
+            bgColor: "bg-[#F8F9FA]",
             items: [
                 "Customer ratings and reviews",
                 "Setup and installation responsibility",
@@ -40,47 +42,85 @@ const EventDecoratorConsider = ({
         },
     ],
 }) => {
+    const sectionRef = useRef(null);
+    const [visible, setVisible] = useState(false);
+
+    useEffect(() => {
+        const section = sectionRef.current;
+        if (!section) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setVisible(true);
+                    observer.disconnect();
+                }
+            },
+            { threshold: 0.15 }
+        );
+
+        observer.observe(section);
+
+        return () => observer.disconnect();
+    }, []);
+
     return (
-        <section className="">
-            <div className="">
-                {/* Header Section */}
-                <div className="mb-8">
-                    <h2 className="text-2xl sm:text-3xl  leading-[42px] font-bold text-[#111318] mb-3">
+        <section
+            ref={sectionRef}
+            className={`consider-section ${
+                visible ? "consider-visible" : ""
+            }`}
+        >
+            <div>
+                {/* Header */}
+                <div className="consider-header mb-8">
+                    <h2 className="text-2xl sm:text-3xl leading-[42px] font-bold text-[#111318] mb-3">
                         {title}
                     </h2>
-                    <p className="text-[#59606C] text-[16px]  text-base mb-6">
+
+                    <p className="text-[#59606C] text-base mb-6">
                         {subtitle}
                     </p>
-
                 </div>
-                <p className="text-[#59606C] text-[16px] mb-3">
+
+                {/* Label */}
+                <p className="consider-label text-[#59606C] text-base mb-3">
                     {label}
                 </p>
-                {/* Dynamic Cards Grid */}
+
+                {/* Category Cards */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 items-stretch">
-                    {categories.map((cat) => (
+                    {categories.map((cat, index) => (
                         <div
-                            key={cat.id}
-                            className={`${cat.bgColor} rounded-2xl p-6 sm:p-8 border border-[#E2E6EB]  flex flex-col justify-start`}
+                            key={cat.id || index}
+                            style={{
+                                "--category-index": index,
+                            }}
+                            className={`consider-card ${cat.bgColor} rounded-2xl p-6 sm:p-8 border border-[#E2E6EB] flex flex-col justify-start`}
                         >
-                            {/* Category Title with Top Border/Line accent */}
+                            {/* Category Title */}
                             <div className="mb-6">
-                                <span className="text-[#E62E77] font-bold text-sm tracking-normal block mb-1">
+                                <span className="consider-category-title text-[#E62E77] font-bold text-sm tracking-normal block mb-1">
                                     {cat.categoryTitle}
                                 </span>
-                                <div className="w-10 h-[3px] bg-[#E62E77] rounded-full"></div>
+
+                                <div className="consider-accent-line w-10 h-[3px] bg-[#E62E77] rounded-full" />
                             </div>
 
-                            {/* List of Considerations */}
+                            {/* Checklist */}
                             <ul className="space-y-4">
                                 {cat.items.map((item, idx) => (
-                                    <li key={idx} className="flex items-start gap-3">
-                                        {/* Pink Checkmark Icon */}
-                                        <span className="flex-shrink-0 w-6 h-6 bg-[#E62E77] text-white rounded-full flex items-center justify-center mt-0.5">
-                                           <MdCheck></MdCheck>
+                                    <li
+                                        key={idx}
+                                        style={{
+                                            "--item-index": idx,
+                                        }}
+                                        className="consider-list-item flex items-start gap-3"
+                                    >
+                                        <span className="consider-check flex-shrink-0 w-6 h-6 bg-[#E62E77] text-white rounded-full flex items-center justify-center mt-0.5">
+                                            <MdCheck />
                                         </span>
 
-                                        {/* Text */}
                                         <span className="text-[#111318] font-medium text-sm leading-5">
                                             {item}
                                         </span>
@@ -91,9 +131,9 @@ const EventDecoratorConsider = ({
                     ))}
                 </div>
 
-                {/* Footer Note */}
+                {/* Footer */}
                 {footerNote && (
-                    <p className="text-[#59606C] text-sm sm:text-sm">
+                    <p className="consider-footer text-[#59606C] text-sm">
                         {footerNote}
                     </p>
                 )}

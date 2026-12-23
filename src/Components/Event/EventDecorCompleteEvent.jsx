@@ -1,6 +1,7 @@
 
-import React from 'react';
+import React, { useEffect, useRef, useState } from "react";
 import { FaArrowRight } from "react-icons/fa6";
+import "./../../style/EventDecorCompleteEvent.css";
 
 const EventDecorCompleteEvent = ({
     title = "Complete Your Event in One App",
@@ -98,40 +99,61 @@ const EventDecorCompleteEvent = ({
         },
     ],
 }) => {
-
     const initialDisplayCount = 5;
 
+    const sectionRef = useRef(null);
+    const [isVisible, setIsVisible] = useState(false);
 
+    useEffect(() => {
+        const section = sectionRef.current;
+        if (!section) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                    observer.disconnect();
+                }
+            },
+            { threshold: 0.12 }
+        );
+
+        observer.observe(section);
+
+        return () => observer.disconnect();
+    }, []);
 
     return (
-        <section className="w-full">
-
+        <section
+            ref={sectionRef}
+            className={`complete-event-section ${isVisible ? "is-visible" : ""}`}
+        >
             {/* Section Header */}
-            <h2 className="text-xl  sm:text-3xl font-bold text-[#111318] mb-6">
-                {title}
-            </h2>
+            <div className="complete-event-header">
+                <div className="complete-event-heading-wrap">
+                    <span className="complete-event-eyebrow">
+                        EVERYTHING FOR YOUR EVENT
+                    </span>
+
+                    <h2 className="complete-event-title">
+                        {title}
+                    </h2>
+                </div>
+
+                <span className="complete-event-header-line" />
+            </div>
 
             {/* Services Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 mb-10">
-
-                {services.slice(0, 5).map((service) => (
-                    <div
+            <div className="complete-event-grid">
+                {services.slice(0, 5).map((service, index) => (
+                    <article
                         key={service.id}
-                        className="
-                bg-white rounded-2xl p-4
-                border border-[#E2E6EB]
-                flex flex-col justify-between
-                transition-all duration-500 ease-in-out
-                hover:-translate-y-1
-                hover:shadow-[0_8px_25px_rgba(0,0,0,0.08)]
-                animate-[serviceSlideUp_0.5s_ease-out_both]
-            "
+                        className="complete-event-card"
+                        style={{ "--card-index": index }}
                     >
-                        <div>
-                            {/* Service Image */}
-                            {/* Service Image */}
+                        <div className="complete-event-image-wrap">
                             <div
-                                className={`w-full aspect-[2/1] ${service.placeholderBg} rounded-xl mb-4 overflow-hidden`}
+                                className={`complete-event-image ${service.placeholderBg}`}
                             >
                                 <img
                                     src={service.image}
@@ -140,47 +162,46 @@ const EventDecorCompleteEvent = ({
                                     height="600"
                                     loading="lazy"
                                     decoding="async"
-                                    className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                                     onError={(e) => {
-                                        e.currentTarget.style.display = 'none';
+                                        e.currentTarget.style.display = "none";
                                     }}
                                 />
                             </div>
 
-                            {/* Card Title */}
-                            <h3 className="text-[14px] font-semibold text-[#111318] mb-2 leading-5">
+
+                        </div>
+
+                        <div className="complete-event-content">
+                            <h3 className="complete-event-card-title">
                                 {service.title}
                             </h3>
 
-                            {/* Card Description */}
-                            <p className="text-[#59606C] text-[13px] leading-[17px] mb-3">
+                            <p className="complete-event-description">
                                 {service.description}
                             </p>
+
+                            {service.link && (
+                                <div className="complete-event-link-wrap">
+                                    <a
+                                        href={service.link}
+                                        aria-label={`Explore ${service.title}`}
+                                        className="complete-event-link"
+                                    >
+                                        <span>Explore</span>
+
+                                        <span className="complete-event-arrow">
+                                            <FaArrowRight />
+                                        </span>
+                                    </a>
+                                </div>
+                            )}
                         </div>
-
-                        {/* Explore Link */}
-                        {service.link && (
-                            <div className="pt-2">
-                                <a
-                                    href={service.link}
-                                    aria-label={`Explore ${service.title}`}
-                                    className="inline-flex items-center gap-1.5 text-[#E62E77] font-semibold text-sm group transition-colors duration-300 hover:text-[#CC0166]"
-                                >
-                                    Explore
-                                    <FaArrowRight className="text-[14px] transition-transform duration-300 group-hover:translate-x-1" />
-                                </a>
-                            </div>
-                        )}
-                    </div>
+                    </article>
                 ))}
-
             </div>
 
             {/* Show More / Less Button */}
-            {services.length > initialDisplayCount && (
-                ""
-            )}
-
+            {services.length > initialDisplayCount && ""}
         </section>
     );
 };

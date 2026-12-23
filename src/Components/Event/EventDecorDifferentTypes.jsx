@@ -1,5 +1,4 @@
-
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 
 const defaultData = {
     title: 'Decoration for Different Types of Events',
@@ -50,14 +49,38 @@ const defaultData = {
 };
 
 const EventDecorDifferentTypes = ({ data = defaultData }) => {
+    const sectionRef = useRef(null);
+    const [isVisible, setIsVisible] = useState(false);
 
     const content = {
         ...defaultData,
         ...data,
     };
 
+    useEffect(() => {
+        const section = sectionRef.current;
+
+        if (!section) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                    observer.disconnect();
+                }
+            },
+            {
+                threshold: 0.15,
+            }
+        );
+
+        observer.observe(section);
+
+        return () => observer.disconnect();
+    }, []);
+
     return (
-        <section className="w-full">
+        <section ref={sectionRef} className="w-full">
 
             <div className="w-full">
 
@@ -68,14 +91,23 @@ const EventDecorDifferentTypes = ({ data = defaultData }) => {
                     </h2>
                 )}
 
-                {/* Cards Grid */}
+                {/* Animated Cards Grid */}
                 <div className={content.gridClass || 'grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4'}>
 
                     {content.eventTypes.map((event, index) => (
 
                         <div
                             key={event.id ?? index}
-                            className={`${event.bgColor || 'bg-[#FFF0F5]'} flex flex-row items-start gap-x-3 rounded-2xl p-3 shadow-sm sm:min-h-[420px] sm:flex-col sm:gap-x-0 sm:p-5`}
+                            className={`event-type-slide-card ${
+                                index % 2 === 0
+                                    ? 'event-type-from-left'
+                                    : 'event-type-from-right'
+                            } ${isVisible ? 'event-type-visible' : ''} ${
+                                event.bgColor || 'bg-[#FFF0F5]'
+                            } flex flex-row items-start gap-x-3 rounded-2xl p-3 shadow-sm sm:min-h-[420px] sm:flex-col sm:gap-x-0 sm:p-5`}
+                            style={{
+                                '--event-delay': `${index * 160}ms`,
+                            }}
                         >
 
                             {/* Image */}
@@ -98,12 +130,10 @@ const EventDecorDifferentTypes = ({ data = defaultData }) => {
                             {/* Content */}
                             <div className="min-w-0 flex-1 sm:w-full">
 
-                                {/* Title */}
                                 <h3 className="mb-2 text-[15px] font-bold leading-[23px] text-[#111318] sm:mb-3 sm:text-[16px]">
                                     {event.title}
                                 </h3>
 
-                                {/* Description */}
                                 <div className="space-y-2 text-[13px] leading-[1.5] text-[#59606C] sm:space-y-3 sm:text-sm">
 
                                     {(event.paragraphs || []).map((paragraph, pIdx) => (

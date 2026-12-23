@@ -1,107 +1,99 @@
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from "react";
+import "./../../style/EventDecorRealExperience.css";
 
 // Default Data
 const DEFAULT_EXPERIENCE_DATA = {
-    title: 'Built on Real Event Experience',
-
+    title: "Built on Real Event Experience",
     subtitle:
-        'Built from real event-service experience and a growing network of service providers.',
-
+        "Built from real event-service experience and a growing network of service providers.",
     duration: 2000,
-
     stats: [
         {
             end: 800,
-            suffix: '+',
-            title: 'Programs',
+            suffix: "+",
+            title: "Programs",
             description:
-                'Experience across weddings, birthdays and other events.',
+                "Experience across weddings, birthdays and other events.",
         },
         {
             end: 1500,
-            suffix: '+',
-            title: 'Services Delivered',
+            suffix: "+",
+            title: "Services Delivered",
             description:
-                'Event services delivered across multiple categories.',
+                "Event services delivered across multiple categories.",
         },
         {
             end: 2000,
-            suffix: '+',
-            title: 'Verified Service Providers',
+            suffix: "+",
+            title: "Verified Service Providers",
             description:
-                'A growing network of verified event service providers.',
+                "A growing network of verified event service providers.",
         },
     ],
 };
 
-// Custom Hook for Number Counting Animation
-const useCounter = (end, duration = 2000) => {
+// Counter Hook
+const useCounter = (end, duration = 2000, active = false) => {
     const [count, setCount] = useState(0);
-    const [isVisible, setIsVisible] = useState(false);
-    const ref = useRef(null);
 
     useEffect(() => {
-        const element = ref.current;
+        if (!active) return;
 
-        if (!element) return;
+        let animationFrame;
+        let startTime = null;
 
-        const observer = new IntersectionObserver(
-            ([entry]) => {
-                if (entry.isIntersecting) {
-                    setIsVisible(true);
-                    observer.unobserve(entry.target);
-                }
-            },
-            { threshold: 0.3 }
-        );
+        const animate = (timestamp) => {
+            if (!startTime) startTime = timestamp;
 
-        observer.observe(element);
+            const progress = Math.min(
+                (timestamp - startTime) / duration,
+                1
+            );
 
-        return () => observer.disconnect();
-    }, []);
+            // Smooth ease-out
+            const easedProgress = 1 - Math.pow(1 - progress, 4);
 
-    useEffect(() => {
-        if (!isVisible) return;
+            setCount(Math.floor(easedProgress * end));
 
-        let start = 0;
-
-        const increment = end / (duration / 16);
-
-        const timer = setInterval(() => {
-            start += increment;
-
-            if (start >= end) {
-                setCount(end);
-                clearInterval(timer);
+            if (progress < 1) {
+                animationFrame = requestAnimationFrame(animate);
             } else {
-                setCount(Math.floor(start));
+                setCount(end);
             }
-        }, 16);
+        };
 
-        return () => clearInterval(timer);
-    }, [isVisible, end, duration]);
+        animationFrame = requestAnimationFrame(animate);
 
-    return { count, ref };
+        return () => cancelAnimationFrame(animationFrame);
+    }, [active, end, duration]);
+
+    return count;
 };
 
 // Statistics Item
 const StatItem = ({
     end,
-    suffix = '+',
+    suffix = "+",
     title,
     description,
     duration,
+    index,
+    active,
 }) => {
-    const { count, ref } = useCounter(end, duration);
+    const count = useCounter(end, duration, active);
 
     return (
-        <div ref={ref} className="flex flex-row gap-x-3  bg-[#F5F6F8] sm:bg-white p-3 sm:p-0 sm:flex-col items-start gap-y-2">
-
+        <div
+            style={{ "--stat-index": index }}
+            className="experience-stat flex flex-row gap-x-3 bg-[#F5F6F8] sm:bg-white p-3 sm:p-0 sm:flex-col items-start gap-y-2"
+        >
             {/* Animated Number */}
-            <h3 className="mb-2 text-xl sm:text-2xl font-bold tracking-normal text-[#E62E77]">
-                {count.toLocaleString()}{suffix}
-            </h3>
+            <div className="experience-number-wrap">
+                <h3 className="mb-2 text-xl sm:text-2xl font-bold tracking-normal text-[#E62E77]">
+                    {count.toLocaleString()}{suffix}
+                </h3>
+            </div>
 
             <div>
                 {/* Title */}
@@ -111,10 +103,15 @@ const StatItem = ({
 
                 {/* Description */}
                 {description && (
-                    <p className="text-[14px]  text-[#5E6878]">
+                    <p className="text-[14px] text-[#5E6878]">
                         {description}
                     </p>
                 )}
+            </div>
+
+            {/* Animated Progress Line */}
+            <div className="experience-progress">
+                <span />
             </div>
         </div>
     );
@@ -123,8 +120,11 @@ const StatItem = ({
 // Main Component
 const EventDecorRealExperience = ({
     data = {},
-    className = '',
+    className = "",
 }) => {
+    const sectionRef = useRef(null);
+    const [isVisible, setIsVisible] = useState(false);
+
     const {
         title = DEFAULT_EXPERIENCE_DATA.title,
         subtitle = DEFAULT_EXPERIENCE_DATA.subtitle,
@@ -132,20 +132,44 @@ const EventDecorRealExperience = ({
         stats = DEFAULT_EXPERIENCE_DATA.stats,
     } = data;
 
+    useEffect(() => {
+        const section = sectionRef.current;
+        if (!section) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setIsVisible(true);
+                    observer.disconnect();
+                }
+            },
+            { threshold: 0.2 }
+        );
+
+        observer.observe(section);
+
+        return () => observer.disconnect();
+    }, []);
+
     return (
-        <section className={`w-full ${className}`}>
+        <section
+            ref={sectionRef}
+            className={`experience-section w-full ${
+                isVisible ? "experience-visible" : ""
+            } ${className}`}
+        >
             <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
 
                 {/* Left Side */}
-                <div className="lg:col-span-5">
+                <div className="experience-intro lg:col-span-5">
                     {title && (
-                        <h2 className="mb-4 text-xl sm:text-2xl md:text-3xl font-bold leading-normal text-[#111318]">
+                        <h2 className="experience-title mb-4 text-xl sm:text-2xl md:text-3xl font-bold leading-normal text-[#111318]">
                             {title}
                         </h2>
                     )}
 
                     {subtitle && (
-                        <p className="text-[15px] leading-[23px] text-[#5E6878]">
+                        <p className="experience-subtitle text-[15px] leading-[23px] text-[#5E6878]">
                             {subtitle}
                         </p>
                     )}
@@ -155,12 +179,14 @@ const EventDecorRealExperience = ({
                 <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 lg:col-span-7">
                     {stats.map((stat, index) => (
                         <StatItem
-                            key={index}
+                            key={stat.title || index}
                             end={stat.end}
                             suffix={stat.suffix}
                             title={stat.title}
                             description={stat.description}
                             duration={duration}
+                            index={index}
+                            active={isVisible}
                         />
                     ))}
                 </div>

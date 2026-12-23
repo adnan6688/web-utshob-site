@@ -1,6 +1,7 @@
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Button from "../Shared/Button";
+import "./../../style/EventDecorWork.css";
 
 const defaultProjects = [
   {
@@ -62,6 +63,28 @@ export default function EventDecorWork({
     ? projects
     : defaultProjects;
 
+  const sectionRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.12 }
+    );
+
+    observer.observe(section);
+
+    return () => observer.disconnect();
+  }, []);
+
   const gridColumns = {
     1: "grid-cols-1",
     2: "grid-cols-2",
@@ -69,13 +92,15 @@ export default function EventDecorWork({
     4: "grid-cols-2 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-4",
   };
 
-
   return (
-    <section className={`w-full ${className}`}>
+    <section
+      ref={sectionRef}
+      className={`event-work-section w-full ${isVisible ? "is-visible" : ""} ${className}`}
+    >
       <div className="w-full">
 
         {/* Header */}
-        <div className="mb-7 sm:mb-10">
+        <div className="event-work-header mb-7 sm:mb-10">
           {title && (
             <h2 className="mb-2 text-2xl font-bold leading-normal text-[#111318] sm:text-3xl">
               {title}
@@ -97,47 +122,51 @@ export default function EventDecorWork({
 
         {/* Portfolio Grid */}
         <div
-          className={`mb-8 grid gap-3 sm:gap-5 lg:gap-6 ${gridColumns[columns] || gridColumns[4]
-            }`}
+          className={`mb-8 grid gap-3 sm:gap-5 lg:gap-6 ${
+            gridColumns[columns] || gridColumns[4]
+          }`}
         >
           {portfolioProjects.map((project, index) => (
             <div
               key={project.id || index}
-              className={`overflow-hidden rounded-2xl ${project.bgColor || "bg-[#FFF0F5]"
-                } shadow-[0_2px_10px_rgba(0,0,0,0.02)] transition-all duration-500 ease-in-out hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(0,0,0,0.10)]`}
+              style={{
+                "--card-index": index,
+              }}
+              className={`event-work-card overflow-hidden rounded-2xl ${
+                project.bgColor || "bg-[#FFF0F5]"
+              } shadow-[0_2px_10px_rgba(0,0,0,0.02)]`}
             >
               {project.image && (
-                <img
-                  src={project.image}
-                  alt={project.alt || project.title || "Portfolio image"}
-                  loading="lazy"
-                  decoding="async"
-                  width={project.width || 600}
-                  height={project.height || 450}
-                  className={`w-full ${project.aspectRatio || imageAspectRatio
-                    } object-cover transition-transform duration-500 hover:scale-105`}
-                />
+                <div className="event-work-image-wrap">
+                  <img
+                    src={project.image}
+                    alt={project.alt || project.title || "Portfolio image"}
+                    loading="lazy"
+                    decoding="async"
+                    width={project.width || 600}
+                    height={project.height || 450}
+                    className={`event-work-image w-full ${
+                      project.aspectRatio || imageAspectRatio
+                    } object-cover`}
+                  />
+                </div>
               )}
-
-
             </div>
           ))}
         </div>
 
         {/* Action Button */}
         {showButton && buttonText && (
-          <div>
+          <div className="event-work-button">
             <Button
               target="_blank"
               rel="noopener noreferrer"
-
               className="w-full rounded-lg border-2 border-[#E62E77] px-6 py-3 text-sm font-semibold text-[#E62E77] transition-colors duration-300 hover:bg-[#FFF0F5] sm:w-fit"
             >
               {buttonText}
             </Button>
           </div>
         )}
-
       </div>
     </section>
   );

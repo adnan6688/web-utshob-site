@@ -1,0 +1,146 @@
+.utshob-rental-stats {
+    width: 100%;
+}
+
+/* Heading */
+
+.rental-stats-heading {
+    opacity: 0;
+    transform: translateY(18px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.stats-visible .rental-stats-heading {
+    opacity: 1;
+    transform: translateY(0);
+
+    margin-bottom: 12px;
+}
+
+/* Stat Card */
+
+.rental-stat-card {
+    position: relative;
+    display: flex;
+    min-height: 110px;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+
+    padding: 20px;
+
+    border: 1px solid #F0E5EA;
+    border-radius: 12px;
+    background: #ffffff;
+
+    opacity: 0;
+    transform: scale(0.92);
+
+    transition:
+        opacity 0.6s ease,
+        transform 0.6s cubic-bezier(.2, .8, .2, 1),
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+
+    transition-delay: calc(var(--stat-index) * 150ms);
+}
+
+.stats-visible .rental-stat-card {
+    opacity: 1;
+    border-color: #EFB4CB;
+    transform: scale(1);
+}
+
+
+
+/* Number */
+
+.rental-stat-number {
+    color: #E62E77;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Label */
+
+.rental-stat-label {
+    margin-top: 7px;
+    color: #202534;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+
+.stats-visible .rental-stat-line {
+    width: 100%;
+}
+
+/* Bottom Note */
+
+.rental-stats-note {
+    margin-top: 16px;
+    color: #747984;
+    font-size: 13px;
+    line-height: 1.8;
+
+    opacity: 0;
+    transform: translateY(10px);
+
+    transition:
+        opacity 0.6s ease 0.5s,
+        transform 0.6s ease 0.5s;
+}
+
+.stats-visible .rental-stats-note {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile */
+
+@media (max-width: 639px) {
+    .rental-stat-card {
+        min-height: 95px;
+        padding: 16px;
+    }
+
+    .rental-stat-number {
+        font-size: 26px;
+    }
+
+    .rental-stat-label {
+        font-size: 12px;
+    }
+
+    .rental-stats-note {
+        font-size: 12px;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .utshob-rental-stats *,
+    .utshob-rental-stats *::before,
+    .utshob-rental-stats *::after {
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+    }
+
+    .rental-stats-heading,
+    .rental-stat-card,
+    .rental-stats-note {
+        opacity: 1;
+        transform: none;
+    }
+
+    .rental-stat-line {
+        width: 100%;
+    }
+}

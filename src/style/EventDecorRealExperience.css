@@ -1,0 +1,157 @@
+
+/* =========================================
+   REAL EXPERIENCE - NUMBER REVEAL
+========================================= */
+
+.experience-section {
+    overflow: hidden;
+}
+
+/* Left Intro */
+
+.experience-intro {
+    opacity: 0;
+    transform: translateX(-35px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.experience-visible .experience-intro {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Title */
+
+.experience-title {
+    opacity: 0;
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.7s ease 0.2s,
+        transform 0.7s ease 0.2s;
+}
+
+.experience-visible .experience-title {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Subtitle */
+
+.experience-subtitle {
+    opacity: 0;
+    transform: translateY(15px);
+
+    transition:
+        opacity 0.7s ease 0.4s,
+        transform 0.7s ease 0.4s;
+}
+
+.experience-visible .experience-subtitle {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Statistic Cards */
+
+.experience-stat {
+    position: relative;
+
+    opacity: 0;
+    transform: translateY(35px) scale(0.96);
+
+    transition:
+        opacity 0.75s ease,
+        transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease;
+
+    transition-delay: calc(200ms + var(--stat-index) * 180ms);
+}
+
+/* Reveal */
+
+.experience-visible .experience-stat {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Number Animation */
+
+.experience-number-wrap {
+    overflow: hidden;
+}
+
+.experience-number-wrap h3 {
+    transition:
+        transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hover */
+
+.experience-stat:hover {
+    transform: translateY(-5px);
+}
+
+/* Progress Track */
+
+.experience-progress {
+    width: 100%;
+    height: 3px;
+    margin-top: 10px;
+
+    background: #FCE0EB;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Progress Fill */
+
+.experience-progress span {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    background: #E62E77;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition:
+        transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+
+    transition-delay: calc(600ms + var(--stat-index) * 180ms);
+}
+
+.experience-visible .experience-progress span {
+    transform: scaleX(1);
+}
+
+/* Mobile */
+
+@media (max-width: 639px) {
+    .experience-stat {
+        border-radius: 10px;
+    }
+
+    .experience-progress {
+        display: none;
+    }
+}
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .experience-intro,
+    .experience-title,
+    .experience-subtitle,
+    .experience-stat,
+    .experience-number-wrap h3,
+    .experience-progress span {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

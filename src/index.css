@@ -84,3 +84,479 @@ svg {
     transition: none !important;
   }
 }
+
+
+.event-service-reveal {
+    opacity: 0;
+    transform: translateY(45px);
+    animation: eventServiceFadeUp 0.7s ease-out forwards;
+}
+
+@keyframes eventServiceFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .event-service-reveal {
+        opacity: 1;
+        transform: none;
+        animation: none;
+    }
+}
+
+
+
+
+
+/* Event Decoration - Unique Reveal */
+
+.event-decor-card-reveal {
+    opacity: 0;
+    transform: translate3d(0, 55px, 0) scale(0.94);
+    filter: blur(5px);
+}
+
+.event-decor-grid-visible .event-decor-card-reveal {
+    animation: eventDecorReveal 850ms cubic-bezier(0.22, 1, 0.36, 1)
+        calc(var(--card-index) * 90ms) forwards;
+}
+
+@keyframes eventDecorReveal {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, 55px, 0) scale(0.94);
+        filter: blur(5px);
+    }
+
+    65% {
+        opacity: 1;
+        filter: blur(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .event-decor-card-reveal {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        animation: none !important;
+    }
+}
+
+
+
+
+
+/* Different Event Types - Alternating Reveal */
+
+.event-type-slide-card {
+    opacity: 0;
+    transition: none;
+    will-change: transform, opacity;
+}
+
+.event-type-from-left {
+    transform: translate3d(-65px, 20px, 0) scale(0.96);
+}
+
+.event-type-from-right {
+    transform: translate3d(65px, 20px, 0) scale(0.96);
+}
+
+.event-type-slide-card.event-type-visible {
+    animation: eventTypeSlideReveal 850ms cubic-bezier(0.22, 1, 0.36, 1)
+        var(--event-delay) forwards;
+}
+
+@keyframes eventTypeSlideReveal {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .event-type-slide-card {
+        opacity: 1;
+        transform: none;
+        animation: none !important;
+    }
+}
+
+
+
+
+
+/* Design Cards - 3D Flip Reveal */
+
+.design-flip-card {
+    opacity: 0;
+    transform: perspective(1000px)
+        translateY(55px)
+        rotateX(12deg)
+        scale(0.94);
+
+    transform-origin: center bottom;
+    filter: blur(4px);
+}
+
+.design-flip-card-active {
+    animation: designFlipReveal 900ms
+        cubic-bezier(0.16, 1, 0.3, 1)
+        var(--flip-delay) forwards;
+}
+
+@keyframes designFlipReveal {
+    0% {
+        opacity: 0;
+        transform: perspective(1000px)
+            translateY(55px)
+            rotateX(12deg)
+            scale(0.94);
+        filter: blur(4px);
+    }
+
+    60% {
+        opacity: 1;
+        filter: blur(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: perspective(1000px)
+            translateY(0)
+            rotateX(0)
+            scale(1);
+        filter: blur(0);
+    }
+}
+
+/* Number Badge Pop */
+
+.design-number-badge {
+    transform: scale(0.5);
+    opacity: 0;
+}
+
+.design-flip-card-active .design-number-badge {
+    animation: designBadgePop 500ms
+        cubic-bezier(0.34, 1.56, 0.64, 1)
+        calc(var(--flip-delay) + 450ms) forwards;
+}
+
+@keyframes designBadgePop {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .design-flip-card,
+    .design-number-badge {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        animation: none !important;
+    }
+}
+
+
+
+
+/* Package Section - Horizontal Focus Reveal */
+
+.package-header-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.package-header-visible {
+    animation: packageHeaderReveal 700ms ease-out forwards;
+}
+
+@keyframes packageHeaderReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Initial Card Positions */
+
+.package-card-reveal {
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+.package-card-position-0 {
+    transform: translate3d(-65px, 15px, 0) scale(0.96);
+}
+
+.package-card-position-1 {
+    transform: translate3d(0, 55px, 0) scale(0.93);
+}
+
+.package-card-position-2 {
+    transform: translate3d(65px, 15px, 0) scale(0.96);
+}
+
+/* Reveal */
+
+.package-card-visible {
+    animation: packageCardFocus 950ms
+        cubic-bezier(0.22, 1, 0.36, 1)
+        var(--package-delay) forwards;
+}
+
+@keyframes packageCardFocus {
+    0% {
+        opacity: 0;
+    }
+
+    65% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+/* Number Badge */
+
+.package-number-badge {
+    transition: transform 350ms ease, box-shadow 350ms ease;
+}
+
+.package-card-visible .package-number-badge {
+    animation: packageNumberPop 550ms
+        cubic-bezier(0.34, 1.56, 0.64, 1)
+        calc(var(--package-delay) + 450ms) both;
+}
+
+@keyframes packageNumberPop {
+    from {
+        transform: scale(0.5) rotate(-20deg);
+    }
+
+    to {
+        transform: scale(1) rotate(0);
+    }
+}
+
+/* CTA Reveal */
+
+.package-button-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.package-button-visible {
+    animation: packageButtonReveal 650ms ease-out 650ms forwards;
+}
+
+@keyframes packageButtonReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .package-header-reveal,
+    .package-card-reveal,
+    .package-button-reveal {
+        opacity: 1;
+        transform: none;
+        animation: none !important;
+    }
+
+    .package-number-badge {
+        animation: none !important;
+    }
+}
+
+
+
+
+/* Header animation */
+.compare-header-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    filter: blur(5px);
+}
+
+.compare-header-visible {
+    animation: compareHeaderReveal 0.8s
+        cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+
+@keyframes compareHeaderReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* Card initial state */
+.compare-card-reveal {
+    opacity: 0;
+    transform: perspective(800px)
+        rotateX(14deg)
+        translateY(40px)
+        scale(0.93);
+    transform-origin: center bottom;
+    will-change: transform, opacity;
+}
+
+/* Card reveal */
+.compare-card-visible {
+    animation: compareCard3DReveal 0.85s
+        cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: var(--card-delay, 0ms);
+}
+
+@keyframes compareCard3DReveal {
+    0% {
+        opacity: 0;
+        transform: perspective(800px)
+            rotateX(14deg)
+            translateY(40px)
+            scale(0.93);
+    }
+
+    60% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 1;
+        transform: perspective(800px)
+            rotateX(0deg)
+            rotateY(0deg)
+            translateY(0)
+            scale(1);
+    }
+}
+
+/* Check icon animation */
+.compare-icon-reveal {
+    transition: transform 0.3s ease;
+}
+
+.compare-card-visible .compare-icon-reveal {
+    animation: compareIconPop 0.55s
+        cubic-bezier(0.2, 1.5, 0.5, 1) both;
+    animation-delay: var(--card-delay, 0ms);
+}
+
+@keyframes compareIconPop {
+    0% {
+        transform: scale(0.4) rotate(-35deg);
+    }
+
+    70% {
+        transform: scale(1.15) rotate(8deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}
+
+/* Card hover */
+.compare-card-visible {
+    transition:
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.compare-card-visible:hover {
+    transform: translateY(-6px);
+    border-color: #f3a2c1;
+    box-shadow: 0 12px 30px rgba(230, 46, 119, 0.1);
+}
+
+/* Button reveal */
+.compare-button-reveal {
+    opacity: 0;
+    transform: translateY(20px) scale(0.96);
+}
+
+.compare-button-visible {
+    animation: compareButtonReveal 0.7s
+        cubic-bezier(0.2, 0.8, 0.2, 1) 0.7s both;
+}
+
+@keyframes compareButtonReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Mobile responsive */
+@media (max-width: 767px) {
+    .compare-card-reveal {
+        transform: translateY(30px) scale(0.95);
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .compare-header-reveal,
+    .compare-card-reveal,
+    .compare-button-reveal {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        animation: none;
+    }
+
+    .compare-card-reveal {
+        will-change: auto;
+    }
+}

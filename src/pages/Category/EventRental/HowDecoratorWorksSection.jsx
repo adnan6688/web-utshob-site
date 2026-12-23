@@ -46,7 +46,7 @@ const HowDecoratorWorksSection = ({
 
                 {/* Section Heading */}
                 <div className="mb-6 sm:mb-7">
-                    <h2 className="text-2xl font-bold leading-tight tracking-tight text-[#202534] sm:text-3xl">
+                    <h2 className="text-2xl font-bold leading-tight tracking-normal text-[#202534] sm:text-3xl">
                         {title}
                     </h2>
 
