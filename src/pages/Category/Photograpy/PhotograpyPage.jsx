@@ -33,8 +33,12 @@ import Path from '../../../Components/Shared/Path';
 const PHOTOGRAPHY_HERO_DATA = {
     title: 'Photography & Videography',
 
-    description: 'Find photography and videography services in Dhaka based on what you actually need. Define your exact requirements, receive quotations from relevant service providers, and compare price, service scope, deliverables, portfolios, ratings and reviews before you choose.',
-
+description: [
+    "Find photography and videography services in Dhaka based on what you actually need.",
+    "Define your exact requirements.",
+    "Receive quotations from relevant service providers.",
+    "Compare price, service scope, deliverables, portfolios, ratings and reviews before you choose."
+],
     steps: [
         'Define Your Requirement',
         'Relevant Providers Bid',

@@ -1,13 +1,12 @@
 import React from 'react';
-import MicroBusHero from '../../../../Components/CarRental/MicroBusRental/MicroBusHero';
-import NoahHiceTellPartners from '../../../../Components/CarRental/MicroBusRental/NoahHiceTellPartners';
-import PopularMicrobusUses from '../../../../Components/CarRental/MicroBusRental/PopularMicrobusUses';
 import QuestionAns from '../../../../Components/QuestionAns/QuestionAns';
 import NeedHelp from '../../../../Components/Event/NeedHelp';
-import EventDecorRealExperience from '../../../../Components/Event/EventDecorRealExperience';
 import EventsPoweredByUtshob from '../../../../Components/CarRental/MicroBusRental/EventsPoweredByUtshob';
 import Path from '../../../../Components/Shared/Path';
-
+import noah from '/images/car/noah.webp'
+import CarRentalHero from '../../../../Components/CarRental/CarRentalHero';
+import PassengerCapacityNotice from './PassengerCapacityNotice';
+import MicrobusComparison from '../MircobusRental/MicrobusComparison';
 
 const NOAH_HELP_DATA = {
   title: 'Need a Noah?',
@@ -21,79 +20,9 @@ const NOAH_HELP_DATA = {
 
   layout: 'column',
 };
-const noahHeroContent = {
-  title: 'Noah Car Rental in Dhaka & Bangladesh',
-
-  descriptions: [
-    'Request a Toyota Noah for family travel, wedding guests, tours, events',
-    'or smaller group transportation.',
-    'Provide the passenger count, route and timing and let relevant partners',
-    'propose available Noah vehicles.',
-  ],
-  cta: {
-    text: 'Get Noah Rental Quotations',
-    onClick: null,
-  },
-
-  asset: {
-    badge: 'VERIFIED ASSET REQUIRED',
-
-    title:
-      'Verified Toyota Noah example; representative only until partner bid supplies actual vehicle, model, capacity, interior and exterior photos.',
-
-    disclaimer:
-      'Representative discovery image only. It must not imply exact model, availability, condition, decoration or owned-fleet status.',
-  },
-};
-const DEFAULT_NOAH_CAPACITY_DATA = {
-  section1: {
-    title: 'Check the Actual Passenger Capacity',
-
-    items: [
-      'Noah-related searches often include 7-seater car rental intent.',
-      'However, do not assume every Noah has exactly the same seating',
-      'configuration.',
-      'Before choosing, review the capacity of the actual vehicle being',
-      'proposed.',
-    ],
-
-    listHeader: 'Specify:',
-  },
-
-  section2: {
-    title: 'Tell Partners What You Need',
-
-    listHeader: 'Specify:',
-
-    items: [
-      'Passenger count',
-      'Number of Noahs',
-      'Pickup/destination',
-      'Start/end/return time',
-      'One Way/Round Trip',
-      'Stops',
-      'Extra trips',
-      'Wedding/event program if relevant',
-    ],
-  },
-};
 
 
-const DEFAULT_USES_DATA = {
-  title: 'When Noah May Be Suitable',
 
-  uses: [
-    'Family trips',
-    'Wedding guest transportation',
-    'Tours',
-    'Event transportation',
-    'Smaller group travel',
-  ],
-
-  footerText: 'If a larger capacity is required, compare HiAce Rental.',
-
-  bgColor: '',
-};
 
 const DEFAULT_NOAH_FAQ_DATA = {
   title: 'Noah Car Rental - FAQs',
@@ -156,24 +85,7 @@ const DEFAULT_NOAH_BANGLA_FAQ_DATA = {
     },
   ],
 };
-const DEFAULT_NOAH_BOOKING_DATA = {
-  title: 'Compare Before Booking',
 
-  subtitle: 'Review:',
-
-  uses: [
-    'Actual Noah',
-    'Model',
-    'Capacity',
-    'Exterior/interior photos',
-    'Route/timing',
-    'Quotation',
-    'Rating',
-    'Reviews',
-  ],
-
-  bgColor: 'bg-[#FFFFFF]',
-};
 
 
 // eslint-disable-next-line react-refresh/only-export-components
@@ -238,10 +150,119 @@ export const meta = () => {
 };
 
 
+
+const NOAH_DATA = {
+  title: 'Noah Car Rental in Dhaka & Bangladesh',
+
+  description: [
+    "Request a Toyota Noah for family travel, wedding guests, tours, events or smaller group transportation.",
+    "Provide the passenger count, route and timing and let relevant partners propose available Noah vehicles."
+  ],
+
+  steps: [],
+
+  buttons: [
+    {
+      label: 'Get Noah Rental Quotations',
+      variant: 'primary',
+      link: 'https://play.google.com/store/apps/details?id=xyz.Utshob',
+    },
+    {
+      label: 'Explore Noah Rental Options',
+      variant: 'secondary',
+      action: 'scroll-car-options',
+    },
+  ],
+
+  image: noah,
+  imageAlt: 'Toyota Noah rental in Bangladesh for family travel, weddings and group transportation',
+  imageTitle: 'Noah Car Rental in Dhaka & Bangladesh - Utshob.xyz',
+  imageAspectRatio: '5/3',
+};
+
+
+
+const tellpartners = {
+  title: "Tell Partners What You Need",
+
+
+  compareLabel: "Specify:",
+
+  columns: [
+    [
+      "Passenger count",
+      "Number of Noahs",
+      "Pickup / destination",
+      "Start / end / return time",
+    ],
+    [
+      "One Way / Round Trip",
+      "Stops",
+      "Extra trips",
+      "Wedding / event program if relevant",
+    ],
+  ],
+
+  note:
+    "Provide accurate passenger, route and timing details to help partners suggest suitable vehicles and quotations.",
+};
+
+const defaultContentOfNahmaybe = {
+  title: "When Noah May Be Suitable",
+
+  subtitle:
+    "Noah can be a practical option for different types of travel, depending on the actual vehicle capacity and passenger requirements.",
+
+  compareLabel: "Suitable for:",
+
+  columns: [
+    [
+      "Family trips",
+      "Wedding guest transportation",
+      "Tours",
+    ],
+    [
+      "Event transportation",
+      "Smaller group travel",
+    ],
+  ],
+
+  note:
+    "If a larger capacity is required, compare HiAce Rental.",
+};
+
+
+
+const defaultContentCompareBeforeBooking = {
+  title: "Compare Before Booking",
+
+  subtitle:
+    "Review important vehicle and service details before making your booking decision.",
+
+  compareLabel: "Review:",
+
+  columns: [
+    [
+      "Actual Noah",
+      "Model",
+      "Capacity",
+      "Exterior / interior photos",
+    ],
+    [
+      "Route / timing",
+      "Quotation",
+      "Rating",
+      "Reviews",
+    ],
+  ],
+
+  note:
+    "Compare the available vehicle details, service information and quotations before confirming your booking.",
+};
 export default function NoahRentalPage() {
 
   const sectionClass =
-  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+    'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
   return (
     <div id="noah-rental">
@@ -251,30 +272,45 @@ export default function NoahRentalPage() {
       </div>
 
 
-      <div className={`${sectionClass} mb-10`}>
-        <MicroBusHero content={noahHeroContent} ></MicroBusHero>
+      <div className={`${sectionClass}  mb-10`}>
+        <CarRentalHero data={NOAH_DATA} ></CarRentalHero>
+      </div>
+
+      <div className='bg-[#F3F4F6] py-5 sm:py-8'>
+        <div className={`${sectionClass}  mb-10`}>
+          <PassengerCapacityNotice></PassengerCapacityNotice>
+        </div>
+      </div>
+
+      <div className="bg-[#FFF1F6] py-5 sm:py-8">
+        <div className={`${sectionClass}  `}>
+          <MicrobusComparison content={tellpartners}></MicrobusComparison>
+        </div>
+      </div>
+
+      <div className="bg-[#EDF8FF] py-5 sm:py-8">
+        <div className={`${sectionClass}  `}>
+          <MicrobusComparison content={defaultContentOfNahmaybe}></MicrobusComparison>
+        </div>
+
+      </div>
+
+      <div className="bg-[#F3F4F6] py-5 sm:py-8">
+        <div className={`${sectionClass}  `}>
+          <MicrobusComparison content={defaultContentCompareBeforeBooking}></MicrobusComparison>
+        </div>
+
       </div>
 
 
-      <div>
-        <NoahHiceTellPartners data={DEFAULT_NOAH_CAPACITY_DATA}></NoahHiceTellPartners>
-
-      </div>
-
-      <div className="bg-[#EDF8FF] py-5 sm:py-10">
-        <div className={`${sectionClass} mb-5 sm:mb-10`}>
-          <PopularMicrobusUses data={DEFAULT_USES_DATA}></PopularMicrobusUses>
+      <div className='bg-[#F3F4F6]'>
+        <div className={`${sectionClass} py-10 sm:py-8 `}>
+          <EventsPoweredByUtshob></EventsPoweredByUtshob>
         </div>
       </div>
 
 
-      <div className='bg-[#F3F4F6] border border-white'>
-        <div className={`${sectionClass} mb-5 sm:mb-10 mt-5`}>
-          <PopularMicrobusUses data={DEFAULT_NOAH_BOOKING_DATA}></PopularMicrobusUses>
 
-        </div>
-
-      </div>
 
 
 
@@ -298,9 +334,6 @@ export default function NoahRentalPage() {
         </div>
       </div>
 
-      <div className={`${sectionClass} py-10 sm:py-15 `}>
-        <EventsPoweredByUtshob></EventsPoweredByUtshob>
-      </div>
 
     </div>
   );

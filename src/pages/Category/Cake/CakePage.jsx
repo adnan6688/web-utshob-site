@@ -45,7 +45,7 @@ const cakeHeroData = {
         },
     ],
 
-    image: '/images/cake/cakeHero.webp',
+    image: '/images/cake/khusbusCake.webp',
 
     imageAlt: 'Custom birthday and celebration cakes in Bangladesh',
 
@@ -104,7 +104,7 @@ const cakeServicesData = {
             title: 'Holud Cake',
             description:
                 'Festive Holud cakes in yellow or floral themes. Select design, weight and flavor.',
-            image: '/images/cake/holudcake.webp',
+            image: '/images/cake/holudCakeWedding.webp',
             imageAlt: 'Custom Holud cake',
             bgType: 'REAL WORK',
             linkText: 'View Holud Cakes',
@@ -115,7 +115,7 @@ const cakeServicesData = {
             title: 'Tub Cake',
             description:
                 'Layered tub cakes for gifts or small gatherings. Choose flavor, tub size and quantity.',
-            image: '/images/cake/tubecake.webp',
+            image: '/images/cake/stoberyCake.webp',
             imageAlt: 'Custom layered tub cake',
             bgType: 'REAL WORK',
             linkText: 'View Tub Cakes',
@@ -126,7 +126,7 @@ const cakeServicesData = {
             title: 'Cup Cake',
             description:
                 'Custom cupcakes for birthdays and parties. Select theme, flavor and quantity.',
-            image: '/images/cake/cup-cake.webp',
+            image: '/images/cake/coffeCup.webp',
             imageAlt: 'Custom cupcakes',
             bgType: 'REAL WORK',
             linkText: 'View Cupcakes',
@@ -137,7 +137,7 @@ const cakeServicesData = {
             title: 'Birthday / Party Cake',
             description:
                 'Choose a personalized cake design, preferred weight, flavor and birthday message.',
-            image: '/images/cake/birthday-cake.webp',
+            image: '/images/cake/birthdayCake.webp',
             imageAlt: 'Custom birthday and party cake',
             bgType: 'REAL WORK',
             linkText: 'View Birthday Cakes',
@@ -196,8 +196,8 @@ const cakeDifferentTypesData = {
     eventTypes: [
         {
             title: 'Wedding & Reception',
-            bgColor: 'bg-[#FFF0F5]',
-            image: '/images/cake/wedding-cake.webp',
+            bgColor: 'bg-[#F8F3EC]',
+            image: '/images/cake/loveCake.webp',
             imageAlt: 'Real wedding cake event visual',
             paragraphs: [
                 'Request an elegant homemade wedding cake. Specify tiers, weight, flavor and a custom design reference.',
@@ -206,7 +206,7 @@ const cakeDifferentTypesData = {
         {
             title: 'Gaye Holud',
             bgColor: 'bg-[#F0F8FF]',
-            image: '/images/cake/holudcake.webp',
+            image: '/images/cake/holudCakeWedding.webp',
             imageAlt: 'Real Gaye Holud cake event visual',
             paragraphs: [
                 'Choose a handmade yellow floral Holud cake, including buttercream designs without fondant.',
@@ -214,8 +214,8 @@ const cakeDifferentTypesData = {
         },
         {
             title: 'Birthday & Parties',
-            bgColor: 'bg-[#FFF0F5]',
-            image: '/images/cake/birthday-cake.webp',
+            bgColor: 'bg-[#F8F3EC]',
+            image: '/images/cake/birthdayCake.webp',
             imageAlt: 'Real birthday party cake event visual',
             paragraphs: [
                 'Order a custom homemade birthday cake. Share the theme, weight, flavor and cake message.',
@@ -224,7 +224,7 @@ const cakeDifferentTypesData = {
         {
             title: 'Office Celebrations',
             bgColor: 'bg-[#F0F8FF]',
-            image: '/images/cake/office-cake.webp',
+            image: '/images/cake/officeLove.webp',
             imageAlt: 'Real office celebration cake visual',
             paragraphs: [
                 'Choose cakes for office milestones, farewell parties or team celebrations. Share servings and delivery time.',
@@ -349,51 +349,58 @@ const cakeWorkData = {
         {
             id: 1,
             title: "Wedding Cake Ideas",
-            image: "/images/cake/wedding-cake.webp",
+            image: "/images/cake/whiteLove.webp",
             alt: "Elegant homemade wedding cake design inspiration",
-            bgColor: "bg-[#FFF0F5]",
+            bgColor: "bg-[#F8F3EC]",
         },
         {
             id: 2,
             title: "Holud Cake Ideas",
-            image: "/images/cake/holudcake.webp",
+            image: "/images/cake/khusbusCake.webp",
             alt: "Yellow floral homemade Holud cake design inspiration",
             bgColor: "bg-[#F0F8FF]",
         },
         {
             id: 3,
             title: "Birthday Cake Ideas",
-            image: "/images/cake/birthday-cake.webp",
+            image: "/images/cake/birthdayCake.webp",
             alt: "Creative homemade birthday cake design inspiration",
-            bgColor: "bg-[#FFF0F5]",
+            bgColor: "bg-[#F8F3EC]",
         },
         {
             id: 4,
             title: "Cupcake Ideas",
-            image: "/images/cake/cup-cake.webp",
+            image: "/images/cake/coffeCup.webp",
             alt: "Beautiful customized homemade cupcake design inspiration",
             bgColor: "bg-[#F0F8FF]",
         },
         {
             id: 5,
             title: "Tub Cake Ideas",
-            image: "/images/cake/tubecake.webp",
+            image: "/images/cake/stoberyCake.webp",
             alt: "Layered homemade tub cake design inspiration",
-            bgColor: "bg-[#FFF0F5]",
+            bgColor: "bg-[#F8F3EC]",
         },
         {
             id: 6,
             title: "Minimal Cake Ideas",
-            image: "/images/cake/office-cake.webp",
+            image: "/images/cake/officeLove.webp",
             alt: "Simple and elegant minimal homemade cake design inspiration",
             bgColor: "bg-[#F0F8FF]",
         },
         {
             id: 7,
             title: "Custom Theme Cakes",
-            image: "/images/cake/custom-theme-cake.webp",
+            image: "/images/cake/loveCake.webp",
             alt: "Personalized homemade themed cake design inspiration",
-            bgColor: "bg-[#FFF0F5]",
+            bgColor: "bg-[#F8F3EC]",
+        },
+         {
+            id: 8,
+            title: "Custom Theme Cakes",
+            image: "/images/cake/holudCakeWedding.webp",
+            alt: "Personalized homemade themed cake design inspiration",
+            bgColor: "bg-[#F8F3EC]",
         },
     ],
 };
@@ -517,7 +524,7 @@ const cakeConsiderData = {
         {
             id: 2,
             categoryTitle: "Price & Fulfillment",
-            bgColor: "bg-[#FFF0F5]",
+            bgColor: "bg-[#F8F3EC]",
             items: [
                 "Included writing or decoration",
                 "Extra fees and exclusions",
@@ -589,7 +596,6 @@ const cakeWhyChooseData = {
 };
 
 
-
 const cakeFaqData = {
     title: "Cake Ordering FAQs",
     en_Or_bn: "en",
@@ -598,27 +604,26 @@ const cakeFaqData = {
     faqs: [
         {
             q: "How much does a birthday cake cost in Bangladesh?",
-            a: "Cake prices vary depending on weight, flavor, design, finishing and delivery requirements. On Utshob, submit your cake specifications and compare available baker quotations before choosing.",
+            a: "Cake quotations vary by weight, flavor, design, finishing and delivery requirements. On Utshob, submit your cake specifications and compare the available baker bids before choosing.",
         },
         {
             q: "Can I order a homemade birthday or party cake online?",
-            a: "Yes. Share your preferred cake weight, flavor, design, message, event date and delivery or pickup details. Relevant bakers can review your requirements and submit quotations.",
+            a: "You can request a birthday or party cake by sharing your preferred weight, flavor, design, message, date and delivery or pickup details. Relevant bakers may submit quotations for your requirements.",
         },
         {
             q: "Can I request a Gaye Holud cake without fondant?",
-            a: "Yes. Mention that you prefer a buttercream or cream-based Holud cake without fondant. You can also upload a reference design and compare proposals from bakers who can meet your requirements.",
+            a: "Yes. Mention that you prefer a buttercream or cream-based Holud cake without fondant and upload a reference design if you have one. Compare the proposals from bakers able to meet the request.",
         },
         {
             q: "Can I request a simple or custom wedding cake?",
-            a: "Yes. Share your preferred wedding cake style, number of tiers, approximate weight, flavor, design reference and event schedule. Bakers can submit quotations based on what they can make and deliver.",
+            a: "Yes. Share your preferred wedding cake style, tier count, approximate weight, flavor, design image and event schedule. Partners can quote based on what they can make and deliver.",
         },
         {
             q: "Can I order a custom cake for an office celebration?",
-            a: "Yes. Share your office occasion, preferred cake design, number of servings, flavor and delivery time. Relevant home bakers may submit quotations based on your requirements.",
+            a: "Yes. Share your office occasion, cake design, servings, flavor and preferred delivery time. Relevant home bakers may bid on a cake that matches your requirements.",
         },
     ],
 };
-
 
 const cakeFaqDataBn = {
     title: "কেক অর্ডার নিয়ে বিভিন্ন প্রশ্ন ও উত্তর",

@@ -48,12 +48,15 @@ const DecoratedHeroCar = () => {
 
         {/* Right Image Side */}
         {/* Right Image Side */}
-        <div className="w-full h-[280px] sm:h-[350px] lg:h-[420px] overflow-hidden rounded-3xl bg-[#FFF0F5]">
+        <div style={{
+          aspectRatio: '5/3',
+        }} className="w-full h-[280px] sm:h-[350px]   lg:h-[420px] overflow-hidden rounded-3xl bg-[#FFF0F5]">
           <img
             src={decoratedCar}
             alt="Beautifully decorated wedding car"
             className="w-full h-full object-cover object-center"
             loading="lazy"
+
           />
         </div>
 

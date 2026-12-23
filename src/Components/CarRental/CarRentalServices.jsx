@@ -1,8 +1,8 @@
 
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { FaCarSide, FaBusSimple } from "react-icons/fa6";
 import { MdPhotoCamera } from "react-icons/md";
-
+import "./CarRentalServices.css";
 
 // Default Services Data
 const defaultRentalServices = [
@@ -94,7 +94,7 @@ const defaultRentalServices = [
             "Larger groups",
         ],
         links: [
-            { label: "Explore Bus & Minibus Rental", href: "#explore" },
+            { label: "Explore Bus & Minibus Rental", href: "car-rental/minibus-rental" },
         ],
         icon: "bus",
         headerColor: "bg-[#FFF0F5]",
@@ -119,45 +119,82 @@ export default function CarRentalServices({
     title = "Car Rental Services for Different Travel and Event Needs",
     subtitle = "From one Sedan to multiple wedding or event vehicles, explore car rental options based on the trip you actually need.",
 }) {
-    // Prevent undefined or invalid services
+    const [visible, setVisible] = useState(false);
+    const sectionRef = useRef(null);
+
     const rentalServices = Array.isArray(services)
         ? services
         : defaultRentalServices;
 
+    // Scroll Animation
+    useEffect(() => {
+        const element = sectionRef.current;
+
+        if (!element) return;
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.isIntersecting) {
+                    setVisible(true);
+                    observer.disconnect();
+                }
+            },
+            {
+                threshold: 0.1,
+            }
+        );
+
+        observer.observe(element);
+
+        return () => observer.disconnect();
+    }, []);
+
     return (
-        <section className="w-full">
+        <section
+            ref={sectionRef}
+            className={`rental-services-section w-full ${visible ? "is-visible" : ""
+                }`}
+        >
             <div>
                 {/* Section Header */}
-                <div className="mb-6">
-                    <h2 className="mb-2 text-2xl font-bold leading-normal text-[#171B20] sm:text-[24px]">
-                        {title}
-                    </h2>
+                <div className="rental-services-heading mb-6">
+                    {title && (
+                        <h2 className="mb-2 text-2xl font-bold leading-normal text-[#171B20] sm:text-[24px]">
+                            {title}
+                        </h2>
+                    )}
 
-                    <p className="text-[14px] leading-[18px] text-[#59606C] sm:text-[13px]">
-                        {subtitle}
-                    </p>
+                    {subtitle && (
+                        <p className="text-[14px] leading-[18px] text-[#59606C] sm:text-[13px]">
+                            {subtitle}
+                        </p>
+                    )}
                 </div>
 
                 {/* Services Grid */}
                 <div className="grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-3.5">
                     {rentalServices.map((service, index) => {
-                        // Dynamic Icon
                         const IconComponent =
                             service.icon === "bus"
                                 ? FaBusSimple
-                                : service.icon == 'camera' ? MdPhotoCamera : FaCarSide;
+                                : service.icon === "camera"
+                                    ? MdPhotoCamera
+                                    : FaCarSide;
 
                         return (
                             <article
                                 key={service.id || index}
-                                className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-[#E2E6EB] bg-white"
+                                style={{
+                                    "--card-delay": `${index * 80}ms`,
+                                }}
+                                className="rental-service-card flex min-w-0 flex-col overflow-hidden rounded-xl border border-[#E2E6EB] bg-white"
                             >
                                 {/* Card Header */}
                                 <div
                                     className={`flex min-h-[48px] items-center gap-2.5 px-3 py-2 ${service.headerColor || "bg-[#FFF0F5]"
                                         }`}
                                 >
-                                    <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#E92D79] text-white">
+                                    <div className="rental-service-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#E92D79] text-white">
                                         <IconComponent className="text-base" />
                                     </div>
 
@@ -222,11 +259,13 @@ export default function CarRentalServices({
                                     )}
 
                                     {/* Dynamic Links */}
-                                    {["wedding-shoot", 'wedding-car','noah-hiace'].includes(service.id) &&
-                                        service.links?.length > 0 && (
-                                            <div className="mt-auto flex flex-wrap gap-x-1.5 gap-y-1 pt-2">
-                                                {service.links.map((link, linkIndex) => (
-                                                    <React.Fragment key={`${link.label}-${linkIndex}`}>
+                                    {(
+                                        <div className="mt-auto flex flex-wrap gap-x-1.5 gap-y-1 pt-2">
+                                            {service.links.map(
+                                                (link, linkIndex) => (
+                                                    <React.Fragment
+                                                        key={`${link.label}-${linkIndex}`}
+                                                    >
                                                         <a
                                                             href={link.href}
                                                             className="text-sm font-semibold leading-5 text-[#D61F68] hover:underline sm:text-[13px]"
@@ -234,15 +273,18 @@ export default function CarRentalServices({
                                                             {link.label}
                                                         </a>
 
-                                                        {linkIndex < service.links.length - 1 && (
-                                                            <span className="text-sm text-[#D61F68]">
-                                                                ·
-                                                            </span>
-                                                        )}
+                                                        {linkIndex <
+                                                            service.links.length -
+                                                            1 && (
+                                                                <span className="text-sm text-[#D61F68]">
+                                                                    ·
+                                                                </span>
+                                                            )}
                                                     </React.Fragment>
-                                                ))}
-                                            </div>
-                                        )}
+                                                )
+                                            )}
+                                        </div>
+                                    )}
                                 </div>
                             </article>
                         );

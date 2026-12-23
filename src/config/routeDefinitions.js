@@ -19,6 +19,9 @@ export const homeRoutes = [
     { path: 'car-rental/decoratore-car-rental', file: './pages/Category/CarRental/DecoratorCarRental/DecoratorCarRentalPage.jsx', id: 'decoratore-car-rental' },
     { path: 'car-rental/noah-rental', file: './pages/Category/CarRental/NoahRental/NoahRentalPage.jsx', id: 'noah-rental' },
     { path: 'car-rental/micro-bus-rental', file: './pages/Category/CarRental/MircobusRental/MicroBusPage.jsx', id: 'micro-bus' },
+    { path: 'car-rental/minibus-rental', file: './pages/Category/CarRental/MiniBus/MiniBusPage.jsx', id: 'minibus_rental' },
+
+
 
     // event deocr
     { path: 'event-decoration-wedding-stage', file: './pages/Category/EventDecorSubCategory/WeddingStageDecoration.jsx', id: 'wedding_stage' },

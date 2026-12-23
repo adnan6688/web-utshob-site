@@ -1,0 +1,71 @@
+/* Section Heading Animation */
+.rental-services-heading {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        opacity 800ms ease,
+        transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rental-services-section.is-visible .rental-services-heading {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Service Cards Animation */
+.rental-service-card {
+    opacity: 0;
+    transform: translateY(22px);
+
+    transition:
+        opacity 450ms ease var(--card-delay, 0ms),
+        transform 450ms cubic-bezier(0.22, 1, 0.36, 1) var(--card-delay, 0ms),
+        border-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.rental-services-section.is-visible .rental-service-card {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.rental-service-card {
+    transition:
+        transform 350ms cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 350ms ease,
+        border-color 350ms ease;
+}
+
+.rental-services-section.is-visible .rental-service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(230, 46, 119, 0.12);
+}
+/* Icon Animation */
+.rental-service-icon {
+    transition: transform 250ms ease;
+}
+
+.rental-service-card:hover .rental-service-icon {
+    transform: scale(1.1);
+}
+
+/* Links */
+.rental-service-card a {
+    transition: color 200ms ease;
+}
+
+.rental-service-card a:hover {
+    color: #CC0166;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+
+    .rental-services-heading,
+    .rental-service-card,
+    .rental-service-icon {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}

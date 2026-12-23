@@ -1,0 +1,53 @@
+
+.related-services-section {
+    width: 100%;
+}
+
+/* Link */
+.related-service-link {
+    transition: color 0.25s ease;
+}
+
+/* Underline */
+.related-service-text {
+    position: relative;
+    display: inline-block;
+}
+
+.related-service-text::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+
+    transform: scaleX(1);
+    transform-origin: left;
+
+    transition: transform 0.3s ease;
+}
+
+/* Arrow Animation */
+.related-service-arrow {
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.related-service-link:hover {
+    color: #E62E77;
+}
+
+.related-service-link:hover .related-service-arrow {
+    transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 639px) {
+    .related-services-section {
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+}
