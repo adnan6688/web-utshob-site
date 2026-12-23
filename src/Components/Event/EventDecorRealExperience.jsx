@@ -86,30 +86,30 @@ const StatItem = ({
     return (
         <div
             style={{ "--stat-index": index }}
-            className="experience-stat flex flex-row gap-x-3 bg-[#F5F6F8] sm:bg-white p-3 sm:p-0 sm:flex-col items-start gap-y-2"
+            className="experience-stat flex flex-row sm:flex-col items-start gap-3 sm:gap-y-2 bg-[#F5F6F8] sm:bg-white p-3 sm:p-0"
         >
             {/* Animated Number */}
-            <div className="experience-number-wrap">
-                <h3 className="mb-2 text-xl sm:text-2xl font-bold tracking-normal text-[#E62E77]">
-                    {count.toLocaleString()}{suffix}
+            <div className="experience-number-wrap shrink-0">
+                <h3 className="experience-number mb-0 sm:mb-2 text-xl sm:text-2xl font-bold tracking-normal text-[#E62E77]">
+                    {count.toLocaleString("en-US")}
+                    {suffix}
                 </h3>
             </div>
 
-            <div>
-                {/* Title */}
+            {/* Content */}
+            <div className="experience-stat-content min-w-0 flex-1">
                 <h4 className="mb-1 text-[14px] font-semibold leading-[18px] text-[#111318]">
                     {title}
                 </h4>
 
-                {/* Description */}
                 {description && (
-                    <p className="text-[14px] text-[#5E6878]">
+                    <p className="text-[13px] sm:text-[14px] leading-[20px] text-[#5E6878]">
                         {description}
                     </p>
                 )}
             </div>
 
-            {/* Animated Progress Line */}
+            {/* Progress Line */}
             <div className="experience-progress">
                 <span />
             </div>
@@ -154,9 +154,8 @@ const EventDecorRealExperience = ({
     return (
         <section
             ref={sectionRef}
-            className={`experience-section w-full ${
-                isVisible ? "experience-visible" : ""
-            } ${className}`}
+            className={`experience-section w-full ${isVisible ? "experience-visible" : ""
+                } ${className}`}
         >
             <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
 
