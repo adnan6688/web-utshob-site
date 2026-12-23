@@ -41,7 +41,7 @@ const defaultRentalServices = [
             "Flexible Sedan Requirement",
         ],
         links: [
-            { label: "Explore Sedan Car Rental", href: "#explore" },
+            { label: "Explore Sedan Car Rental", href: "/car-rental/sedan/" },
         ],
         icon: "car",
         headerColor: "bg-[#EAF7FF]",

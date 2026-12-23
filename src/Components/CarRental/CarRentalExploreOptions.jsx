@@ -6,7 +6,7 @@ import Button from '../Shared/Button';
 
 export default function CarRentalExploreOptions() {
   const vehicleCategories = [
-    { name: 'Sedan', icon: Car, bg: 'bg-[#FFF1F6]', link: "" },
+    { name: 'Sedan', icon: Car, bg: 'bg-[#FFF1F6]', link: "/car-rental/sedan/" },
     { name: 'Wedding / Groom\'s Car', icon: Heart, bg: 'bg-[#FFF1F6]', link: "" },
     { name: 'Decorated Wedding Car', icon: Sparkles, bg: 'bg-[#FFF1F6]', link: "decoratore-car-rental" },
     { name: 'Noah', icon: Car, bg: 'bg-[#EDF8FF]', link: "noah-rental" },

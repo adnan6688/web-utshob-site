@@ -27,11 +27,6 @@ const luxuryCarHeroData = {
       variant: "primary",
       link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
-    {
-      label: "Explore Luxury Car Options",
-      variant: "secondary",
-      action: "scroll-car-options",
-    },
   ],
 
   image: '/images/car/luxurycar.webp',

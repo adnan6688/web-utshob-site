@@ -21,6 +21,7 @@ export const homeRoutes = [
     { path: 'car-rental/micro-bus-rental', file: './pages/Category/CarRental/MircobusRental/MicroBusPage.jsx', id: 'micro-bus' },
     { path: 'car-rental/minibus-rental', file: './pages/Category/CarRental/MiniBus/MiniBusPage.jsx', id: 'minibus_rental' },
     { path: 'car-rental/luxury/', file: './pages/Category/CarRental/LuxuryCar/LuxuryCarPage.jsx', id: 'luxury-rental-section' },
+    { path: 'car-rental/sedan/', file: './pages/Category/CarRental/Sedan/SedanRentalpage.jsx', id: 'sedan-rental-section' },
 
 
 
