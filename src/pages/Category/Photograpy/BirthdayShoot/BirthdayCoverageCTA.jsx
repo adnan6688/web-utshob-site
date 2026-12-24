@@ -35,20 +35,25 @@ const BirthdayCoverageCTA = ({ data = {} }) => {
     const imageLeft = content.imagePosition !== "right";
 
     return (
-        <section className={`w-full overflow-hidden   ${imageLeft ? 'bg-[#FFF1F6]' : "bg-[#ECF8FF]"}`}>
+        <section
+            className={`w-full overflow-hidden ${
+                imageLeft ? "bg-[#FFF1F6]" : "bg-[#ECF8FF]"
+            }`}
+        >
             <div
-                className={`flex mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6  xl:px-0 sm:py-12 lg:flex-row lg:items-center lg:justify-between lg:gap-0 lg:px-0 lg:py-14 ${imageLeft ? "" : "lg:flex-row-reverse"
-                    }`}
+                className={`mx-auto flex w-full max-w-[1180px] flex-col gap-6 px-4 py-8 sm:px-5 sm:py-12 md:px-6 lg:flex-row lg:items-center lg:justify-between lg:gap-0 lg:px-0 lg:py-14 ${
+                    imageLeft ? "" : "lg:flex-row-reverse"
+                }`}
             >
-                {/* Image - Section Left Edge */}
-                <div className="flex w-full min-w-0   lg:w-1/2 ">
+                {/* Image */}
+                <div className="flex w-full min-w-0 justify-center lg:w-1/2 lg:justify-start">
                     {content.image && (
                         <img
                             src={content.image}
                             alt={content.imageAlt}
                             title={content.imageTitle}
                             loading="lazy"
-                            className="block h-auto w-full    max-w-[420px] object-contain lg:max-w-none"
+                            className="block h-auto w-full max-w-[420px] object-contain lg:max-w-none"
                             style={{
                                 aspectRatio: content.imageAspectRatio,
                             }}
@@ -56,9 +61,9 @@ const BirthdayCoverageCTA = ({ data = {} }) => {
                     )}
                 </div>
 
-                {/* Content - Section Right Edge */}
-                <div className="flex w-full min-w-0   lg:w-1/2 ">
-                    <div className="w-full max-w-[560px] ">
+                {/* Content */}
+                <div className="flex w-full min-w-0 lg:w-1/2">
+                    <div className="w-full max-w-[560px]">
                         {content.badge && (
                             <p className="mb-3 inline-flex rounded-full bg-[#FCE0EC] px-3 py-1.5 text-xs font-bold tracking-wider text-[#CC0166]">
                                 {content.badge}
@@ -81,12 +86,21 @@ const BirthdayCoverageCTA = ({ data = {} }) => {
                                     <a
                                         key={`${button.text}-${index}`}
                                         href={button.link || "#"}
-                                        target={button.link?.startsWith("http") ? "_blank" : undefined}
-                                        rel={button.link?.startsWith("http") ? "noopener noreferrer" : undefined}
-                                        className={`flex min-h-[46px] w-full items-center justify-center rounded-lg border px-5 py-3 text-center text-sm font-semibold transition duration-200 ${button.variant === "secondary"
-                                            ? "border-[#CC0166] bg-white text-[#CC0166] hover:bg-[#FFF1F6]"
-                                            : "border-[#E62E77] bg-[#E62E77] text-white hover:bg-[#CC0166]"
-                                            }`}
+                                        target={
+                                            button.link?.startsWith("http")
+                                                ? "_blank"
+                                                : undefined
+                                        }
+                                        rel={
+                                            button.link?.startsWith("http")
+                                                ? "noopener noreferrer"
+                                                : undefined
+                                        }
+                                        className={`flex min-h-[46px] w-full items-center justify-center rounded-lg border px-5 py-3 text-center text-sm font-semibold transition duration-200 ${
+                                            button.variant === "secondary"
+                                                ? "border-[#CC0166] bg-white text-[#CC0166] hover:bg-[#FFF1F6]"
+                                                : "border-[#E62E77] bg-[#E62E77] text-white hover:bg-[#CC0166]"
+                                        }`}
                                     >
                                         {button.text}
                                     </a>
