@@ -90,7 +90,7 @@ const EventsPoweredByUtshob = ({
       <div className="flex w-full flex-col gap-y-2">
 
         {title && (
-          <h2 className="mb-[10px] text-[22px] sm:text-3xl font-bold leading-[27px] tracking-normal text-[#111318]">
+          <h2 className="mb-[10px] text-[22px] sm:text-3xl font-bold leading-normal tracking-normal text-[#202B3C]">
             {title}
           </h2>
         )}

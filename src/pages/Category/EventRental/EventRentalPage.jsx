@@ -103,13 +103,14 @@ const decoratorHeroData = {
     title: 'Event Rental & Support Services for Weddings & Programs',
 
     description: [
-        'Arrange Pandal, event furniture, Chef and Waiter manpower, Crockery and Cookware for your wedding or program.',
-        'Define what you need, including quantities, setup and manpower requirements, instead of choosing a fixed package.',
+        'Arrange Pandal, event furniture, Chef and Waiter manpower, Crockery and Cookware for your wedding or program. Define what you need, including quantities, setup and manpower requirements, instead of choosing a fixed package.',
+
         'Let relevant partners bid against your requirements, compare complete offers and book through Utshob.',
     ],
 
     steps: [],
 
+    imageAspectRatio : "5/3",
     buttons: [
         {
             label: 'Get Decorator Quotations',

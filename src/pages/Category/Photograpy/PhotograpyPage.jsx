@@ -185,7 +185,7 @@ const photographyServices = [
         links: [
             {
                 label: "Explore Birthday Shoot",
-                href: "#explore",
+                href: "/photography-videography/birthday-photoshoot/",
             },
         ],
         icon: "camera",

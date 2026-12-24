@@ -7,7 +7,7 @@ import AuthHooks from '../Shared/Hook/AuthHooks';
 
 const DEFAULT_DATA = {
     title: 'Car Rental in Bangladesh',
-
+    subtitle: "",
     description: [
         "Find car rental services in Dhaka and across Bangladesh based on the trip or event you actually need. Define the vehicle, passenger, route and timing.",
         "Receive partner quotations.",
@@ -71,9 +71,13 @@ export default function CarRentalHero({ data = {} }) {
 
                     {/* Heading & Description */}
                     <div>
-                        <h1 className="mb-4 text-2xl font-bold leading-normal text-[#111318] sm:text-3xl lg:text-[40px] lg:leading-[1.3]">
+                        <h1 className="mb-1 sm:mb-3 text-2xl font-bold leading-normal text-[#111318] sm:text-3xl lg:text-[40px] lg:leading-[1.3]">
                             {title}
                         </h1>
+
+                        {data.subtitle && <h2 className="mb-4 text-xl font-bold leading-normal text-[#202B3C] sm:text-xl lg:text-[19px] ">
+                            {data?.subtitle}
+                        </h2>}
 
                         <div className="space-y-5">
                             {Array.isArray(description) ? (
@@ -95,7 +99,7 @@ export default function CarRentalHero({ data = {} }) {
 
                     {/* Process Steps */}
                     {steps?.length > 0 && (
-                        <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-xs font-semibold text-[#111318] sm:text-sm">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-xs font-semibold text-[#111318] sm:text-[13px] leading-relaxed">
                             {steps.map((step, index) => (
                                 <React.Fragment key={`${step}-${index}`}>
                                     <span>{step}</span>
@@ -132,8 +136,8 @@ export default function CarRentalHero({ data = {} }) {
                                     button.onClick?.();
                                 }}
                                 className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${button.variant === 'primary'
-                                        ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
-                                        : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
+                                    ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
+                                    : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
                                     }`}
                             >
                                 {button.label}

@@ -1,6 +1,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import "./MicrobusComparison.css";
+import { ArrowRight, Check } from "lucide-react";
 
 const defaultContent = {
     title: "Noah or HiAce - Which Should You Choose?",
@@ -26,6 +27,9 @@ const defaultContent = {
 
     itembg: "",
 
+    icon: "dot",
+
+    border : "",
     note:
         "Actual seating can vary by vehicle configuration, so confirm the capacity of the proposed vehicle.",
 };
@@ -95,20 +99,20 @@ export default function MicrobusComparison({
                 </p>
 
                 {/* Comparison Items */}
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                <div className={`grid grid-cols-1 gap-3 sm:grid-cols-2  ${data.icon != 'dot' ? 'lg:grid-cols-4' : "lg:grid-cols-3"}`}>
                     {comparisonItems.map((item, index) => (
                         <div
                             key={`${item}-${index}`}
                             style={{
                                 "--item-delay": `${index * 100}ms`,
                             }}
-                            className={`mc-item  flex min-h-[48px] items-center rounded-[12px] ${data.itembg || "bg-white"
-                                } px-4 py-4 text-xs font-semibold text-[#202536] sm:min-h-[52px] sm:text-base ${styles.item || ""
+                            className={`mc-item  ${data.border || ''} flex min-h-[48px] items-center rounded-[12px] ${data.itembg || "bg-white"
+                                } px-4 py-4 text-xs font-semibold text-[#202536] sm:min-h-[52px] sm:text-[15px] ${styles.item || ""
                                 }`}
                         >
-                            <span className="mc-bullet mr-2 text-2xl font-bold leading-none text-[#E62E77]">
+                            {data.icon == 'dot' ? <span className="mc-bullet mr-2 text-2xl font-bold leading-none text-[#E62E77]">
                                 •
-                            </span>
+                            </span> : <Check className="mr-3 text-[#E62E77] text-base" size={20}/>}
 
                             {item}
                         </div>

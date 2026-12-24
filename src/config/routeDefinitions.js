@@ -35,6 +35,7 @@ export const homeRoutes = [
     { path: 'wedding-photography', file: './pages/Category/Photograpy/WeddingPhotography.jsx', id: 'photography' },
 
     { path: 'wedding-shoot', file: './pages/Category/Photograpy/WeddingShoot.jsx', id: 'WeddingShoot' },
+    { path: '/photography-videography/birthday-photoshoot/', file: './pages/Category/Photograpy/BirthdayShoot/BirthdayShootPage.jsx', id: 'brithday_shoot' },
 
 
     //event rental
