@@ -5,6 +5,7 @@ import { FiArrowRight } from "react-icons/fi";
 const defaultContent = {
     title: "Related Car Rental Services",
 
+    subtitle: "",
     links: [
         {
             label: "HiAce Car Rental",
@@ -44,10 +45,20 @@ export default function RelatedServices({
                 {/* Heading */}
                 {data.title && (
                     <h2
-                        className={`mb-5 text-xl font-bold leading-relaxed text-[#202536] sm:text-2xl lg:text-3xl ${styles.title || ""
+                        className={`mb-2 text-xl font-bold leading-relaxed text-[#202536] sm:text-2xl lg:text-3xl ${styles.title || ""
                             }`}
                     >
                         {data.title}
+                    </h2>
+                )}
+
+
+                {/* Heading */}
+                {data.subtitle && (
+                    <h2
+                        className={`mb-3 text-sm  leading-relaxed text-[#596477] sm:text-base `}
+                    >
+                        {data.subtitle}
                     </h2>
                 )}
 

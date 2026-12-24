@@ -10,7 +10,7 @@ const ExploreMorePortfolios = ({
 
     buttonText = 'See More Portfolios in App',
 
-    onClick,
+
 }) => {
     return (
         <section className="w-full rounded-2xl  ">
@@ -29,9 +29,10 @@ const ExploreMorePortfolios = ({
 
                     {/* CTA Button */}
                     <div className="mt-5">
-                        <button
-                            type="button"
-                            onClick={onClick}
+                        <a
+                            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                            target="_blank"
+                            rel="noopener noreferrer"
                             className="group inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#E62E77] px-8 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D81B60] hover:shadow-md"
                         >
                             {buttonText}
@@ -40,7 +41,7 @@ const ExploreMorePortfolios = ({
                                 size={16}
                                 className="transition-transform duration-300 group-hover:translate-x-1"
                             />
-                        </button>
+                        </a>
                     </div>
 
                 </div>

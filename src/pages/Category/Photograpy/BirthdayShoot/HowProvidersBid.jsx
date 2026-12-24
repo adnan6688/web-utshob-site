@@ -78,7 +78,7 @@ export default function HowProvidersBid({
                     {content.steps?.map((step, index) => (
                         <div
                             key={`${step.number}-${index}`}
-                            className={`min-w-0 rounded-xl ${content.bg || "bg-[#F5F6F8]"} px-4 py-3`}                        >
+                            className={`min-w-0 border border-[#E3E7ED] rounded-xl ${content.bg || "bg-[#F5F6F8]"} px-4 py-3`}                        >
                             <span className="mb-2 block text-base font-bold text-[#D83C88] sm:text-lg">
                                 {step.number}
                             </span>

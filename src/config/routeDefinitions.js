@@ -37,6 +37,13 @@ export const homeRoutes = [
     { path: 'wedding-shoot', file: './pages/Category/Photograpy/WeddingShoot.jsx', id: 'WeddingShoot' },
     { path: '/photography-videography/birthday-photoshoot/', file: './pages/Category/Photograpy/BirthdayShoot/BirthdayShootPage.jsx', id: 'brithday_shoot' },
 
+    { path: '/photography-videography/baby-kids/', file: './pages/Category/Photograpy/KidsShoot/KidsShootPage.jsx', id: 'kids_shoot' },
+
+    { path: '/photography-videography/lifestyle-photography/', file: './pages/Category/Photograpy/LifeStyleShoot/LifeStyleShoot.jsx', id: 'life_style_shoot' },
+
+   
+
+
 
     //event rental
 

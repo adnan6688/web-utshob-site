@@ -8,6 +8,7 @@ import AuthHooks from '../Shared/Hook/AuthHooks';
 const DEFAULT_DATA = {
     title: 'Car Rental in Bangladesh',
     subtitle: "",
+    imagePosition : "",
     description: [
         "Find car rental services in Dhaka and across Bangladesh based on the trip or event you actually need. Define the vehicle, passenger, route and timing.",
         "Receive partner quotations.",
@@ -160,8 +161,7 @@ export default function CarRentalHero({ data = {} }) {
                             title={imageTitle}
                             loading="lazy"
                             decoding="async"
-                            className="absolute inset-0 h-full w-full object-cover"
-                        />
+                            className={`absolute inset-0 h-full w-full object-cover ${data.imagePosition || "object-center"}`} />
                     </div>
                 </div>
 

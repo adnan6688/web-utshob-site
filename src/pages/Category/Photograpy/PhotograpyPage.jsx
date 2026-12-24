@@ -33,12 +33,12 @@ import Path from '../../../Components/Shared/Path';
 const PHOTOGRAPHY_HERO_DATA = {
     title: 'Photography & Videography',
 
-description: [
-    "Find photography and videography services in Dhaka based on what you actually need.",
-    "Define your exact requirements.",
-    "Receive quotations from relevant service providers.",
-    "Compare price, service scope, deliverables, portfolios, ratings and reviews before you choose."
-],
+    description: [
+        "Find photography and videography services in Dhaka based on what you actually need.",
+        "Define your exact requirements.",
+        "Receive quotations from relevant service providers.",
+        "Compare price, service scope, deliverables, portfolios, ratings and reviews before you choose."
+    ],
     steps: [
         'Define Your Requirement',
         'Relevant Providers Bid',
@@ -145,7 +145,7 @@ const photographyServices = [
         links: [
             {
                 label: "Explore Baby & Kids Photography",
-                href: "#explore",
+                href: "/photography-videography/baby-kids/",
             },
         ],
         icon: "camera",
@@ -227,7 +227,7 @@ const photographyServices = [
         links: [
             {
                 label: "Explore Lifestyle Photography",
-                href: "#explore",
+                href: "/photography-videography/lifestyle-photography/",
             },
         ],
         icon: "camera",
@@ -599,7 +599,7 @@ const photographyCompleteEventServices = [
         image: "/images/event/hall.webp",
         imageAlt: "Wedding and event decoration services",
         placeholderBg: "bg-[#FFF0F5]",
-        link : "event-decoration"
+        link: "event-decoration"
     },
     {
         id: 2,
@@ -609,7 +609,7 @@ const photographyCompleteEventServices = [
         image: "/images/car/car.webp",
         imageAlt: "Wedding and event car rental services",
         placeholderBg: "bg-[#F0F8FF]",
-        link : "car-rental"
+        link: "car-rental"
     },
     {
         id: 3,
@@ -619,7 +619,7 @@ const photographyCompleteEventServices = [
         image: "/images/band/bandParty.webp",
         imageAlt: "Rides and band party services",
         placeholderBg: "bg-[#FFF0F5]",
-        link : "palki-rides-bands/"
+        link: "palki-rides-bands/"
     },
     {
         id: 4,
@@ -629,7 +629,7 @@ const photographyCompleteEventServices = [
         image: "/images/cake/cake.webp",
         imageAlt: "Customized cakes for special occasions",
         placeholderBg: "bg-[#F0F8FF]",
-        link : "cake"
+        link: "cake"
     },
     {
         id: 5,
@@ -639,7 +639,7 @@ const photographyCompleteEventServices = [
         image: "/images/event/evenRental.webp",
         imageAlt: "Event rental equipment and support services",
         placeholderBg: "bg-[#FFF0F5]",
-        link : "event-rental"
+        link: "event-rental"
     },
 ];
 
@@ -771,70 +771,70 @@ const photographyFaqsBn = [
 
 // eslint-disable-next-line react-refresh/only-export-components
 export const meta = () => {
-  const title =
-    "Photography & Videography in Dhaka | Compare Quotes | Utshob";
+    const title =
+        "Photography & Videography in Dhaka | Compare Quotes | Utshob";
 
-  const description =
-    "Find photography and videography services in Dhaka. Define your requirements, receive provider quotations and compare portfolios, ratings and service scope with Utshob.";
+    const description =
+        "Find photography and videography services in Dhaka. Define your requirements, receive provider quotations and compare portfolios, ratings and service scope with Utshob.";
 
-  const canonical =
-    "https://www.utshob.xyz/photography-videography/";
+    const canonical =
+        "https://www.utshob.xyz/photography-videography/";
 
-  return [
-    { title },
-    {
-      name: "description",
-      content: description,
-    },
-    {
-      name: "robots",
-      content: "index, follow",
-    },
-    {
-      tagName: "link",
-      rel: "canonical",
-      href: canonical,
-    },
-    {
-      property: "og:type",
-      content: "website",
-    },
-    {
-      property: "og:title",
-      content: title,
-    },
-    {
-      property: "og:description",
-      content: description,
-    },
-    {
-      property: "og:url",
-      content: canonical,
-    },
-    {
-      property: "og:site_name",
-      content: "Utshob",
-    },
-    {
-      name: "twitter:card",
-      content: "summary_large_image",
-    },
-    {
-      name: "twitter:title",
-      content: title,
-    },
-    {
-      name: "twitter:description",
-      content: description,
-    },
-  ];
+    return [
+        { title },
+        {
+            name: "description",
+            content: description,
+        },
+        {
+            name: "robots",
+            content: "index, follow",
+        },
+        {
+            tagName: "link",
+            rel: "canonical",
+            href: canonical,
+        },
+        {
+            property: "og:type",
+            content: "website",
+        },
+        {
+            property: "og:title",
+            content: title,
+        },
+        {
+            property: "og:description",
+            content: description,
+        },
+        {
+            property: "og:url",
+            content: canonical,
+        },
+        {
+            property: "og:site_name",
+            content: "Utshob",
+        },
+        {
+            name: "twitter:card",
+            content: "summary_large_image",
+        },
+        {
+            name: "twitter:title",
+            content: title,
+        },
+        {
+            name: "twitter:description",
+            content: description,
+        },
+    ];
 };
 
 
 export default function PhotograpyPage() {
 
     const sectionClass =
-  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+        'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
     return (
         <div id='photography-videography'>
 
@@ -865,7 +865,7 @@ export default function PhotograpyPage() {
 
             <PhotographyRequirement
                 onGetQuotations={() => {
-                    
+
                 }}
             />
 
@@ -879,10 +879,10 @@ export default function PhotograpyPage() {
             <div className={`${sectionClass} my-5 sm:my-10`}>
                 <EventCoverageOptions
                     onOptionChange={() => {
-                        
+
                     }}
                     onButtonClick={() => {
-                        
+
                     }}
                 />
             </div>

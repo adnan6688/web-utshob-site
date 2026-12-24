@@ -4,6 +4,8 @@ import "./../../style/EventDecorWhyChoose.css";
 
 const EventDecorWhyChoose = ({
   title = "Why Choose Utshob for Event Decoration?",
+  subtitle = "",
+  columns = "",
   cards = [
     {
       id: 1,
@@ -73,29 +75,32 @@ const EventDecorWhyChoose = ({
   return (
     <section
       ref={sectionRef}
-      className={`why-choose-section ${
-        isVisible ? "why-choose-visible" : ""
-      }`}
+      className={`why-choose-section ${isVisible ? "why-choose-visible" : ""
+        }`}
     >
       <div>
         {/* Section Title */}
-        <h2 className="why-choose-heading text-2xl md:text-3xl font-bold text-[#111318] mb-10">
+        <h2 className="why-choose-heading text-2xl md:text-3xl font-bold text-[#111318] mb-4">
           {title}
         </h2>
 
+        {subtitle && <h2 className="text-sm md:text-[17px]  text-[#596477] mb-4">
+          {subtitle}
+        </h2>}
+
         {/* Top 6 Grid Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+        <div className={`grid grid-cols-1 md:grid-cols-2 ${columns ? 'lg:grid-cols-4' : "lg:grid-cols-3"} gap-6 mb-6`}>
           {cards.map((card, index) => (
             <div
               key={card.id || index}
               style={{ "--why-index": index }}
-              className="why-choose-card bg-white rounded-[10px] px-5 py-6 border border-t-3 border-t-[#E62E77] border-x-[#E2E6EB] border-b-[#E2E6EB] flex flex-col justify-start min-h-[190px]"
+              className="why-choose-card bg-white rounded-[10px] px-5 py-6 border border-t-3 border-t-[#E62E77] border-x-[#E2E6EB] border-b-[#E2E6EB] flex flex-col justify-start "
             >
               <h3 className="why-choose-card-title text-[15px] font-bold text-[#111318] mb-3 leading-[22px] tracking-normal">
                 {card.title}
               </h3>
 
-              <p className="why-choose-card-description text-[#59606C] text-[14px] leading-[23px]">
+              <p className="why-choose-card-description text-[#59606C] text-base leading-[23px]">
                 {card.description}
               </p>
             </div>
