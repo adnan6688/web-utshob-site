@@ -1,7 +1,6 @@
 
 import React from 'react';
 import { FaArrowRight } from 'react-icons/fa6';
-import gari from '../../../public/images/car/car-rental-hero.webp';
 import Button from '../Shared/Button';
 import AuthHooks from '../Shared/Hook/AuthHooks';
 
@@ -35,7 +34,7 @@ const DEFAULT_DATA = {
         },
     ],
 
-    image: gari,
+    image: '/images/car/car-rental-hero.webp',
     imageAlt:
         'Car rental vehicles in Bangladesh for events, weddings and transportation',
     imageTitle: 'Car Rental Services in Bangladesh - Utshob.xyz',
