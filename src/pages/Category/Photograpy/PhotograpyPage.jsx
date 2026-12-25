@@ -211,7 +211,7 @@ const photographyServices = [
         links: [
             {
                 label: "Explore Corporate Photography",
-                href: "#explore",
+                href: "/photography-videography/corporate-photography/",
             },
         ],
         icon: "camera",

@@ -99,16 +99,16 @@ const EventsPoweredByUtshob = ({
           {stats.map((stat, index) => (
             <div
               key={index}
-              className="flex min-h-[72px] flex-col bg-white justify-center rounded-lg border border-[#D1D5DB] px-3.5 py-3.5"
+              className="flex min-h-[72px] flex-col bg-white items-center rounded-lg border border-[#D1D5DB] px-3.5 py-3.5"
             >
-              <h3 className="mb-1 text-[24px] sm:text-3xl font-semibold leading-7 tracking-normal text-[#111318]">
+              <h3 className="mb-1 text-[24px] sm:text-3xl font-semibold leading-7 tracking-normal text-[#E62E77]">
                 <AnimatedCounter
                   value={stat.value}
                   duration={duration}
                 />
               </h3>
 
-              <p className="text-[14px]  sm:text-[18px] font-semibold leading-[18px] text-[#111318]">
+              <p className="text-[14px]  sm:text-[15px] font-semibold leading-[18px] text-[#202B3C]">
                 {stat.label}
               </p>
             </div>

@@ -114,7 +114,7 @@ const EventDecorWhyChoose = ({
                             style={{ "--why-index": index }}
                             className="why-choose-card bg-white rounded-[10px] px-5 py-6 border border-t-3 border-t-[#E62E77] border-x-[#E2E6EB] border-b-[#E2E6EB] flex flex-col justify-start"
                         >
-                            <h3 className="why-choose-card-title text-[15px] font-bold text-[#111318] mb-3 leading-[22px] tracking-normal">
+                            <h3 className="why-choose-card-title text-[17px] font-bold text-[#111318] mb-3 leading-relaxed tracking-normal">
                                 {card.title}
                             </h3>
 

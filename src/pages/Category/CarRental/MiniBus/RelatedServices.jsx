@@ -1,11 +1,10 @@
-
 import React from "react";
 import { FiArrowRight } from "react-icons/fi";
 
 const defaultContent = {
     title: "Related Car Rental Services",
-
     subtitle: "",
+    column: 4,
     links: [
         {
             label: "HiAce Car Rental",
@@ -26,6 +25,15 @@ const defaultContent = {
     ],
 };
 
+const columnClasses = {
+    1: "lg:grid-cols-1",
+    2: "lg:grid-cols-2",
+    3: "lg:grid-cols-3",
+    4: "lg:grid-cols-4",
+    5: "lg:grid-cols-5",
+    6: "lg:grid-cols-6",
+};
+
 export default function RelatedServices({
     content = {},
     className = "",
@@ -41,36 +49,34 @@ export default function RelatedServices({
             className={`related-services-section w-full bg-white ${className}`}
         >
             <div className="w-full">
-
-                {/* Heading */}
                 {data.title && (
                     <h2
-                        className={`mb-2 text-xl font-bold leading-relaxed text-[#202536] sm:text-2xl lg:text-3xl ${styles.title || ""
-                            }`}
+                        className={`mb-2 text-xl font-bold leading-relaxed text-[#202536] sm:text-2xl lg:text-3xl ${
+                            styles.title || ""
+                        }`}
                     >
                         {data.title}
                     </h2>
                 )}
 
-
-                {/* Heading */}
                 {data.subtitle && (
-                    <h2
-                        className={`mb-3 text-sm  leading-relaxed text-[#596477] sm:text-base `}
-                    >
+                    <p className="mb-3 text-sm leading-relaxed text-[#596477] sm:text-base">
                         {data.subtitle}
-                    </h2>
+                    </p>
                 )}
 
-                {/* Related Links */}
-                <div className="grid grid-cols-1 gap-x-5 gap-y-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-x-8">
-
+                <div
+                    className={`grid grid-cols-1 gap-x-5 gap-y-4 sm:grid-cols-2 ${
+                        columnClasses[data.column] || "lg:grid-cols-4"
+                    } lg:gap-x-8`}
+                >
                     {data.links?.map((link, index) => (
                         <a
                             key={link.href || index}
                             href={link.href}
-                            className={`related-service-link group inline-flex w-fit items-center gap-1 border-b border-[#CC0166]  text-sm font-medium text-[#CC0166] ${styles.link || ""
-                                }`}
+                            className={`related-service-link group inline-flex w-fit items-center gap-1 border-b border-[#CC0166] text-sm font-medium text-[#CC0166] ${
+                                styles.link || ""
+                            }`}
                         >
                             <span className="text-[17px]">
                                 {link.label}
@@ -82,7 +88,6 @@ export default function RelatedServices({
                             />
                         </a>
                     ))}
-
                 </div>
             </div>
         </section>
