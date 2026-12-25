@@ -601,6 +601,86 @@ const defaultDataForServiceProviders = {
         },
     ],
 };
+
+
+
+
+// eslint-disable-next-line react-refresh/only-export-components
+export const meta = () => {
+    const title =
+        "Corporate Photography in Dhaka | Compare Providers | Utshob";
+
+    const description =
+        "Find corporate photography and videography providers in Dhaka for events, teams and business content. Compare quotations, portfolios and deliverables.";
+
+    const canonical =
+        "https://www.utshob.xyz/photography-videography/corporate-photography/";
+
+    return [
+        { title },
+        {
+            name: "description",
+            content: description,
+        },
+        {
+            name: "robots",
+            content: "index, follow",
+        },
+        {
+            tagName: "link",
+            rel: "canonical",
+            href: canonical,
+        },
+        {
+            property: "og:type",
+            content: "website",
+        },
+        {
+            property: "og:title",
+            content: title,
+        },
+        {
+            property: "og:description",
+            content: description,
+        },
+        {
+            property: "og:url",
+            content: canonical,
+        },
+        {
+            property: "og:site_name",
+            content: "Utshob.xyz",
+        },
+        {
+            property: "og:image",
+            content: "YOUR_VERIFIED_CORPORATE_HERO_IMAGE_URL",
+        },
+        {
+            property: "og:image:alt",
+            content: "Business team posing together in an office",
+        },
+        {
+            name: "twitter:card",
+            content: "summary_large_image",
+        },
+        {
+            name: "twitter:title",
+            content: title,
+        },
+        {
+            name: "twitter:description",
+            content: description,
+        },
+        {
+            name: "twitter:image",
+            content: "YOUR_VERIFIED_CORPORATE_HERO_IMAGE_URL",
+        },
+        {
+            name: "twitter:image:alt",
+            content: "Business team posing together in an office",
+        },
+    ];
+};
 export default function CorporateShootPage() {
 
     const sectionClass =
