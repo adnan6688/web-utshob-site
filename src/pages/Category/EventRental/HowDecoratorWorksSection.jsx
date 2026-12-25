@@ -32,39 +32,87 @@ const defaultSteps = [
     },
 ];
 
+const badgeClasses = {
+    white: "bg-[#E62E77] text-white",
+    pink: "bg-[#E62E77] text-white",
+    blue: "bg-white text-[#202534]",
+};
+
 const HowDecoratorWorksSection = ({
-    steps = defaultSteps,
+    steps,
     title = "How Event Rental Works on Utshob",
     subtitle = "Define requirements - Partners bid - Compare complete offers - Book.",
-
+    columns = 4,
 }) => {
-    return (
-        <section
-            className={``}
-        >
-            <div className="">
+    // Support both old array and new object structure
+    const sectionTitle = Array.isArray(steps)
+        ? title
+        : steps?.title || title;
 
+    const sectionSubtitle = Array.isArray(steps)
+        ? subtitle
+        : steps?.subtitle || subtitle;
+
+    const sectionSteps = Array.isArray(steps)
+        ? steps
+        : steps?.steps || defaultSteps;
+
+    const columnClasses = {
+        1: "grid-cols-1",
+        2: "grid-cols-1 sm:grid-cols-2",
+        3: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3",
+        4: "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4",
+    };
+
+    return (
+        <section>
+            <div>
                 {/* Section Heading */}
                 <div className="mb-6 sm:mb-7">
                     <h2 className="text-2xl font-bold leading-tight tracking-normal text-[#202534] sm:text-3xl">
-                        {title}
+                        {sectionTitle}
                     </h2>
 
-                    <p className="mt-2 text-xs leading-6 text-[#747984] sm:text-sm">
-                        {subtitle}
-                    </p>
+                    {sectionSubtitle && (
+                        <p className="mt-2 text-xs leading-6 text-[#747984] sm:text-sm">
+                            {sectionSubtitle}
+                        </p>
+                    )}
                 </div>
 
                 {/* Steps Grid */}
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:gap-4">
-                    {steps.map((step) => (
+                <div
+                    className={`
+                        grid ${columnClasses[columns] || columnClasses[4]}
+                        gap-3 lg:gap-4
+                    `}
+                >
+                    {sectionSteps.map((step, index) => (
                         <article
-                            key={step.id}
-                            className="flex min-h-[145px] flex-col rounded-xl border border-[#E9EDF0] bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-md sm:min-h-[155px] sm:p-5"
+                            key={step.id || step.stepNumber || step.number || index}
+                            className={`
+                                flex min-h-[145px] flex-col rounded-xl
+                                border border-[#E9EDF0] bg-white p-4
+                                transition-all duration-300
+                                hover:-translate-y-1 hover:shadow-md
+                                sm:min-h-[155px] sm:p-5
+                                ${step.highlight ? "bg-[#ECF8FF] border-[#D5EAF7]" : ""}
+                            `}
                         >
                             {/* Step Number */}
-                            <span className="text-xl font-bold leading-none text-[#E62E77] sm:text-2xl">
-                                {step.number}
+                            <span
+                                className={`
+                                    flex h-6 w-8 items-center justify-center
+                                    rounded-full text-xs font-bold
+                                    sm:text-sm
+                                    ${
+                                        step.variant
+                                            ? badgeClasses[step.variant] || badgeClasses.white
+                                            : "bg-transparent text-[#E62E77] text-xl sm:text-2xl"
+                                    }
+                                `}
+                            >
+                                {step.stepNumber || step.number || String(index + 1).padStart(2, "0")}
                             </span>
 
                             {/* Step Title */}
