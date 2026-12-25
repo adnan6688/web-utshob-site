@@ -101,7 +101,7 @@ const BabyKidsPortfolio = ({
                                         duration-500
                                         ease-out
                                         group-hover:scale-105
-                                         object-[center_35%]
+                                         object-[center_45%]
                                     "
                                 />
                             </div>
