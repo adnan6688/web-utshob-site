@@ -51,7 +51,7 @@ const defaultDataEventAppp = {
     subtitle: "Plan event services your way",
 
     description:
-        "Share your requirements, review relevant providers and choose services that suit your event.",
+        "অনুষ্ঠানের তারিখ, স্থান ও প্রয়োজনীয় সার্ভিস জানিয়ে কোটেশন তুলনা করুন, তারপর আপনার পছন্দের প্রোভাইডার বুক করুন।",
 
     processTitle: [
         "One Request",
@@ -61,7 +61,7 @@ const defaultDataEventAppp = {
     ],
 
     processDescription:
-        "অনুষ্ঠানের তারিখ, স্থান ও প্রয়োজনীয় সার্ভিস জানিয়ে কোটেশন তুলনা করুন, তারপর আপনার পছন্দের প্রোভাইডার বুক করুন।",
+        "Share your requirements, review relevant providers and choose services that suit your event",
 
     buttonText: "Define Requirements",
     buttonLink:

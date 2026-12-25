@@ -72,7 +72,10 @@ export const homeRoutes = [
 
     // planner
     { path: 'event-planning', file: './pages/Planner/EventPlanner/EventPlannerPage.jsx', id: 'event_planner' },
+    { path: 'birthday-party-planning', file: './pages/Planner/BirthdayPlanner/BirthdayPlannerPage.jsx', id: 'birthday_planner' },
 
+
+    
 ];
 
 
