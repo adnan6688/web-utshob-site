@@ -135,7 +135,7 @@ const defaultDataExploreCorporateServices = {
             links: [
                 {
                     label: "Corporate photography",
-                    href: "",
+                    href: "/photography-videography/corporate-photography/",
                 },
             ],
         },

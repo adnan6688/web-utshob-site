@@ -122,7 +122,7 @@ export default function HowProvidersBid({
                             </h3>
 
                             {/* Step Description */}
-                            <p className="mt-1 text-xs leading-5 text-[#747B87] sm:text-base">
+                            <p className="mt-1 text-xs leading-5 text-[#626773] sm:text-sm">
                                 {step.description}
                             </p>
 

@@ -20,7 +20,7 @@ export const CATEGORY_ROUTE = (categoryKey) => {
 
 export const PLANNER_ROUTE = (plannerKey) => {
   const routes = {
-    'event-planner': '/',
+    'event-planner': '/event-planning',
     'wedding-planner': '/',
     'birthday-planner': '/',
     'corporate-event-management': '/corporate-event-management',

@@ -69,6 +69,10 @@ export const homeRoutes = [
     { path: 'cake', file: './pages/Category/Cake/CakePage.jsx', id: 'cake-section' },
 
 
+
+    // planner
+    { path: 'event-planning', file: './pages/Planner/EventPlanner/EventPlannerPage.jsx', id: 'event_planner' },
+
 ];
 
 

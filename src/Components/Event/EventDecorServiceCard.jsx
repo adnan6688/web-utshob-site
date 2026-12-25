@@ -22,7 +22,8 @@ const EventDecorServiceCard = ({
   return (
     <div className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E6EB] bg-white shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.07)]">
       {/* Image Area */}
-      <div className="relative aspect-[5/3] w-full overflow-hidden bg-[#F8F8F8]">
+  
+      <div className="relative h-[180px] w-full shrink-0 overflow-hidden bg-[#F8F8F8] sm:h-[200px]">
         <img
           src={image}
           alt={imageAlt || title}
@@ -31,9 +32,8 @@ const EventDecorServiceCard = ({
           className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
         />
       </div>
-
       {/* Content Area */}
-      <div className="flex flex-grow flex-col justify-between p-2 sm:p-5">
+      <div className="flex flex-grow flex-col justify-between p-2 sm:p-4">
         <div>
           <h3 className="mb-2 text-[14px] font-semibold leading-normal text-[#111318] sm:text-[18px]">
             {title}
@@ -56,7 +56,8 @@ const EventDecorServiceCard = ({
                 <a
                   key={index}
                   href={href}
-                  className="inline-block text-left text-xs   font-semibold leading-[16px] text-[#E62E77] hover:underline sm:text-[14px]"
+                  target="_blank"
+                  className="inline-block text-left text-xs   font-semibold leading-[16px] text-[#E62E77] underline sm:text-[14px]"
                 >
                   {label}
                 </a>

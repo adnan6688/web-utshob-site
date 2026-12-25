@@ -99,7 +99,7 @@ const EventsPoweredByUtshob = ({
           {stats.map((stat, index) => (
             <div
               key={index}
-              className="flex min-h-[72px] flex-col bg-white items-center rounded-lg border border-[#D1D5DB] px-3.5 py-3.5"
+              className="flex min-h-[72px] flex-col bg-white items-center rounded-xl border border-[#D1D5DB] px-3.5 py-4"
             >
               <h3 className="mb-1 text-[24px] sm:text-3xl font-semibold leading-7 tracking-normal text-[#E62E77]">
                 <AnimatedCounter
