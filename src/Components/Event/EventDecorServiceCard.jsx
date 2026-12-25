@@ -7,6 +7,8 @@ const EventDecorServiceCard = ({
   imageAlt,
   linkText,
   link,
+  imagePosition = "",
+  imageFit = "",
   links: oldLinks,
 }) => {
   const cardLinks = Array.isArray(link) && link.length > 0
@@ -22,14 +24,18 @@ const EventDecorServiceCard = ({
   return (
     <div className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E6EB] bg-white shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.07)]">
       {/* Image Area */}
-  
+
       <div className="relative h-[180px] w-full shrink-0 overflow-hidden bg-[#F8F8F8] sm:h-[200px]">
         <img
           src={image}
           alt={imageAlt || title}
           loading="lazy"
           decoding="async"
-          className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+          style={{
+            objectPosition: imagePosition || 'center',
+            objectFit: imageFit || 'cover',
+          }}
+          className="absolute inset-0 h-full w-full transition-transform duration-500 group-hover:scale-105"
         />
       </div>
       {/* Content Area */}

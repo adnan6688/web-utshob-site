@@ -197,6 +197,9 @@ const EventServicesSection = ({ data = defaultData }) => {
                                 bgType={service.bgType}
                                 image={service.image}
                                 imageAlt={service.imageAlt}
+                                imagePosition={service.imagePosition || ""}
+                                imageFit={service.imageFit || ""}
+
                                 linkText={
                                     service.linkText ||
                                     `View ${service.title}`

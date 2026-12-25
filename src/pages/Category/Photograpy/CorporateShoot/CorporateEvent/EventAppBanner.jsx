@@ -68,7 +68,7 @@ export default function EventAppBanner({
                                     <span>{item}</span>
 
                                     {index !== content.processTitle.length - 1 && (
-                                        <FiArrowRight className="shrink-0 text-[#E62E77]" />
+                                        <FiArrowRight className="shrink-0 " />
                                     )}
                                 </React.Fragment>
                             ))
