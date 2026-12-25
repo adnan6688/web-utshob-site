@@ -19,6 +19,7 @@ const defaultData = {
             image: '/images/event/stageDecor.webp',
             imageAlt: 'Wedding stage decoration',
             link: '/event-decoration-wedding-stage',
+            links: []
         },
         {
             id: 2,
@@ -27,6 +28,7 @@ const defaultData = {
             image: '/images/event/holud.webp',
             imageAlt: 'Holud stage decoration',
             link: '/event-decoration/event-decor-holud-stage',
+            links: []
         },
         {
             id: 3,
@@ -35,6 +37,7 @@ const defaultData = {
             image: '/images/event/birthday.webp',
             imageAlt: 'Birthday decoration',
             link: '',
+            links: []
         },
         {
             id: 4,
@@ -43,6 +46,7 @@ const defaultData = {
             image: '/images/event/bedDecor.webp',
             imageAlt: 'Basor ghor decoration',
             link: '',
+            links: []
         },
         {
             id: 5,
@@ -51,6 +55,7 @@ const defaultData = {
             image: '/images/event/carDecor.webp',
             imageAlt: 'Wedding car decoration',
             link: 'car-rental/decoratore-car-rental',
+            links: []
         },
         {
             id: 6,
@@ -59,6 +64,7 @@ const defaultData = {
             image: '/images/event/entrygate.webp',
             imageAlt: 'Wedding gate decoration',
             link: '',
+            links: []
         },
         {
             id: 7,
@@ -67,6 +73,7 @@ const defaultData = {
             image: '/images/event/carpet.webp',
             imageAlt: 'Wedding walkway decoration',
             link: '',
+            links: []
         },
         {
             id: 8,
@@ -75,6 +82,7 @@ const defaultData = {
             image: '/images/event/stage.webp',
             imageAlt: 'Wedding head table decoration',
             link: '',
+            links: []
         },
         {
             id: 9,
@@ -83,6 +91,7 @@ const defaultData = {
             image: '/images/event/mehedi.webp',
             imageAlt: 'Mehendi stage decoration',
             link: '/event-decoration/event-decor-mehedi-stage',
+            links: []
         },
         {
             id: 10,
@@ -91,6 +100,7 @@ const defaultData = {
             image: '/images/event/kunjo.webp',
             imageAlt: 'Kunjo decoration',
             link: '',
+            links: []
         },
         {
             id: 11,
@@ -99,6 +109,7 @@ const defaultData = {
             image: '/images/event/photo.webp',
             imageAlt: 'Event photo booth',
             link: '',
+            links: []
         },
         {
             id: 12,
@@ -107,6 +118,7 @@ const defaultData = {
             image: '/images/event/circlephoto.webp',
             imageAlt: '360 photo booth rental',
             link: '',
+            links: []
         },
     ],
 };
@@ -154,7 +166,7 @@ const EventServicesSection = ({ data = defaultData }) => {
 
                 {/* Section Header */}
                 <div className="mb-6 sm:mb-8">
-                    <h2 className="mb-2 text-2xl font-bold leading-tight tracking-normal text-[#111318] sm:text-3xl sm:leading-[42px]">
+                    <h2 className="mb-2 text-2xl font-bold leading-relaxed tracking-normal text-[#111318] sm:text-3xl sm:leading-[42px]">
                         {content.title}
                     </h2>
 
@@ -190,6 +202,7 @@ const EventServicesSection = ({ data = defaultData }) => {
                                     `View ${service.title}`
                                 }
                                 link={service.link}
+                                links={service.links}
                             />
                         </div>
                     ))}

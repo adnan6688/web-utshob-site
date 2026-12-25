@@ -15,16 +15,19 @@ const defaultData = {
             number: "1",
             title: "Define coverage",
             description: "Date, venue and coverage hours.",
+            link: {}
         },
         {
             number: "2",
             title: "Specify outputs",
             description: "Photo, video or both, editing and delivery.",
+            link: {}
         },
         {
             number: "3",
             title: "Receive quotations",
             description: "Relevant providers bid on the same requirement.",
+            link: {}
         },
     ],
 
@@ -62,7 +65,7 @@ export default function HowProvidersBid({
             <div>
                 {/* Heading */}
                 <div className="mb-5">
-                    <h2 className="text-2xl font-bold leading-normal text-[#202536] sm:text-3xl">
+                    <h2 className="text-xl font-bold leading-normal text-[#202536] sm:text-3xl">
                         {content.title}
                     </h2>
 
@@ -122,6 +125,16 @@ export default function HowProvidersBid({
                             <p className="mt-1 text-xs leading-5 text-[#747B87] sm:text-base">
                                 {step.description}
                             </p>
+
+                            {step.link?.linkText && (
+                                <a
+                                    href={step.link.link || "#"}
+                                    className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#E62E77] transition-colors hover:text-[#D81B60]"
+                                >
+                                    {step.link.linkText}
+                                    <ArrowRight size={16} />
+                                </a>
+                            )}
                         </div>
                     ))}
                 </div>

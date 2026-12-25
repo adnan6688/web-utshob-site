@@ -48,6 +48,8 @@ export const homeRoutes = [
     { path: '/photography-videography/corporate-photography/', file: './pages/Category/Photograpy/CorporateShoot/CorporateShootPage.jsx', id: 'CorporateShoot_section' },
     { path: '/photography-videography/product-photography/', file: './pages/Category/Photograpy/ProductShoot/ProductShootPage.jsx', id: 'product_shoot' },
 
+    { path: '/corporate-event-management', file: './pages/Category/Photograpy/CorporateShoot/CorporateEvent/CorporateEventpage.jsx', id: 'CorporateShoot_Event_section' },
+
 
 
 

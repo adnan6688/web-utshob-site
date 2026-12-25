@@ -1,5 +1,4 @@
-
-import React from 'react';
+import React from "react";
 
 const EventDecorServiceCard = ({
   title,
@@ -7,43 +6,71 @@ const EventDecorServiceCard = ({
   image,
   imageAlt,
   linkText,
-  link
+  link,
+  links: oldLinks,
 }) => {
-  return (
-    <div className="bg-white rounded-xl border border-[#E2E6EB] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.07)] transition-all duration-300 flex flex-col overflow-hidden">
+  const cardLinks = Array.isArray(link) && link.length > 0
+    ? link
+    : Array.isArray(oldLinks) && oldLinks.length > 0
+      ? oldLinks
+      : typeof link === "object" && link !== null
+        ? [link]
+        : link
+          ? [{ linkText: linkText || `View ${title}`, link }]
+          : [];
 
+  return (
+    <div className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E2E6EB] bg-white shadow-[0_4px_20px_rgba(0,0,0,0.03)] transition-all duration-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.07)]">
       {/* Image Area */}
-      <div className="relative w-full  aspect-[4/3] overflow-hidden bg-[#F8F8F8]">
+      <div className="relative aspect-[5/3] w-full overflow-hidden bg-[#F8F8F8]">
         <img
           src={image}
           alt={imageAlt || title}
           loading="lazy"
-          className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
         />
       </div>
 
       {/* Content Area */}
-      <div className="p-2 sm:p-5 flex flex-col justify-between flex-grow">
-
+      <div className="flex flex-grow flex-col justify-between p-2 sm:p-5">
         <div>
-          <h3 className="text-[14px] sm:text-[15px] font-semibold text-[#111318] mb-2 leading-normal">
+          <h3 className="mb-2 text-[14px] font-semibold leading-normal text-[#111318] sm:text-[18px]">
             {title}
           </h3>
 
-          <p className="text-[14px] text-[#59606C] leading-normal  mb-3 sm:mb-6">
+          <p className="mb-3 text-[14px] leading-normal text-[#59606C] sm:mb-4 ">
             {description}
           </p>
         </div>
 
-        {link && (
-          <a
-            href={link}
-            className="text-left text-xs sm:text-[14px] font-semibold text-[#E62E77] hover:underline inline-block mt-auto leading-[16px]"
-          >
-            {linkText || `View ${title}`}
-          </a>
-        )}
+        {cardLinks.length > 0 && (
+          <div className="mt-auto flex flex-wrap gap-x-3 gap-y-1">
+            {cardLinks.map((item, index) => {
+              const label =
+                item?.linkText || item?.label || `View ${title}`;
 
+              const href = item?.link || item?.href;
+
+              return href ? (
+                <a
+                  key={index}
+                  href={href}
+                  className="inline-block text-left text-xs   font-semibold leading-[16px] text-[#E62E77] hover:underline sm:text-[14px]"
+                >
+                  {label}
+                </a>
+              ) : (
+                <span
+                  key={index}
+                  className="inline-block text-left text-xs font-semibold leading-[16px] text-[#E62E77] sm:text-[14px]"
+                >
+                  {label}
+                </span>
+              );
+            })}
+          </div>
+        )}
       </div>
     </div>
   );
