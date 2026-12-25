@@ -82,7 +82,7 @@ const defaultData = {
             description: 'Explore colourful, floral, simple, rooftop and home-based mehendi stage setups.',
             image: '/images/event/mehedi.webp',
             imageAlt: 'Mehendi stage decoration',
-            link: '',
+            link: '/event-decoration/event-decor-mehedi-stage',
         },
         {
             id: 10,
@@ -168,9 +168,8 @@ const EventServicesSection = ({ data = defaultData }) => {
                 {/* Animated Services Grid */}
                 <div
                     ref={gridRef}
-                    className={`${content.gridClass} event-decor-grid ${
-                        isVisible ? 'event-decor-grid-visible' : ''
-                    }`}
+                    className={`${content.gridClass} event-decor-grid ${isVisible ? 'event-decor-grid-visible' : ''
+                        }`}
                 >
                     {content.services.map((service, index) => (
                         <div
