@@ -18,7 +18,7 @@ const defaultData = {
         "Share your corporate event brief and compare relevant provider quotations.",
 
     buttonText: "Define Requirements",
-    buttonLink: "#corporate-requirements",
+    buttonLink: "https://play.google.com/store/apps/details?id=xyz.Utshob",
 };
 
 export default function EventAppBanner({
@@ -85,6 +85,7 @@ export default function EventAppBanner({
 
                     {content.buttonText && (
                         <a
+                            target="_blank"
                             href={content.buttonLink || "#"}
                             className="flex min-h-10 w-full items-center justify-center rounded-lg border border-[#E62E77] px-4 py-2 text-sm font-bold text-[#E62E77] transition-all duration-200 hover:bg-[#E62E77] hover:text-white"
                         >
