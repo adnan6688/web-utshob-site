@@ -277,7 +277,7 @@ const defaultDataBirthdayServices = {
                 },
                 {
                     label: "Microbus rental",
-                    href: "/car-rental/microbus/",
+                    href: "/car-rental/minibus-rental",
                 },
             ],
         },
