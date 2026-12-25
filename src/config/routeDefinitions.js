@@ -42,9 +42,10 @@ export const homeRoutes = [
     { path: '/photography-videography/lifestyle-photography/', file: './pages/Category/Photograpy/LifeStyleShoot/LifeStyleShoot.jsx', id: 'life_style_shoot' },
 
     { path: '/photography-videography/corporate-photography/', file: './pages/Category/Photograpy/CorporateShoot/CorporateShootPage.jsx', id: 'CorporateShoot_section' },
+    { path: '/photography-videography/product-photography/', file: './pages/Category/Photograpy/ProductShoot/ProductShootPage.jsx', id: 'product_shoot' },
 
 
-    
+
 
 
     //event rental

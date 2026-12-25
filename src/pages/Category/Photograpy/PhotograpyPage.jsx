@@ -169,7 +169,7 @@ const photographyServices = [
         links: [
             {
                 label: "Explore Product Photography",
-                href: "#explore",
+                href: "/photography-videography/product-photography/",
             },
         ],
         icon: "camera",
