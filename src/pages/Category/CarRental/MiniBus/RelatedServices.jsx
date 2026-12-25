@@ -4,7 +4,7 @@ import { FiArrowRight } from "react-icons/fi";
 const defaultContent = {
     title: "Related Car Rental Services",
     subtitle: "",
-    column: 4,
+    column: 3,
     links: [
         {
             label: "HiAce Car Rental",
@@ -46,12 +46,12 @@ export default function RelatedServices({
 
     return (
         <section
-            className={`related-services-section w-full bg-white ${className}`}
+            className={`related-services-section w-full bg-[#F5F6F7] py-5 sm:py-6 ${className}`}
         >
             <div className="w-full">
                 {data.title && (
                     <h2
-                        className={`mb-2 text-xl font-bold leading-relaxed text-[#202536] sm:text-2xl lg:text-3xl ${
+                        className={`mb-3 text-xl font-bold leading-relaxed text-[#202536] sm:text-2xl lg:text-3xl ${
                             styles.title || ""
                         }`}
                     >
@@ -60,32 +60,31 @@ export default function RelatedServices({
                 )}
 
                 {data.subtitle && (
-                    <p className="mb-3 text-sm leading-relaxed text-[#596477] sm:text-base">
+                    <p className="mb-4 text-sm leading-relaxed text-[#596477] sm:text-base">
                         {data.subtitle}
                     </p>
                 )}
 
                 <div
-                    className={`grid grid-cols-1 gap-x-5 gap-y-4 sm:grid-cols-2 ${
-                        columnClasses[data.column] || "lg:grid-cols-4"
-                    } lg:gap-x-8`}
+                    className={`grid grid-cols-1 gap-3 sm:grid-cols-2 lg:gap-3 ${
+                        columnClasses[data.column] || "lg:grid-cols-3"
+                    }`}
                 >
                     {data.links?.map((link, index) => (
                         <a
                             key={link.href || index}
                             href={link.href}
-                            className={`related-service-link group inline-flex w-fit items-center gap-1 border-b border-[#CC0166] text-sm font-medium text-[#CC0166] ${
+                            className={`related-service-link group flex min-h-[52px] w-full items-center gap-3 rounded-xl border border-[#E5E7EB] bg-white px-3 py-2.5 transition-all duration-200 hover:border-[#F3B5D1] hover:shadow-sm sm:px-4 ${
                                 styles.link || ""
                             }`}
                         >
-                            <span className="text-[17px]">
-                                {link.label}
+                            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#FFF0F6] text-[#CC0166] transition-colors duration-200 group-hover:bg-[#CC0166] group-hover:text-white">
+                                <FiArrowRight size={15} />
                             </span>
 
-                            <FiArrowRight
-                                className="related-service-arrow shrink-0"
-                                size={15}
-                            />
+                            <span className="text-sm font-semibold text-[#202536]">
+                                {link.label}
+                            </span>
                         </a>
                     ))}
                 </div>

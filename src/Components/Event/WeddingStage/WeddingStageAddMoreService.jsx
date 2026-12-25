@@ -55,7 +55,7 @@ export default function WeddingStageAddMoreService({ data = {} }) {
   return (
     <section>
       <div>
-        <h2 className="text-2xl sm:text-3xl font-bold text-[#111318] mb-8">
+        <h2 className="text-xl sm:text-3xl font-bold text-[#111318] mb-8">
           {heading}
         </h2>
 

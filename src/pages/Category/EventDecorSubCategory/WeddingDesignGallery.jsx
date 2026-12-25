@@ -63,7 +63,7 @@ const WeddingDesignGallery = ({
                                 <button
                                     type="button"
                                     onClick={() => setSelectedIndex(index)}
-                                    className="relative block h-[175px] w-full overflow-hidden bg-gray-100 text-left sm:h-[180] lg:h-[225px]"
+                                    className="relative block h-[175px] w-full overflow-hidden bg-gray-100 text-left sm:h-[180] lg:h-[235px]"
                                     aria-label={`View larger: ${design.title}`}
                                 >
                                     <img

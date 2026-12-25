@@ -95,14 +95,14 @@ const EventDecorChooseDesign = ({ data = {} }) => {
           <div>
 
             {/* Visual Design Grid */}
-            <div className="relative mb-6 rounded-xl border border-[#F7B7CF] bg-pink-50/60 p-4">
+            <div className="relative mb-6 rounded-xl border border-[#F7B7CF] bg-pink-50/100 p-4">
 
               <div className="grid grid-cols-2 gap-3">
 
                 {displayImages.slice(0, 4).map((item, index) => (
                   <div
                     key={index}
-                    className="h-24 overflow-hidden rounded-lg bg-pink-100/70"
+                    className="h-28 sm:h-34 overflow-hidden rounded-lg bg-pink-100/70"
                   >
                     <img
                       src={item.image}
