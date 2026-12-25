@@ -46,7 +46,7 @@ export default function RelatedServices({
 
     return (
         <section
-            className={`related-services-section w-full bg-[#F5F6F7] py-5 sm:py-6 ${className}`}
+            className={`related-services-section w-full py-5 sm:py-6 ${className}`}
         >
             <div className="w-full">
                 {data.title && (

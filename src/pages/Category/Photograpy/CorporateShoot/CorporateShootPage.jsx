@@ -791,7 +791,7 @@ export default function CorporateShootPage() {
             </div>
 
 
-            <div className={`${sectionClass} py-4 sm:py-8 `}>
+            <div className={`${sectionClass} py-4 sm:py-8  border`}>
                 <RelatedServices content={defaultContent}></RelatedServices>
             </div>
 
