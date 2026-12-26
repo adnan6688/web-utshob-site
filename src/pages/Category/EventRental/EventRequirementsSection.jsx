@@ -96,7 +96,7 @@ const EventRequirementsSection = ({
                                 {item.points.map((point, index) => (
                                     <li
                                         key={index}
-                                        className="flex items-start gap-2 text-xs leading-[1.6] text-[#626873] sm:text-[13px]"
+                                        className="flex items-start gap-2 text-sm leading-[1.6] text-[#626873] sm:text-sm"
                                     >
                                         <span
                                             aria-hidden="true"

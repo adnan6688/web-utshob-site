@@ -74,7 +74,7 @@ const EventUseCasesSection = ({
                             </h3>
 
                             {/* Description */}
-                            <p className="mt-5 text-xs leading-[1.7] text-[#747984] sm:text-sm">
+                            <p className="mt-5 text-sm leading-[1.7] text-[#747984] sm:text-base">
                                 {event.description}
                             </p>
                         </article>

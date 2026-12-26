@@ -74,7 +74,7 @@ const HowDecoratorWorksSection = ({
                     </h2>
 
                     {sectionSubtitle && (
-                        <p className="mt-2 text-xs leading-6 text-[#747984] sm:text-sm">
+                        <p className="mt-2 text-sm leading-6 text-[#747984] sm:text-base">
                             {sectionSubtitle}
                         </p>
                     )}
@@ -116,12 +116,12 @@ const HowDecoratorWorksSection = ({
                             </span>
 
                             {/* Step Title */}
-                            <h3 className="mt-3 text-sm font-bold leading-snug text-[#202534]">
+                            <h3 className="mt-3  font-bold leading-normal text-base text-[#202534]">
                                 {step.title}
                             </h3>
 
                             {/* Description */}
-                            <p className="mt-3 text-xs leading-[1.7] text-[#747984] sm:text-sm">
+                            <p className="mt-3 text-sm leading-[1.7] text-[#747984] sm:text-base">
                                 {step.description}
                             </p>
                         </article>
