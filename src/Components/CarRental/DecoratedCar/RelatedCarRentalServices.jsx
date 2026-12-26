@@ -3,7 +3,7 @@ import { BsArrowRight } from 'react-icons/bs';
 
 const RelatedCarRentalServices = () => {
     const services = [
-        { title: "Wedding Car Rental", link: "wedding-car-rental" },
+        { title: "Wedding Car Rental", link: "/car-rental/wedding/" },
         { title: "Noah Car Rental", link: "noah-rental" },
         { title: "Micro Bus Rental", link: "micro-bus-rental" },
     ];
