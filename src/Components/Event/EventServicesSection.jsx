@@ -45,7 +45,7 @@ const defaultData = {
             description: 'Explore simple, floral, romantic and customized basor ghor and wedding room decoration.',
             image: '/images/event/bedDecor.webp',
             imageAlt: 'Basor ghor decoration',
-            link: '',
+            link: 'event-decoration/bridal-chamber-decoration',
             links: []
         },
         {

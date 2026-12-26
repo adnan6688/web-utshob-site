@@ -24,7 +24,7 @@ export default function WeddingDecoration({
         {paragraphs.map((paragraph, index) => (
           <p
             key={index}
-            className="text-sm leading-[145%] tracking-normal text-[#5E6878] sm:text-[15px]"
+            className="text-sm leading-[145%] tracking-normal text-[#111318] sm:text-[15px]"
           >
             {paragraph}
           </p>

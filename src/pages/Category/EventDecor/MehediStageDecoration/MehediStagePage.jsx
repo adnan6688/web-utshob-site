@@ -663,7 +663,7 @@ export default function MehediStagePage() {
                 <CarRentalHero data={DEFAULT_DATA}></CarRentalHero>
             </div>
 
-            <div className="bg-[#EDF8FF] py-4 sm:py-6">
+            <div className="bg-[#EDF8FF] py-4 sm:py-6 my-4 sm:my-7">
 
                 <div className={`${sectionClass}`}>
                     <WeddingDecoration {...mehediDecorations}></WeddingDecoration>

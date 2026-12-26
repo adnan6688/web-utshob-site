@@ -30,7 +30,9 @@ export const homeRoutes = [
     { path: 'event-decoration/event-decor-holud-stage', file: './pages/Category/EventDecorSubCategory/HoludStagePage.jsx', id: 'Holud_stage' },
 
     { path: 'event-decoration/event-decor-mehedi-stage', file: './pages/Category/EventDecor/MehediStageDecoration/MehediStagePage.jsx', id: 'event-decoration-mehedi' },
+    { path: 'event-decoration/bridal-chamber-decoration', file: './pages/Category/EventDecor/BridalChamber/BridalChamberpage.jsx', id: 'event-decoration-bridal-chamber' },
 
+    
 
 
     // photograpy
