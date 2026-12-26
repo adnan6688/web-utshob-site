@@ -73,7 +73,7 @@ function PlanningCard({ item }) {
                 {item.description}
             </p>
 
-            <span className="mt-auto inline-flex items-center gap-2 pt-2 text-sm font-semibold text-[#111318] transition-colors duration-300 text-[#E62E77]">
+            <span className="mt-auto inline-flex items-center gap-2 pt-2 text-sm font-semibold transition-colors duration-300 text-[#E62E77]">
                 {item.cta}
                 <FaArrowRight
                     className="shrink-0 transition-transform duration-300 group-hover:translate-x-1"
