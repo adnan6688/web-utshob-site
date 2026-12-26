@@ -288,7 +288,7 @@ const defaultDataExploreEventServices = {
                 },
                 {
                     label: "Microbus rental",
-                    href: "/car-rental/minibus-rental",
+                    href: "/car-rental/micro-bus-rental",
                 },
             ],
         },
