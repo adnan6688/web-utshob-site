@@ -60,7 +60,7 @@ export default function CarRentalHero({ data = {} }) {
         imagePosition,
     } = heroData;
 
-    const { scroll, exploreCorporatePortfolioRef, explore_catalog_basorghor_decoration, serviceCarOptionsRef, exploreBirthdayServicesRef, exporeWeddingServices, Explore_CorporateServicRef, Explore_DecoratedServices, PhotographySectionRef, Explore_Palki_Rides_Band_ServicesRef, Explore_CakeServiceRef } = AuthHooks();
+    const { scroll, exploreCorporatePortfolioRef, exporeEventPlannerEventServiceRef, explore_catalog_basorghor_decoration, serviceCarOptionsRef, exploreBirthdayServicesRef, exporeWeddingServices, Explore_CorporateServicRef, Explore_DecoratedServices, PhotographySectionRef, Explore_Palki_Rides_Band_ServicesRef, Explore_CakeServiceRef } = AuthHooks();
 
     const handleButtonClick = (button) => {
 
@@ -110,6 +110,9 @@ export default function CarRentalHero({ data = {} }) {
         }
         if (button.action == 'catalog-basor-ghor-decoration') {
             scroll(explore_catalog_basorghor_decoration)
+        }
+        if (button.action == 'scroll-event-services-event-planner') {
+            scroll(exporeEventPlannerEventServiceRef)
         }
 
 

@@ -20,6 +20,7 @@ const Authprovider = ({ children }) => {
     const Explore_CorporateServicRef = useRef(null);
     const exporeWeddingServices  = useRef(null);
     const explore_catalog_basorghor_decoration = useRef(null);
+    const exporeEventPlannerEventServiceRef = useRef(null);
     
 
 
@@ -61,7 +62,8 @@ const Authprovider = ({ children }) => {
         exploreBirthdayServicesRef,
         exploreCorporatePortfolioRef ,
         explore_catalog_basorghor_decoration,
-        Explore_Palki_Rides_Band_ServicesRef
+        Explore_Palki_Rides_Band_ServicesRef,
+        exporeEventPlannerEventServiceRef 
     };
 
     return (

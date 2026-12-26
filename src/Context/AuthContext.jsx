@@ -20,6 +20,7 @@ const defaultAuthContext = {
   exploreBirthdayServicesRef: { current: null },
   exploreCorporatePortfolioRef: { current: null },
   explore_catalog_basorghor_decoration: { current: null },
+  exporeEventPlannerEventServiceRef : {current : null}
 };
 
 export const AuthContext = createContext(defaultAuthContext);
