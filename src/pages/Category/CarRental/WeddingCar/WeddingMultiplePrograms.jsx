@@ -47,14 +47,14 @@ export default function WeddingMultiplePrograms({
 
                 {/* Heading */}
                 {title && (
-                    <h2 className="text-[22px] font-extrabold leading-tight text-[#202536] sm:text-[26px] lg:text-[28px]">
+                    <h2 className="text-xl font-extrabold leading-normal text-[#202536] sm:text-3xl">
                         {title}
                     </h2>
                 )}
 
                 {/* Subtitle */}
                 {subtitle && (
-                    <p className="mt-2 text-[12px] leading-relaxed text-[#707782] sm:text-sm">
+                    <p className="mt-2 text-sm leading-relaxed text-[#707782] sm:text-[17px]">
                         {subtitle}
                     </p>
                 )}
@@ -74,18 +74,18 @@ export default function WeddingMultiplePrograms({
                                 key={program.number || index}
                                 className={`flex min-w-0 flex-col justify-center rounded-xl border border-[#E9EDF1] px-4 py-4 sm:min-h-[88px] sm:px-4 sm:py-3 ${program.bgColor || "bg-white"}`}
                             >
-                                <span className="text-[9px] font-extrabold text-[#D61F68]">
+                                <span className="text-[12px] font-bold text-[#D61F68]">
                                     {program.number}
                                 </span>
 
                                 {program.title && (
-                                    <h3 className="mt-2 text-[15px] font-extrabold leading-tight text-[#202536] sm:text-base">
+                                    <h3 className="mt-2 text-[15px] font-bold leading-normal text-[#202536] sm:text-[21px]">
                                         {program.title}
                                     </h3>
                                 )}
 
                                 {program.description && (
-                                    <p className="mt-1.5 text-[11px] leading-relaxed text-[#707782] sm:text-xs">
+                                    <p className="mt-1.5 text-sm leading-relaxed text-[#707782] sm:text-[15px[">
                                         {program.description}
                                     </p>
                                 )}
@@ -96,7 +96,7 @@ export default function WeddingMultiplePrograms({
 
                 {/* Bottom Note */}
                 {note && (
-                    <p className="mt-4 text-[11px] font-bold leading-relaxed text-[#252B36] sm:text-xs">
+                    <p className="mt-4 text-sm font-bold leading-relaxed text-[#252B36] sm:text-base">
                         {note}
                     </p>
                 )}
