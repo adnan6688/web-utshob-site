@@ -8,6 +8,9 @@ import WeddingMultiplePrograms from './WeddingMultiplePrograms';
 import HowProvidersBid from '../../Photograpy/BirthdayShoot/HowProvidersBid';
 import EventsPoweredByUtshob from '../../../../Components/CarRental/MicroBusRental/EventsPoweredByUtshob';
 import RelatedServices from '../MiniBus/RelatedServices';
+import QuestionAns from '../../../../Components/QuestionAns/QuestionAns';
+import EventDecorPartnerApp from '../../../../Components/Event/EventDecorPartnerApp';
+import CarRentalChoice from '../../../../Components/CarRental/CarRentalChoice';
 
 
 
@@ -275,6 +278,122 @@ const defaultContentRelatedServices = {
         },
     ],
 };
+
+
+
+const defaultDataFAQS = {
+    title: "Wedding Car Rental FAQ",
+
+    faqs: [
+        {
+            q: "How much does wedding car rental cost in Dhaka?",
+            a: "There is no single fixed rate for every wedding car requirement. The quotation can vary according to the vehicle or model, route, timing, number of vehicles, programs, trip type and decoration requirements.",
+        },
+        {
+            q: "What is the best car rental option for a wedding?",
+            a: "The best option depends on the role of the vehicle and your requirement. A Sedan or Luxury Car may suit a groom’s car, while Noah, HiAce or Bus / Minibus may be more relevant for family and guest transportation.",
+        },
+        {
+            q: "What is the cheapest car rental for a wedding?",
+            a: "There is no universal cheapest option. Compare quotations against the same vehicle, route, timing and service requirement. A lower quotation may not represent the same vehicle or scope.",
+        },
+        {
+            q: "Can I book a Groom’s Car through Utshob?",
+            a: "Yes. You can specify a preferred Sedan, Luxury Car or model for the Groom’s Car, or allow partners to propose suitable available options.",
+        },
+        {
+            q: "Can I request different cars for Holud, Wedding and Reception?",
+            a: "Yes. Different programs can have separate vehicle, quantity, route and timing requirements.",
+        },
+        {
+            q: "Can I arrange guest transportation with the Groom’s Car requirement?",
+            a: "Yes. Multiple vehicles and vehicle types can be included in the overall wedding transportation plan.",
+        },
+    ],
+
+    en_Or_bn: "en",
+
+    limit: 6,
+
+    bg: "",
+};
+
+
+
+const defaultDataBN = {
+    title: "বিয়ের গাড়ির নিয়ে বিভিন্ন প্রশ্ন ও উত্তর",
+
+    faqs: [
+        {
+            q: "বিয়ের গাড়ি ভাড়া কত?",
+            a: "একটি fixed wedding car rental price নেই। গাড়ির model, route, timing, গাড়ির সংখ্যা, program, One Way/Round Trip এবং decoration requirement অনুযায়ী quotation পরিবর্তিত হতে পারে।",
+        },
+        {
+            q: "বরের জন্য কোন গাড়ি নেওয়া ভালো?",
+            a: "এটা preference ও requirement-এর ওপর নির্ভর করে। Sedan বা Luxury Car নেওয়া যেতে পারে। নির্দিষ্ট model চাইলে সেটাও requirement-এ দেওয়া যায়।",
+        },
+        {
+            q: "বরের গাড়ির সাথে অতিথিদের গাড়িও নেওয়া যাবে?",
+            a: "হ্যাঁ। একই wedding transport plan-এ Groom’s Car-এর পাশাপাশি Noah, HiAce, Bus / Minibus বা অন্য গাড়ি রাখা যায়।",
+        },
+        {
+            q: "Holud, Wedding আর Reception-এর জন্য আলাদা গাড়ি নেওয়া যাবে?",
+            a: "হ্যাঁ। প্রতিটি program-এর date, vehicle, quantity, route এবং timing আলাদাভাবে দেওয়া যায়।",
+        },
+        {
+            q: "গাড়ি সাজানো লাগলে কী করতে হবে?",
+            a: "Decoration Yes/No দেওয়া যাবে। Decoration-এর জন্য additional preparation time লাগলে সেটাও requirement-এর মধ্যে দিতে হবে।",
+        },
+        {
+            q: "কম quotation মানেই কি ভালো wedding car deal?",
+            a: "অবশ্যই নয়। Actual car, model, photos, route, included requirement, rating এবং reviews-এর সঙ্গে price compare করা উচিত।",
+        },
+    ],
+
+    en_Or_bn: "bn",
+
+    limit: 6,
+
+    bg: "",
+};
+
+
+
+const defaultDataPlanerYourEdding = {
+    eyebrow: "CUSTOMER APP",
+
+    title: "Plan Your Wedding Transportation in One Place",
+
+    subtitle:
+        "From a single Groom’s Car to several vehicles for family and guests, define the actual wedding transportation requirement and compare relevant partner proposals.",
+
+    description: "",
+
+    buttons: [
+        {
+            text: "Get Wedding Car Quotations in the Utshob App",
+            variant: "primary",
+        },
+        {
+            text: "Open Utshob App",
+            variant: "secondary",
+        },
+    ],
+
+    process: [
+        "Define Your Wedding Transport Requirement",
+        "Relevant Partners Bid",
+        "Compare",
+        "Book",
+    ],
+
+    tagline: {
+        title: "Event App মানে Utshob.xyz",
+        description: "ইভেন্টের আয়োজন, এখন এক অ্যাপে।",
+    },
+};
+
+
 export default function WeddingCarPage() {
 
     const sectionClass =
@@ -351,6 +470,38 @@ export default function WeddingCarPage() {
                     <RelatedServices content={defaultContentRelatedServices}></RelatedServices>
                 </div>
             </div>
+
+
+
+            <div className='bg-[#FFF1F6] py-4 sm:py-8'>
+                <div className={`${sectionClass}`}>
+                    <QuestionAns {...defaultDataFAQS}></QuestionAns>
+                </div>
+            </div>
+
+
+
+            <div className='bg-[#EDF8FF] py-4 sm:py-8'>
+                <div className={`${sectionClass}`}>
+                    <QuestionAns {...defaultDataBN}></QuestionAns>
+                </div>
+            </div>
+
+
+
+
+            <div className="bg-[#FFF1F6] sm:py-8">
+                <div className={`${sectionClass}`}>
+                    <CarRentalChoice data={defaultDataPlanerYourEdding}></CarRentalChoice>
+                </div>
+            </div>
+
+            <div className="bg-[#EDF8FF] sm:py-8">
+                <div className={`${sectionClass}`}>
+                    <EventDecorPartnerApp></EventDecorPartnerApp>
+                </div>
+            </div>
+
         </div>
     )
 }

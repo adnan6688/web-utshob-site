@@ -1,92 +1,123 @@
 
-import React from 'react';
-import mobileImage from '../../assets/web Images/Hero image/heroimage.webp';
-import Button from '../Shared/Button';
+import React from "react";
+import mobileImage from "../../assets/web Images/Hero image/heroimage.webp";
+import Button from "../Shared/Button";
 import { IoLogoGooglePlaystore } from "react-icons/io5";
 import { FaApple, FaArrowRightLong } from "react-icons/fa6";
 
+const defaultData = {
+    eyebrow: "CUSTOMER APP",
 
-const CarRentalChoice = () => {
+    title: "Find the Right Car for the Trip You Actually Need",
+
+    subtitle:
+        "Do not limit your choice to unrelated rate cards or generic fixed rental packages.",
+
+    description:
+        "Define the vehicle, passenger, route, timing and other transportation requirements you actually need. Relevant partners can submit quotations based on the same requirement, so you can compare the actual vehicles and complete offers before choosing.",
+
+    buttons: [
+        {
+            text: "Get Car Rental Quotations in the Utshob App",
+            variant: "primary",
+        },
+        {
+            text: "Open Utshob App",
+            variant: "secondary",
+        },
+    ],
+
+    process: [
+        "Define Your Requirement",
+        "Relevant Partners Bid",
+        "Compare",
+        "Book",
+    ],
+
+    tagline: {
+        title: "Event App মানে Utshob.xyz",
+        description: "ইভেন্টের আয়োজন, এখন এক অ্যাপে।",
+    },
+};
+
+const CarRentalChoice = ({ data = defaultData }) => {
+    const content = { ...defaultData, ...data };
+
+    const appUrl =
+        "https://play.google.com/store/apps/details?id=xyz.Utshob";
+
     return (
         <section className="w-full overflow-hidden">
             <div className="w-full flex flex-col-reverse lg:flex-row items-center gap-8 lg:gap-6">
 
-                {/* Left Column - 70% */}
-                <div className="w-full lg:w-[70%] lg:flex-[7] min-w-0 flex flex-col  space-y-4 ">
+                {/* Left Content */}
+                <div className="w-full lg:w-[70%] lg:flex-[7] min-w-0 flex flex-col space-y-4">
 
                     <span className="text-[14px] font-bold tracking-normal leading-5 text-[#E62E77] uppercase">
-                        CUSTOMER APP
+                        {content.eyebrow}
                     </span>
 
-                    <h2 className="text-3xl  font-bold text-[#1F1F1F] leading-[42px] tracking-normal">
-                        Find the Right Car for the Trip You Actually Need
+                    <h2 className="text-3xl font-bold text-[#1F1F1F] leading-[42px] tracking-normal">
+                        {content.title}
                     </h2>
 
-                    <p className="text-[16px] text-[#59606C] ">
-                        Do not limit your choice to unrelated rate cards or generic fixed rental packages.
+                    <p className="text-[16px] text-[#59606C]">
+                        {content.subtitle}
                     </p>
 
                     <p className="text-[16px] text-[#59606C] leading-6 tracking-normal max-w-2xl">
-                        Define the vehicle, passenger, route, timing and other transportation requirements you actually need. Relevant partners can submit quotations based on the same requirement, so you can compare the actual vehicles and complete offers before choosing.
+                        {content.description}
                     </p>
 
                     {/* Action Buttons */}
                     <div className="flex flex-wrap items-center gap-4 w-full">
-                        <Button
-                            onClick={() =>
-                                window.open(
-                                    "https://play.google.com/store/apps/details?id=xyz.Utshob",
-                                    "_blank"
-                                )
-                            }
-                            className="w-full text-[14px] sm:w-auto px-6 py-3.5 bg-[#E62E77] hover:bg-[#d42c5f] text-white rounded-lg"
-                        >
-                            Get Car Rental Quotations in the Utshob App
-                        </Button>
-
-                        <Button
-                            onClick={() =>
-                                window.open(
-                                    "https://play.google.com/store/apps/details?id=xyz.Utshob",
-                                    "_blank"
-                                )
-                            }
-                            className="w-full text-[14px] sm:w-auto px-6 py-3.5 bg-white border-2 border-[#E62E77] text-[#E62E77] hover:bg-pink-50 rounded-lg"
-                        >
-                            Open Utshob App
-                        </Button>
-
+                        {content.buttons.map((button, index) => (
+                            <Button
+                                key={index}
+                                onClick={() =>
+                                    window.open(appUrl, "_blank")
+                                }
+                                className={`w-full text-[14px] sm:w-auto px-6 py-3.5 rounded-lg ${
+                                    button.variant === "primary"
+                                        ? "bg-[#E62E77] hover:bg-[#d42c5f] text-white"
+                                        : "bg-white border-2 border-[#E62E77] text-[#E62E77] hover:bg-pink-50"
+                                }`}
+                            >
+                                {button.text}
+                            </Button>
+                        ))}
                     </div>
 
                     {/* Process Flow */}
                     <div className="text-[14px] leading-5 font-semibold text-[#333333] flex flex-wrap items-center gap-2">
-                        <span>Define Your Requirement</span>
-                        <FaArrowRightLong></FaArrowRightLong>
-                        <span>Relevant Partners Bid</span>
-                        <FaArrowRightLong></FaArrowRightLong>
-                        <span>Compare</span>
-                        <FaArrowRightLong></FaArrowRightLong>
-                        <span>Book</span>
+                        {content.process.map((item, index) => (
+                            <React.Fragment key={index}>
+                                <span>{item}</span>
+
+                                {index !== content.process.length - 1 && (
+                                    <FaArrowRightLong />
+                                )}
+                            </React.Fragment>
+                        ))}
                     </div>
 
-                    {/* Localized Tagline */}
+                    {/* Tagline */}
                     <div>
                         <h3 className="text-[14px] font-semibold text-[#1F1F1F]">
-                            Event App মানে Utshob.xyz
+                            {content.tagline.title}
                         </h3>
 
                         <p className="text-[14px] leading-5 text-[#5C6370] mt-0.5">
-                            ইভেন্টের আয়োজন, এখন এক অ্যাপে।
+                            {content.tagline.description}
                         </p>
                     </div>
 
-                    {/* App Store / Play Store */}
-                    <div className="flex  flex-row items-stretch gap-3 mt-3 w-full">
-
+                    {/* App Store / Play Store - Same as Before */}
+                    <div className="flex flex-row items-stretch gap-3 mt-3 w-full">
 
                         {/* Google Play */}
                         <a
-                            href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+                            href={appUrl}
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Download Utshob on Google Play"
@@ -104,7 +135,6 @@ const CarRentalChoice = () => {
                                 </span>
                             </span>
                         </a>
-
 
                         {/* App Store - Coming Soon */}
                         <div
@@ -128,9 +158,8 @@ const CarRentalChoice = () => {
                     </div>
                 </div>
 
-                {/* Right Column - 30% */}
+                {/* Right Image - Same as Before */}
                 <div className="w-full lg:w-[30%] lg:flex-[3] min-w-0 flex justify-center items-center">
-
                     <div className="relative w-full max-w-[200px] sm:max-w-[220px] lg:max-w-[260px]">
                         <img
                             src={mobileImage}
@@ -142,7 +171,6 @@ const CarRentalChoice = () => {
                             className="w-full h-auto object-contain"
                         />
                     </div>
-
                 </div>
 
             </div>
