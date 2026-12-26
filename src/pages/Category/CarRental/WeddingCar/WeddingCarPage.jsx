@@ -271,7 +271,7 @@ const defaultContentRelatedServices = {
         },
         {
             label: "Bus & Minibus Rental",
-            href: "/car-rental/bus-minibus",
+            href: "/car-rental/minibus-rental",
         },
     ],
 };
