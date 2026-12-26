@@ -4,7 +4,7 @@ import { FiArrowRight } from "react-icons/fi";
 const defaultContent = {
     title: "Related Car Rental Services",
     subtitle: "",
-    column: 3,
+    column: 4,
     links: [
         {
             label: "HiAce Car Rental",
@@ -46,7 +46,7 @@ export default function RelatedServices({
 
     return (
         <section
-            className={`related-services-section w-full py-5 sm:py-6 ${className}`}
+            className={`related-services-section w-full  ${className}`}
         >
             <div className="w-full">
                 {data.title && (
