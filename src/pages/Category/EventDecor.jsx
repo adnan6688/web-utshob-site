@@ -135,11 +135,11 @@ export default function EventDecor() {
           </div>
         </div>
 
-        <div className={`${sectionClass}  my-2 sm:my-5 `}>
+        <div className={`${sectionClass}  my-2   `}>
           <EventDecorDifferentTypes></EventDecorDifferentTypes>
         </div>
 
-        <div className={`${sectionClass}  my-2 sm:my-5 `}>
+        <div className={`${sectionClass}  my-2 `}>
           <EventDecorPackage></EventDecorPackage>
         </div>
         <div className={`${sectionClass}   mb-4 `}>

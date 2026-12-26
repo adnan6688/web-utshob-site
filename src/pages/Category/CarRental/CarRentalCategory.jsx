@@ -18,6 +18,7 @@ import EventDecorPartnerApp from '../../../Components/Event/EventDecorPartnerApp
 import NeedHelp from '../../../Components/Event/NeedHelp';
 import Path from '../../../Components/Shared/Path';
 import CarRentalServicesNew from '../../../Components/CarRental/CarRentalServicesNew';
+import AuthHooks from '../../../Components/Shared/Hook/AuthHooks';
 
 
 
@@ -110,68 +111,71 @@ const carRentalFAQsBn = [
 
 // eslint-disable-next-line react-refresh/only-export-components
 export const meta = () => {
-  const title =
-    "Car Rental in Bangladesh | Compare Cars & Quotations | Utshob";
+    const title =
+        "Car Rental in Bangladesh | Compare Cars & Quotations | Utshob";
 
-  const description =
-    "Find car rental with driver in Bangladesh for weddings, family trips, tours, events and groups. Define your trip, receive partner quotations and compare cars before booking.";
+    const description =
+        "Find car rental with driver in Bangladesh for weddings, family trips, tours, events and groups. Define your trip, receive partner quotations and compare cars before booking.";
 
-  const canonical = "https://www.utshob.xyz/car-rental/";
+    const canonical = "https://www.utshob.xyz/car-rental/";
 
-  return [
-    { title },
-    {
-      name: "description",
-      content: description,
-    },
-    {
-      name: "robots",
-      content: "index, follow",
-    },
-    {
-      tagName: "link",
-      rel: "canonical",
-      href: canonical,
-    },
-    {
-      property: "og:type",
-      content: "website",
-    },
-    {
-      property: "og:title",
-      content: title,
-    },
-    {
-      property: "og:description",
-      content: description,
-    },
-    {
-      property: "og:url",
-      content: canonical,
-    },
-    {
-      property: "og:site_name",
-      content: "Utshob",
-    },
-    {
-      name: "twitter:card",
-      content: "summary_large_image",
-    },
-    {
-      name: "twitter:title",
-      content: title,
-    },
-    {
-      name: "twitter:description",
-      content: description,
-    },
-  ];
+    return [
+        { title },
+        {
+            name: "description",
+            content: description,
+        },
+        {
+            name: "robots",
+            content: "index, follow",
+        },
+        {
+            tagName: "link",
+            rel: "canonical",
+            href: canonical,
+        },
+        {
+            property: "og:type",
+            content: "website",
+        },
+        {
+            property: "og:title",
+            content: title,
+        },
+        {
+            property: "og:description",
+            content: description,
+        },
+        {
+            property: "og:url",
+            content: canonical,
+        },
+        {
+            property: "og:site_name",
+            content: "Utshob",
+        },
+        {
+            name: "twitter:card",
+            content: "summary_large_image",
+        },
+        {
+            name: "twitter:title",
+            content: title,
+        },
+        {
+            name: "twitter:description",
+            content: description,
+        },
+    ];
 };
 
 
 export default function CarRentalCategory() {
     const sectionClass =
-  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+        'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+
+
+    const { serviceCarOptionsRef } = AuthHooks()
     return (
         <div id='car_rental'>
 
@@ -189,7 +193,7 @@ export default function CarRentalCategory() {
                 </div>
             </div>
 
-            <div className={`${sectionClass} my-5`}>
+            <div ref={serviceCarOptionsRef} className={`${sectionClass} my-5`}>
                 <CarRentalServicesNew />
             </div>
 
@@ -210,15 +214,15 @@ export default function CarRentalCategory() {
                 <CarRentalVehicleTrip></CarRentalVehicleTrip>
             </div>
 
-            <div className={`${sectionClass} my-20`}>
+            <div className={`${sectionClass} my-10`}>
                 <CarRentalPlayCard></CarRentalPlayCard>
             </div>
 
-            <div className={`${sectionClass} my-20`}>
+            <div className={`${sectionClass} my-10  `}>
                 <CarRentalCompare></CarRentalCompare>
             </div>
 
-            <div className={`${sectionClass} my-5    sm:my-20`}>
+            <div className={`${sectionClass} my-5    sm:my-10`}>
                 <CarRentalExploreOptions></CarRentalExploreOptions>
             </div>
 
@@ -241,16 +245,20 @@ export default function CarRentalCategory() {
                 <EventDecorRealExperience></EventDecorRealExperience>
             </div>
 
-            <div className={`${sectionClass} sm:my-16 my-5 `}>
-                <QuestionAns faqs={carRentalFAQs} limit={10} title={'Car Rental - FAQs'} en_Or_bn={'en'} ></QuestionAns>
+            <div className='bg-[#FFF1F6] py-4 sm:py-7'>
+                <div className={`${sectionClass}  `}>
+                    <QuestionAns faqs={carRentalFAQs} limit={10} title={'Car Rental - FAQs'} en_Or_bn={'en'} ></QuestionAns>
+                </div>
+
             </div>
 
-
-            <div className={`${sectionClass} sm:my-16 my-5 `}>
-                <QuestionAns faqs={carRentalFAQsBn} limit={10} title={'Car Rental নিয়ে বিভিন্ন প্রশ্ন ও উত্তর'} en_Or_bn={'en'} ></QuestionAns>
+            <div className=' bg-[#EDF8FF] py-4 sm:py-10  '>
+                <div className={`${sectionClass} `}>
+                    <QuestionAns faqs={carRentalFAQsBn} limit={10} title={'Car Rental নিয়ে বিভিন্ন প্রশ্ন ও উত্তর'} en_Or_bn={'en'} ></QuestionAns>
+                </div>
             </div>
 
-            <div className="bg-[#FFF1F6] sm:mt-16 mt-10 py-10 ">
+            <div className="bg-[#FFF1F6]  py-10 ">
                 <div className={`${sectionClass}  `} >
                     <CarRentalChoice></CarRentalChoice>
                 </div>

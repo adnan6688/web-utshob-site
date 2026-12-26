@@ -18,6 +18,7 @@ import heroCusotmerApp from "../../../../../src/assets/web Images/Hero image/her
 import BirthdayCoverageCTA from '../BirthdayShoot/BirthdayCoverageCTA';
 
 import heropartnerApp from "../../../../../src/assets/uthosob-partner.webp";
+import AuthHooks from '../../../../Components/Shared/Hook/AuthHooks';
 
 
 const corporatePhotographyHeroData = {
@@ -36,11 +37,12 @@ const corporatePhotographyHeroData = {
             label: "Get Corporate Photography Quotations",
             variant: "primary",
             link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
+            target : "_blank"
         },
         {
             label: "View Corporate Portfolios",
             variant: "secondary",
-            link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
+            action : "scroll-corporate-portfolio"
         },
     ],
 
@@ -686,6 +688,8 @@ export default function CorporateShootPage() {
     const sectionClass =
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
+    const {exploreCorporatePortfolioRef} = AuthHooks()
+
     return (
         <div className='CorporateShoot_section'>
 
@@ -722,7 +726,7 @@ export default function CorporateShootPage() {
             </div>
 
 
-            <div className={`${sectionClass} py-4 sm:py-8`}>
+            <div ref={exploreCorporatePortfolioRef} className={`${sectionClass} py-4 sm:py-8`}>
 
                 <BabyKidsPortfolio heading="Corporate Photography Portfolio"
                     subheading="Explore photography styles and relevant work examples."

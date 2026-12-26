@@ -165,7 +165,7 @@ export default function CarRentalServices({
                     )}
 
                     {subtitle && (
-                        <p className="text-[14px] leading-[18px] text-[#59606C] sm:text-[13px]">
+                        <p className="text-[14px] leading-[18px] text-[#59606C] sm:text-[17px]">
                             {subtitle}
                         </p>
                     )}

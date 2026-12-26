@@ -11,6 +11,7 @@ import heroCusotmerApp from '../../../../src/assets/web Images/Hero image/heroim
 import BirthdayCoverageCTA from '../../Category/Photograpy/BirthdayShoot/BirthdayCoverageCTA';
 
 import heropartnerApp from '../../../../src/assets/uthosob-partner.webp'
+import AuthHooks from '../../../Components/Shared/Hook/AuthHooks';
 
 
 const DEFAULT_DATA = {
@@ -31,6 +32,7 @@ const DEFAULT_DATA = {
         {
             label: "Get Birthday Quotations",
             variant: "primary",
+            target : "_blank",
             link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
         },
         {
@@ -238,12 +240,7 @@ const defaultDataBirthdayServices = {
             imagePosition: 'center 35%',
             imageFit: 'cover',
 
-            link: [
-                {
-                    label: "Birthday decoration",
-                    href: "/event-decoration/birthday-decoration/",
-                },
-            ],
+            link: [],
         },
         {
             id: 2,
@@ -290,16 +287,7 @@ const defaultDataBirthdayServices = {
             imagePosition: 'center 35%',
             imageFit: 'cover',
             imageAlt: "Photo booth setup with ring light and decorated backdrop",
-            link: [
-                {
-                    label: "Photo booth rental",
-                    href: "/event-decoration/photo-booth-rental/",
-                },
-                {
-                    label: "360 photo booth rental",
-                    href: "/event-decoration/360-photo-booth-rental/",
-                },
-            ],
+            link: [ ],
         },
         {
             id: 5,
@@ -342,12 +330,7 @@ const defaultDataBirthdayServices = {
             imageAlt: "Birthday event stage lighting and guest seating",
             imagePosition: 'center 35%',
             imageFit: 'cover',
-            link: [
-                {
-                    label: "Sound & lighting",
-                    href: "/sound-lighting/",
-                },
-            ],
+            link: [ ],
         },
     ],
 };
@@ -717,6 +700,8 @@ export default function BirthdayPlannerPage() {
     const sectionClass =
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
+    const {exploreBirthdayServicesRef} = AuthHooks();
+
     return (
         <div className='birthday_planner'>
 
@@ -739,7 +724,7 @@ export default function BirthdayPlannerPage() {
             <div className={`${sectionClass} py-3`}>
                 <EventServicesSection data={defaultDataPlanBirthday}></EventServicesSection>
             </div>
-            <div className={`${sectionClass} py-3`}>
+            <div ref={exploreBirthdayServicesRef} className={`${sectionClass} py-3`}>
                 <EventServicesSection data={defaultDataBirthdayServices}></EventServicesSection>
             </div>
 

@@ -122,9 +122,8 @@ export default function EventDecorWork({
 
         {/* Portfolio Grid */}
         <div
-          className={`mb-8 grid gap-3 sm:gap-5 lg:gap-6 ${
-            gridColumns[columns] || gridColumns[4]
-          }`}
+          className={`mb-8 grid gap-3 sm:gap-5 lg:gap-6 ${gridColumns[columns] || gridColumns[4]
+            }`}
         >
           {portfolioProjects.map((project, index) => (
             <div
@@ -132,9 +131,8 @@ export default function EventDecorWork({
               style={{
                 "--card-index": index,
               }}
-              className={`event-work-card overflow-hidden rounded-2xl ${
-                project.bgColor || "bg-[#FFF0F5]"
-              } shadow-[0_2px_10px_rgba(0,0,0,0.02)]`}
+              className={`event-work-card overflow-hidden rounded-2xl ${project.bgColor || "bg-[#FFF0F5]"
+                } shadow-[0_2px_10px_rgba(0,0,0,0.02)]`}
             >
               {project.image && (
                 <div className="event-work-image-wrap">
@@ -145,9 +143,8 @@ export default function EventDecorWork({
                     decoding="async"
                     width={project.width || 600}
                     height={project.height || 450}
-                    className={`event-work-image w-full ${
-                      project.aspectRatio || imageAspectRatio
-                    } object-cover`}
+                    className={`event-work-image w-full ${project.aspectRatio || imageAspectRatio
+                      } object-cover`}
                   />
                 </div>
               )}
@@ -159,6 +156,7 @@ export default function EventDecorWork({
         {showButton && buttonText && (
           <div className="event-work-button">
             <Button
+              href={'https://play.google.com/store/apps/details?id=xyz.Utshob'}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full rounded-lg border-2 border-[#E62E77] px-6 py-3 text-sm font-semibold text-[#E62E77] transition-colors duration-300 hover:bg-[#FFF0F5] sm:w-fit"

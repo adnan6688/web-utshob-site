@@ -126,7 +126,7 @@ const EventDecorCompleteEvent = ({
     return (
         <section
             ref={sectionRef}
-            className={`complete-event-section ${isVisible ? "is-visible" : ""}`}
+            className={`complete-event-section  ${isVisible ? "is-visible" : ""}`}
         >
             {/* Section Header */}
             <div className="complete-event-header">
@@ -144,7 +144,7 @@ const EventDecorCompleteEvent = ({
             </div>
 
             {/* Services Grid */}
-            <div className="complete-event-grid">
+            <div className="complete-event-grid ">
                 {services.slice(0, 5).map((service, index) => (
                     <article
                         key={service.id}

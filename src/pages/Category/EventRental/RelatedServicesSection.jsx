@@ -79,7 +79,6 @@ const RelatedServicesSection = ({
                             <a
                                 key={service.id}
                                 href={service.link}
-                                target="_blank"
                                 rel="noopener noreferrer"
                                 className="block"
                             >

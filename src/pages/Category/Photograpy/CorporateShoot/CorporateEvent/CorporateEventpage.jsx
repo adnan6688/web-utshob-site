@@ -11,6 +11,7 @@ import heroCusotmerApp from "../../../../../../src/assets/web Images/Hero image/
 import BirthdayCoverageCTA from '../../BirthdayShoot/BirthdayCoverageCTA';
 import heropartnerApp from "../../../../../../src/assets/uthosob-partner.webp";
 import ExploreMorePortfolios from '../../BirthdayShoot/ExploreMorePortfolios';
+import AuthHooks from '../../../../../Components/Shared/Hook/AuthHooks';
 
 
 
@@ -30,6 +31,7 @@ const DEFAULT_DATA = {
         {
             label: "Get Corporate Event Quotations",
             variant: "primary",
+            target: "_blank",
             link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
         },
         {
@@ -674,6 +676,7 @@ export default function CorporateEventpage() {
     const sectionClass =
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
+    const { Explore_CorporateServicRef } = AuthHooks()
     return (
         <div className='CorporateShoot_Event_section'>
 
@@ -698,7 +701,7 @@ export default function CorporateEventpage() {
             </div>
 
 
-            <div className={`${sectionClass} py-4 sm:py-8`}>
+            <div ref={Explore_CorporateServicRef} className={`${sectionClass}  py-4 sm:py-8`}>
                 <EventServicesSection data={defaultDataExploreCorporateServices}></EventServicesSection>
             </div>
 

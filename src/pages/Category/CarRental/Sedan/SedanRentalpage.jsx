@@ -97,6 +97,7 @@ const DEFAULT_DATA_sendHero = {
     {
       label: "Get Sedan Car Rental Quotations",
       variant: "primary",
+      target : "_blank",
       link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     }
   ],

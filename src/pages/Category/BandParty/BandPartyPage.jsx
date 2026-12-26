@@ -12,6 +12,7 @@ import WhyUtshobEventRentalSection from '../EventRental/WhyUtshobEventRentalSect
 import RelatedServicesSection from '../EventRental/RelatedServicesSection';
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import MicrobusAppCTA from '../CarRental/MircobusRental/MicrobusAppCTA';
+import AuthHooks from '../../../Components/Shared/Hook/AuthHooks';
 
 
 const palkiHeroData = {
@@ -29,7 +30,8 @@ const palkiHeroData = {
         {
             label: 'Post Your Requirement',
             variant: 'primary',
-            action: 'open-palki-app',
+            link: 'https://play.google.com/store/apps/details?id=xyz.Utshob',
+            target: '_blank',
         },
         {
             label: 'Explore Services',
@@ -498,6 +500,9 @@ export default function BandPartyPage() {
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
 
+    const { Explore_Palki_Rides_Band_ServicesRef } = AuthHooks()
+
+
     return (
         <div id='band-party-section'>
 
@@ -505,13 +510,13 @@ export default function BandPartyPage() {
                 <Path from={'BANGLADESH EVENT SERVICES'} to={'  PALKI, RIDES & BANDS'} />
             </div>
 
-            <div className={`${sectionClass} mt-3 mb-10`}>
+            <div  className={`${sectionClass} mt-3 mb-10`}>
                 <CarRentalHero data={palkiHeroData} />
             </div>
 
 
-            <div className='bg-[#F5F6F8] py-5 sm:py-8'>
-                <div className={`${sectionClass}`}>
+            <div  className='bg-[#F5F6F8] py-5 sm:py-8'>
+                <div  ref={Explore_Palki_Rides_Band_ServicesRef} className={`${sectionClass}`}>
                     <PalkiServicesSection></PalkiServicesSection>
                 </div>
             </div>

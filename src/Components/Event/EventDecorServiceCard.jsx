@@ -58,23 +58,16 @@ const EventDecorServiceCard = ({
 
               const href = item?.link || item?.href;
 
-              return href ? (
+              return href && (
                 <a
                   key={index}
                   href={href}
-                  target="_blank"
+                  // target="_blank"
                   className="inline-block text-left text-xs   font-semibold leading-[16px] text-[#E62E77] underline sm:text-[14px]"
                 >
                   {label}
                 </a>
-              ) : (
-                <span
-                  key={index}
-                  className="inline-block text-left text-xs font-semibold leading-[16px] text-[#E62E77] sm:text-[14px]"
-                >
-                  {label}
-                </span>
-              );
+              ) ;
             })}
           </div>
         )}

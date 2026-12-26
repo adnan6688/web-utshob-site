@@ -28,6 +28,7 @@ import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import CarRentalChoice from '../../../Components/CarRental/CarRentalChoice';
 import EventDecorPartnerApp from '../../../Components/Event/EventDecorPartnerApp';
 import Path from '../../../Components/Shared/Path';
+import AuthHooks from '../../../Components/Shared/Hook/AuthHooks';
 
 
 const PHOTOGRAPHY_HERO_DATA = {
@@ -50,10 +51,13 @@ const PHOTOGRAPHY_HERO_DATA = {
         {
             label: 'Get Quotations in the App',
             variant: 'primary',
+            link: 'https://play.google.com/store/apps/details?id=xyz.Utshob',
+            target: '_blank',
         },
         {
             label: 'Explore Photography Services',
             variant: 'secondary',
+            action: 'scroll-photography-services',
         },
     ],
     image: photogrpay,
@@ -835,6 +839,11 @@ export default function PhotograpyPage() {
 
     const sectionClass =
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+
+    const { PhotographySectionRef } = AuthHooks()
+
+
+
     return (
         <div id='photography-videography'>
 
@@ -854,7 +863,7 @@ export default function PhotograpyPage() {
 
 
 
-            <div className={`${sectionClass} my-6 sm:my-10`}>
+            <div ref={PhotographySectionRef} className={`${sectionClass} my-6 sm:my-10`}>
                 <CarRentalServices
                     services={photographyServices}
                     title="Photography & Videography Services for Different Needs"
@@ -887,7 +896,7 @@ export default function PhotograpyPage() {
                 />
             </div>
 
-            <div className={`${sectionClass} my-5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-10 `}>
                 <CarRentalCompare
                     title="Compare More Than Photography or Videography Prices"
                     subtitle="Make Your Decision with More Information"
@@ -936,7 +945,7 @@ export default function PhotograpyPage() {
             </div>
 
 
-            <div className={`${sectionClass} my-5 sm:my-10`}>
+            <div className={`${sectionClass} my-5 sm:my-5`}>
                 <EventDecoratorConsider
                     title="How to Choose a Photographer or Videographer"
                     subtitle="Do not make the decision based only on one portfolio image, one video reel or one quotation price. The right provider should match both your creative preference and your service requirement."

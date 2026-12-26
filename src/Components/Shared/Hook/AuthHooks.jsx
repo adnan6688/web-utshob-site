@@ -6,7 +6,7 @@ const AuthHooks = () => {
 
     if (!value) {
         return {
-            scroll: () => {},
+            scroll: () => { },
             homeRef: { current: null },
             eventServicesRef: { current: null },
             serviceRef: { current: null },
@@ -14,8 +14,17 @@ const AuthHooks = () => {
             partnerRef: { current: null },
             customerRef: { current: null },
             howRef: { current: null },
-            serviceCarOptionsRef : {current : null},
-            Event_Decoration_ServicesRef : {current : null}
+            serviceCarOptionsRef: { current: null },
+            Event_Decoration_ServicesRef: { current: null },
+            PhotographySectionRef: { current: null },
+            Explore_Palki_Rides_Band_ServicesRef: { current: null },
+            Explore_CakeServiceRef: { current: null },
+            Explore_DecoratedServices: { current: null },
+            Explore_CorporateServicRef : {current : null},
+            exploreBirthdayServicesRef : {current : null},
+            exporeWeddingServices : {current : null},
+            exploreCorporatePortfolioRef : {current : null}
+
         };
     }
 

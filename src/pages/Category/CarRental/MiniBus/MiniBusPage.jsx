@@ -25,6 +25,7 @@ const busMinibusHeroData = {
         {
             label: "Get Bus & Minibus Quotations",
             variant: "primary",
+            target : "_blank",
             link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
         }
     ],

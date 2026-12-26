@@ -112,7 +112,6 @@ export default function CarRentalExploreOptions({
     subtitle = "Selected real or representative category-level images help you understand the types of vehicles you may request. Exact vehicle availability for a date or trip depends on the partner.",
 }) {
     const [activeCategory, setActiveCategory] = useState(null);
-    const { serviceCarOptionsRef } = AuthHooks();
 
     const vehicleCategories = Array.isArray(categories)
         ? categories
@@ -120,7 +119,7 @@ export default function CarRentalExploreOptions({
 
     return (
         <section
-            ref={serviceCarOptionsRef}
+    
             id="service-car-options"
             className="car-explore-section w-full bg-white text-[#111318]"
         >

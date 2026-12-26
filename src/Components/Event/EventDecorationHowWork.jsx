@@ -135,14 +135,13 @@ export default function EventDecorationHowWork({
   return (
     <section
       ref={sectionRef}
-      className={`event-how-section w-full ${
-        visible ? "event-how-visible" : ""
-      } ${className}`}
+      className={`event-how-section w-full ${visible ? "event-how-visible" : ""
+        } ${className}`}
     >
       <div className="w-full">
 
         {/* Header */}
-        <div className="event-how-header mb-6 sm:mb-10">
+        <div className="event-how-header mb-4">
           {title && (
             <h2 className="mb-2 text-2xl font-bold text-[#111318] sm:text-3xl">
               {title}
@@ -175,9 +174,8 @@ export default function EventDecorationHowWork({
 
         {/* Steps Grid */}
         <div
-          className={`mb-8 grid gap-4 sm:gap-5 lg:mb-12 lg:gap-6 ${
-            gridColumns[columns] || gridColumns[3]
-          }`}
+          className={`mb-8 grid gap-4  ${gridColumns[columns] || gridColumns[3]
+            }`}
         >
           {workSteps.map((step, index) => (
             <div
@@ -231,6 +229,7 @@ export default function EventDecorationHowWork({
         {showButton && buttonText && (
           <div className="event-how-button">
             <Button
+              href={'https://play.google.com/store/apps/details?id=xyz.Utshob'}
               target="_blank"
               rel="noopener noreferrer"
               className={`w-full rounded-lg bg-[#E62E77] px-6 py-3.5 text-sm font-medium text-white shadow-sm transition-colors duration-300 hover:bg-[#d02b5e] sm:w-fit ${buttonClassName}`}

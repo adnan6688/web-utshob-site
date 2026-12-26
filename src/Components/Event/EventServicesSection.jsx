@@ -201,8 +201,7 @@ const EventServicesSection = ({ data = defaultData }) => {
                                 imageFit={service.imageFit || ""}
 
                                 linkText={
-                                    service.linkText ||
-                                    `View ${service.title}`
+                                    service.linkText || ''
                                 }
                                 link={service.link}
                                 links={service.links}

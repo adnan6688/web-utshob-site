@@ -7,7 +7,7 @@ const Button = ({
     img = "",
     disabled = false,
     href,
-    target,
+    target = "",
     rel,
 }) => {
     const commonClassName = `inline-flex hover:cursor-pointer items-center justify-center rounded-2xl font-inter font-medium shadow-sm transition-all duration-200 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 w-fit ${className}`;

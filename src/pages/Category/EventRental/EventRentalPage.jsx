@@ -11,6 +11,7 @@ import WhyUtshobEventRentalSection from './WhyUtshobEventRentalSection';
 import RelatedServicesSection from './RelatedServicesSection';
 import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import MicrobusAppCTA from '../CarRental/MircobusRental/MicrobusAppCTA';
+import AuthHooks from '../../../Components/Shared/Hook/AuthHooks';
 
 
 // eslint-disable-next-line react-refresh/only-export-components
@@ -110,12 +111,13 @@ const decoratorHeroData = {
 
     steps: [],
 
-    imageAspectRatio : "5/3",
+    imageAspectRatio: "5/3",
     buttons: [
         {
             label: 'Get Decorator Quotations',
             variant: 'primary',
-            action: 'open-decorator-app',
+            link: 'https://play.google.com/store/apps/details?id=xyz.Utshob',
+            target: '_blank',
         },
         {
             label: 'Explore Services',
@@ -212,8 +214,10 @@ const decoratorCTAData = {
 export default function EventRentalPage() {
 
     const sectionClass =
-  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+        'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
+
+    const { Explore_DecoratedServices } = AuthHooks()
 
     return (
         <div id='event-rental-section'>
@@ -230,7 +234,7 @@ export default function EventRentalPage() {
             </div>
 
             <div className='bg-[#F5F6F8] mt-4 sm:mt-8 py-4 sm:py-8 '>
-                <div className={`${sectionClass} `}>
+                <div ref={Explore_DecoratedServices} className={`${sectionClass} `}>
                     <DecoratorServicesSection />
 
                 </div>

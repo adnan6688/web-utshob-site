@@ -165,12 +165,8 @@ const NOAH_DATA = {
     {
       label: 'Get Noah Rental Quotations',
       variant: 'primary',
+      target : "_blank",
       link: 'https://play.google.com/store/apps/details?id=xyz.Utshob',
-    },
-    {
-      label: 'Explore Noah Rental Options',
-      variant: 'secondary',
-      action: 'scroll-car-options',
     },
   ],
 

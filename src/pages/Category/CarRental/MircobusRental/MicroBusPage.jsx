@@ -146,7 +146,8 @@ const microbusHeroData = {
         {
             label: 'Find Microbus Options',
             variant: 'primary',
-            action: 'scroll-car-options',
+            link : "https://play.google.com/store/apps/details?id=xyz.Utshob",
+            target : "_blank",
         },
     ],
 

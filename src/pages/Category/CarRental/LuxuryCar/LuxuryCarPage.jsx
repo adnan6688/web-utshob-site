@@ -25,6 +25,7 @@ const luxuryCarHeroData = {
     {
       label: "Get Luxury Car Quotations",
       variant: "primary",
+      target : "_blank",
       link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
     },
   ],

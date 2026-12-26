@@ -17,6 +17,7 @@ import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import EventDecorYourChoice from '../../../Components/Event/EventDecorYourChoice';
 import EventDecorPartnerApp from '../../../Components/Event/EventDecorPartnerApp';
 import NeedHelp from '../../../Components/Event/NeedHelp';
+import AuthHooks from '../../../Components/Shared/Hook/AuthHooks';
 
 
 const cakeHeroData = {
@@ -31,12 +32,12 @@ const cakeHeroData = {
         'Compare Baker Bids',
         'Book',
     ],
-
     buttons: [
         {
             label: 'Get Multiple Quotations',
             variant: 'primary',
-            action: 'app',
+            link: 'https://play.google.com/store/apps/details?id=xyz.Utshob',
+            target: '_blank',
         },
         {
             label: 'Explore Cake Services',
@@ -395,7 +396,7 @@ const cakeWorkData = {
             alt: "Personalized homemade themed cake design inspiration",
             bgColor: "bg-[#F8F3EC]",
         },
-         {
+        {
             id: 8,
             title: "Custom Theme Cakes",
             image: "/images/cake/holudCakeWedding.webp",
@@ -720,6 +721,8 @@ export default function CagePage() {
 
     const sectionClass =
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+
+    const { Explore_CakeServiceRef } = AuthHooks()
     return (
         <div id='cake-section'>
             <div className={` flex justify-start`}>
@@ -737,7 +740,7 @@ export default function CagePage() {
 
             </div>
 
-            <div className={`${sectionClass}`}>
+            <div ref={Explore_CakeServiceRef} className={`${sectionClass}`}>
                 <EventServicesSection data={cakeServicesData} />
             </div>
 

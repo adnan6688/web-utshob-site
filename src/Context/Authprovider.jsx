@@ -11,16 +11,26 @@ const Authprovider = ({ children }) => {
     const howRef = useRef(null);
     const serviceCarOptionsRef = useRef(null);
     const Event_Decoration_ServicesRef = useRef(null);
+    const PhotographySectionRef = useRef(null);
+    const Explore_Palki_Rides_Band_ServicesRef = useRef(null);
+    const exploreCorporatePortfolioRef = useRef(null);
+    const Explore_CakeServiceRef = useRef(null);
+    const exploreBirthdayServicesRef = useRef(null);
+    const Explore_DecoratedServices = useRef(null);
+    const Explore_CorporateServicRef = useRef(null);
+    const exporeWeddingServices  = useRef(null);
+
+    
+
 
 
     const scroll = (value) => {
         const element = value?.current;
 
-        if (!element) {
-            return;
-        }
+        if (!element) return;
 
         const offset = 96;
+
         const top =
             element.getBoundingClientRect().top +
             window.scrollY -
@@ -41,8 +51,16 @@ const Authprovider = ({ children }) => {
         partnerRef,
         customerRef,
         howRef,
+        Explore_DecoratedServices,
+        Explore_CakeServiceRef,
         serviceCarOptionsRef,
-        Event_Decoration_ServicesRef
+        Event_Decoration_ServicesRef,
+        PhotographySectionRef,
+        exporeWeddingServices ,
+        Explore_CorporateServicRef,
+        exploreBirthdayServicesRef,
+        exploreCorporatePortfolioRef ,
+        Explore_Palki_Rides_Band_ServicesRef
     };
 
     return (

@@ -60,12 +60,58 @@ export default function CarRentalHero({ data = {} }) {
         imagePosition,
     } = heroData;
 
-    const { scroll, serviceCarOptionsRef } = AuthHooks();
+    const { scroll, exploreCorporatePortfolioRef, serviceCarOptionsRef, exploreBirthdayServicesRef, exporeWeddingServices, Explore_CorporateServicRef, Explore_DecoratedServices, PhotographySectionRef, Explore_Palki_Rides_Band_ServicesRef, Explore_CakeServiceRef } = AuthHooks();
 
     const handleButtonClick = (button) => {
+
+        if (button.action === 'scroll-photography-services') {
+            scroll(PhotographySectionRef);
+
+        }
+        if (button.action === 'scroll-palki-services') {
+            scroll(Explore_Palki_Rides_Band_ServicesRef);
+
+        }
         if (button.action === 'scroll-car-options') {
             scroll(serviceCarOptionsRef);
+
         }
+        if (button.action === 'scroll-car-options') {
+            scroll(serviceCarOptionsRef);
+
+        }
+
+        if (button.action === 'scroll-cake-services') {
+            scroll(Explore_CakeServiceRef);
+
+
+        }
+
+        if (button.action === 'scroll-decorator-services') {
+            scroll(Explore_DecoratedServices);
+
+
+        }
+        if (button.action === 'scroll-corporate-services') {
+            scroll(Explore_CorporateServicRef);
+
+
+        }
+        if (button.action === 'scroll-wedding-services') {
+            scroll(exporeWeddingServices);
+
+
+        }
+        if (button.action == 'scroll-birthday-services') {
+            scroll(exploreBirthdayServicesRef)
+        }
+        if (button.action == 'scroll-corporate-portfolio') {
+            scroll(exploreCorporatePortfolioRef)
+        }
+
+
+
+
 
         button.onClick?.();
     };
@@ -137,8 +183,8 @@ export default function CarRentalHero({ data = {} }) {
                                 }
                                 disabled={button.disabled}
                                 className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${button.variant === 'primary'
-                                        ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
-                                        : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
+                                    ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
+                                    : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
                                     }`}
                             >
                                 {button.label}

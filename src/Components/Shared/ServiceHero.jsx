@@ -105,15 +105,16 @@ const ServiceHero = ({
                         {/* Buttons */}
                         {(primaryButton || secondaryButton) && (
                             <div className="mt-5 flex w-full flex-col gap-3 text-sm sm:mt-6 sm:w-fit sm:flex-row sm:flex-wrap">
-
                                 {primaryButton && (
-                                    <Link
-                                        to={primaryButton.href}
+                                    <a
+                                        href={primaryButton.href}
                                         onClick={onPrimaryClick}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                         className="inline-flex min-h-11 w-full items-center justify-center rounded-lg bg-[#E62E77] px-5 py-3 text-center font-semibold text-white transition-all duration-300 hover:bg-[#CC0166] hover:shadow-md sm:w-fit"
                                     >
                                         {primaryButton.text}
-                                    </Link>
+                                    </a>
                                 )}
 
                                 {secondaryButton && (

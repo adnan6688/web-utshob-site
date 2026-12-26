@@ -10,6 +10,7 @@ import QuestionAns from '../../../Components/QuestionAns/QuestionAns';
 import heroCusotmerApp from "../../../../src/assets/web Images/Hero image/heroimage.webp";
 import BirthdayCoverageCTA from '../../Category/Photograpy/BirthdayShoot/BirthdayCoverageCTA';
 import partnerAppIMage from "../../../../src/assets/uthosob-partner.webp";
+import AuthHooks from '../../../Components/Shared/Hook/AuthHooks';
 
 
 const DEFAULT_DATA = {
@@ -29,6 +30,7 @@ const DEFAULT_DATA = {
         {
             label: "Get Wedding Quotations",
             variant: "primary",
+            target: "_blank",
             link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
         },
         {
@@ -764,6 +766,8 @@ export default function WeddingPlannerPage() {
     const sectionClass =
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
+    const { exporeWeddingServices } = AuthHooks()
+
     return (
         <div className='wedding_planner'>
 
@@ -788,7 +792,7 @@ export default function WeddingPlannerPage() {
             </div>
 
 
-            <div className={`${sectionClass} py-4 sm:py-8`}>
+            <div ref={exporeWeddingServices} className={`${sectionClass} py-4 sm:py-8`}>
                 <EventServicesSection data={defaultDataExploreWeddingServices}></EventServicesSection>
             </div>
 
