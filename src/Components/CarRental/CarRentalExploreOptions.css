@@ -243,6 +243,7 @@
 
 /* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
+
     .car-explore-card,
     .car-explore-info-card {
         animation: none;

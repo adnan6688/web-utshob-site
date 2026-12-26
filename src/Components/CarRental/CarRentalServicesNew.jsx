@@ -1,3 +1,4 @@
+
 import React from "react";
 import "./CarRentalServicesNew.css";
 
@@ -121,11 +122,14 @@ export default function CarRentalServicesNew({
     title = "Car Rental Services for Different Travel and Event Needs",
     subtitle = "From one Sedan to multiple wedding or event vehicles, explore car rental options based on the trip you actually need.",
 }) {
-    const rentalServices = Array.isArray(services) ? services : [];
+    const rentalServices = Array.isArray(services)
+        ? services
+        : defaultRentalServices;
 
     return (
-        <section className="car-services-section w-full">
+        <section className="car-services-section">
             <div className="car-services-container">
+
                 {/* Section Heading */}
                 <div className="car-services-heading">
                     {title && <h2>{title}</h2>}
@@ -140,6 +144,17 @@ export default function CarRentalServicesNew({
                             className="car-service-card"
                             style={{ "--card-index": index }}
                         >
+                            {service.image && (
+                                <div className="car-service-image">
+                                    <img
+                                        src={service.image}
+                                        alt={service.imageAlt || service.title}
+                                        loading="lazy"
+                                        decoding="async"
+                                    />
+                                </div>
+                            )}
+
                             <div className="car-service-content">
                                 <h3>{service.title}</h3>
 
@@ -162,16 +177,6 @@ export default function CarRentalServicesNew({
                                     </a>
                                 )}
                             </div>
-
-                            {service.image && (
-                                <div className="car-service-image">
-                                    <img
-                                        src={service.image}
-                                        alt={service.imageAlt || service.title}
-                                        loading="lazy"
-                                    />
-                                </div>
-                            )}
                         </article>
                     ))}
                 </div>
