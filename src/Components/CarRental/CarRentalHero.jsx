@@ -109,7 +109,7 @@ export default function CarRentalHero({ data = {} }) {
 
                     {/* Process Steps */}
                     {steps?.length > 0 && (
-                        <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-2 rounded-full bg-[#F4F6F8] py-2.5 text-xs leading-relaxed text-[#111318] sm:text-sm">
+                        <div className="flex flex-wrap items-center sm:justify-center gap-x-2 gap-y-2 rounded-full sm:bg-[#F4F6F8] py-2.5 text-xs leading-relaxed text-[#111318] sm:text-sm">
                             {steps.map((step, index) => (
                                 <React.Fragment key={`${step}-${index}`}>
                                     <span>{step}</span>
