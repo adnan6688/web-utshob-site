@@ -12,6 +12,9 @@ import {
 import { FaArrowRight } from 'react-icons/fa6';
 import Button from '../../Shared/Button';
 import weddingStageDecoration from '../../../../public/images/weddingPhoto/weddingStageDecoration.webp'
+const APP_DOWNLOAD_URL =
+    "https://play.google.com/store/apps/details?id=xyz.Utshob";
+
 
 const StageHeroSection = ({
     title = 'Wedding Stage Decoration',
@@ -92,10 +95,11 @@ const StageHeroSection = ({
                     {/* Bottom Section */}
                     <div className="space-y-4">
 
-                        {/* Action Buttons */}
+
                         <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-4">
                             <Button
                                 type="button"
+                                onClick={() => window.open(APP_DOWNLOAD_URL, "_blank", "noopener,noreferrer")}
                                 className="flex-1 w-full sm:w-auto rounded-lg bg-[#E62E77] px-6 py-3.5 text-sm text-white transition-colors duration-200 hover:bg-[#D81B60] sm:text-[15px]"
                             >
                                 Get Wedding Stage Quotations
@@ -103,6 +107,7 @@ const StageHeroSection = ({
 
                             <Button
                                 type="button"
+                                onClick={() => window.open(APP_DOWNLOAD_URL, "_blank", "noopener,noreferrer")}
                                 className="flex-1 w-full sm:w-auto rounded-lg border border-[#E62E77] px-6 py-3.5 text-sm text-[#E62E77] shadow-none transition-colors duration-200 hover:bg-pink-50 sm:text-[15px]"
                             >
                                 Explore Wedding Stage in App
