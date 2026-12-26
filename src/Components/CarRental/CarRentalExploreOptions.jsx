@@ -32,7 +32,7 @@ const defaultVehicleCategories = [
         alt: "Groom's wedding car",
         icon: Heart,
         bg: "bg-[#EDF8FF]",
-        link: null,
+        link: '/car-rental/wedding/',
     },
     {
         id: "decorated-wedding-car",
@@ -82,7 +82,7 @@ const defaultVehicleCategories = [
         alt: "Coaster rental vehicle",
         icon: Bus,
         bg: "bg-[#FFF1F6]",
-        link: null,
+        link: '/car-rental/minibus-rental',
     },
     {
         id: "bus",
