@@ -10,9 +10,8 @@ const DEFAULT_DATA = {
     imagePosition: '',
 
     description: [
-        'Find car rental services in Dhaka and across Bangladesh based on the trip or event you actually need. Define the vehicle, passenger, route and timing.',
-        'Receive partner quotations.',
-        'Compare actual proposed vehicles before choosing.',
+        'Find car rental services in Dhaka and across Bangladesh based on the trip or event you actually need. Choose a Sedan, Noah, HiAce, Bus / Minibus or Luxury Car — or define your passenger, route and vehicle requirements and let relevant partners propose suitable available options.',
+        'Compare the actual proposed vehicle, model, exterior and interior photos, quotation price, partner ratings and reviews before you choose.',
     ],
 
     steps: [
@@ -42,7 +41,6 @@ const DEFAULT_DATA = {
     imageTitle: 'Car Rental Services in Bangladesh - Utshob.xyz',
     imageAspectRatio: '4/3',
 };
-
 export default function CarRentalHero({ data = {} }) {
     const heroData = {
         ...DEFAULT_DATA,
@@ -96,13 +94,13 @@ export default function CarRentalHero({ data = {} }) {
                                 description.map((item, index) => (
                                     <p
                                         key={index}
-                                        className="text-sm leading-[27px] text-[#5E6878] sm:text-[17px]"
+                                        className="text-sm leading-[27px] text-[#59606C] sm:text-[17px]"
                                     >
                                         {item}
                                     </p>
                                 ))
                             ) : (
-                                <p className="text-sm leading-normal text-[#5E6878] sm:text-base">
+                                <p className="text-sm leading-normal text-[#59606C] sm:text-base">
                                     {description}
                                 </p>
                             )}
@@ -138,11 +136,10 @@ export default function CarRentalHero({ data = {} }) {
                                         : button.onClick
                                 }
                                 disabled={button.disabled}
-                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${
-                                    button.variant === 'primary'
+                                className={`w-full rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-300 sm:w-fit ${button.variant === 'primary'
                                         ? 'bg-[#E62E77] text-white shadow-sm hover:bg-[#CC0166]'
                                         : 'border border-rose-300 bg-white text-[#E62E77] hover:bg-[#FFF1F6]'
-                                }`}
+                                    }`}
                             >
                                 {button.label}
                             </Button>
@@ -164,9 +161,8 @@ export default function CarRentalHero({ data = {} }) {
                             title={imageTitle}
                             loading="lazy"
                             decoding="async"
-                            className={`absolute inset-0 h-full w-full object-cover ${
-                                imagePosition || 'object-center'
-                            }`}
+                            className={`absolute inset-0 h-full w-full object-cover ${imagePosition || 'object-center'
+                                }`}
                         />
                     </div>
                 </div>

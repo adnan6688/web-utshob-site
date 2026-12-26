@@ -17,6 +17,7 @@ import CarRentalChoice from '../../../Components/CarRental/CarRentalChoice';
 import EventDecorPartnerApp from '../../../Components/Event/EventDecorPartnerApp';
 import NeedHelp from '../../../Components/Event/NeedHelp';
 import Path from '../../../Components/Shared/Path';
+import CarRentalServicesNew from '../../../Components/CarRental/CarRentalServicesNew';
 
 
 
@@ -189,7 +190,7 @@ export default function CarRentalCategory() {
             </div>
 
             <div className={`${sectionClass} my-5`}>
-                <CarRentalServices></CarRentalServices>
+                <CarRentalServicesNew />
             </div>
 
 

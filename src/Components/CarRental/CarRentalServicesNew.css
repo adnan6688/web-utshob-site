@@ -1,0 +1,242 @@
+.car-services-section {
+    width: 100%;
+}
+
+.car-services-container {
+    width: 100%;
+}
+
+/* Section Heading */
+.car-services-heading {
+    margin-bottom: 20px;
+}
+
+.car-services-heading h2 {
+    margin: 0 0 7px;
+    color: #171b20;
+    font-size: 30px;
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+.car-services-heading p {
+    margin: 0;
+    color: #626b78;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Grid */
+.car-services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 14px;
+}
+
+/* Card */
+.car-service-card {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 14px;
+    min-width: 0;
+    padding: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e5e8ed;
+    border-radius: 13px;
+
+    animation: carServiceFadeUp 0.55s ease both;
+    animation-delay: calc(var(--card-index, 0) * 70ms);
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+
+.car-service-card:hover {
+    border-color: #f0b5ce;
+    box-shadow: 0 7px 22px rgba(30, 40, 55, 0.07);
+    transform: translateY(-3px);
+}
+
+/* Text Content */
+.car-service-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.car-service-content h3 {
+    margin: 0 0 7px;
+    color: #20242a;
+    font-size: 18px;
+    font-weight: 750;
+    line-height: 1.45;
+}
+
+.car-service-descriptions {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.car-service-descriptions p {
+    margin: 0;
+    color: #626b78;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.car-service-link {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 10px;
+    color: #d61f68;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.car-service-link:hover {
+    color: #a90e4c;
+    text-decoration: underline;
+}
+
+/* Image */
+.car-service-image {
+    flex: 0 0 34%;
+    width: 34%;
+    min-width: 100px;
+    max-width: 200px;
+    align-self: center;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #f1f3f5;
+}
+
+.car-service-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.car-service-card:hover .car-service-image img {
+    transform: scale(1.06);
+}
+
+/* Simple Animation */
+@keyframes carServiceFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tablet */
+@media (max-width: 767px) {
+    .car-services-grid {
+        gap: 11px;
+    }
+
+    .car-service-card {
+        gap: 10px;
+        padding: 11px;
+    }
+
+    .car-service-image {
+        flex-basis: 32%;
+        width: 32%;
+        min-width: 90px;
+    }
+
+    .car-service-image img {
+        height: 85px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+    .car-services-heading {
+        margin-bottom: 15px;
+    }
+
+    .car-services-heading h2 {
+        font-size: 21px;
+    }
+
+    .car-services-grid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
+
+    .car-service-card {
+        gap: 12px;
+        padding: 12px;
+        border-radius: 11px;
+    }
+
+    .car-service-content h3 {
+        font-size: 14px;
+    }
+
+    .car-service-descriptions p {
+        font-size: 12px;
+    }
+
+    .car-service-image {
+        flex-basis: 34%;
+        width: 34%;
+        min-width: 105px;
+        max-width: 135px;
+    }
+
+    .car-service-image img {
+        height: 90px;
+    }
+}
+
+/* Very Small Mobile */
+@media (max-width: 360px) {
+    .car-service-card {
+        flex-direction: column;
+    }
+
+    .car-service-image {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+    }
+
+    .car-service-image img {
+        height: 145px;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .car-service-card {
+        animation: none;
+        transition: none;
+    }
+
+    .car-service-card:hover {
+        transform: none;
+    }
+
+    .car-service-image img {
+        transition: none;
+    }
+}

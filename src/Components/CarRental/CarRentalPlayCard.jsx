@@ -32,9 +32,21 @@ export default function CarRentalPlayCard() {
   ];
 
   const exampleSteps = [
-    'Groom\'s Car',
-    'Noah / HiAce for family',
-    'Bus / Minibus for guests'
+    {
+      title: "Groom's Car",
+      image: "/images/car/decorated-sedan-car.webp",
+      alt: "Decorated groom's car",
+    },
+    {
+      title: "Noah / HiAce for family",
+      image: "/images/car/mircobus.webp",
+      alt: "Noah and HiAce for family transportation",
+    },
+    {
+      title: "Bus / Minibus for guests",
+      image: "/images/minibus/minibus.webp",
+      alt: "Bus and minibus for wedding guests",
+    },
   ];
 
   return (
@@ -85,30 +97,51 @@ export default function CarRentalPlayCard() {
       </div>
 
       {/* Example Box */}
-      <div className="border border-[#D61F68] rounded-xl bg-[#EDF8FF] ounded-2xl p-6 sm:p-8 mb-10">
-        <span className="text-[14px] font-bold tracking-normalr text-pink-600 uppercase block mb-1">
+      {/* Example Box */}
+      <div className="mb-10 rounded-2xl border border-[#D61F68] bg-[#EDF8FF] p-3 sm:p-5">
+
+        <span className="mb-1 block text-[12px] font-bold uppercase tracking-normal text-[#D61F68]">
           MIXED TRANSPORT PLAN EXAMPLE
         </span>
-        <p className="text-sm sm:text-sm text-[#59606C] mb-6">
+
+        <p className="mb-4 text-xs leading-relaxed text-[#59606C] sm:text-sm">
           One event requirement can combine the transport needed for each passenger group.
         </p>
 
-        {/* Step pills line */}
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+        {/* Example Steps */}
+        <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-2">
+
           {exampleSteps.map((step, idx) => (
             <React.Fragment key={idx}>
-              <div className="w-full md:w-auto flex-1 bg-white rounded-full px-6 py-3 text-sm sm:text-sm font-semibold text-[#111318] text-center shadow-xs">
-                {step}
+
+              {/* Step Item */}
+              <div className="flex w-full flex-1 items-center gap-2 rounded-xl bg-[#FFF1F6] p-2.5 sm:min-w-0">
+
+                <div className="h-14 w-20 shrink-0 overflow-hidden rounded-lg bg-white">
+                  <img
+                    src={step.image}
+                    alt={step.alt}
+                    className="h-full w-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+
+                <span className="text-xs font-bold leading-snug text-[#111318] sm:text-[13px]">
+                  {step.title}
+                </span>
+
               </div>
+
+              {/* Plus Icon */}
               {idx < exampleSteps.length - 1 && (
-                <div className="flex items-center justify-center">
-                  <div className="w-7 h-7 rounded-full bg-[#D61F68] text-black flex items-center justify-center shrink-0">
-                    <FaPlus className="w-4 h-4 rotate-90 md:rotate-0" />
-                  </div>
+                <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#D61F68] text-white">
+                  <FaPlus className="h-3.5 w-3.5 rotate-90 sm:rotate-0" />
                 </div>
               )}
+
             </React.Fragment>
           ))}
+
         </div>
       </div>
 

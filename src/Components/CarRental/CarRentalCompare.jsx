@@ -3,54 +3,60 @@ import React from "react";
 import { Check } from "lucide-react";
 
 const defaultComparisonItems = [
-  {
-    id: 1,
-    title: "Actual Vehicle",
-    description:
-      "Check which vehicle the partner is proposing for your requirement.",
-  },
-  {
-    id: 2,
-    title: "Vehicle Model",
-    description:
-      "Confirm the proposed model if it matters to you.",
-  },
-  {
-    id: 3,
-    title: "Passenger Capacity",
-    description:
-      "For group vehicles, make sure the proposed capacity fits the number of passengers.",
-  },
-  {
-    id: 4,
-    title: "Exterior & Interior Photos",
-    description:
-      "Review the outside condition and inside of the actual proposed vehicle before choosing.",
-  },
-  {
-    id: 5,
-    title: "Route & Timing Match",
-    description:
-      "Confirm pickup, destination, start/end timing and return requirement.",
-  },
-  {
-    id: 6,
-    title: "Stops, Extra Trips & Decoration",
-    description:
-      "Confirm required stops, additional trips and any wedding decoration requirement are included.",
-  },
-  {
-    id: 7,
-    title: "Partner Rating & Reviews",
-    description:
-      "Use previous customer feedback as another comparison signal.",
-  },
-  {
-    id: 8,
-    title: "Price",
-    description:
-      "Compare the quotation after understanding the vehicle and complete requirement it covers.",
-  },
+    {
+        id: 1,
+        title: "Actual Vehicle",
+        description:
+            "Check the actual vehicle offered, not just a representative website image. Confirm it matches your travel requirement.",
+    },
+    {
+        id: 2,
+        title: "Vehicle Model",
+        description:
+            "Confirm the proposed model if the preference matters. If you are flexible, compare suitable alternatives from partners.",
+    },
+    {
+        id: 3,
+        title: "Passenger Capacity",
+        description:
+            "Compare actual passenger capacity and luggage needs. Do not assume a fixed capacity from the vehicle type alone.",
+    },
+    {
+        id: 4,
+        title: "Exterior & Interior Photos",
+        description:
+            "Review exterior and interior photos of the actual proposed vehicle to understand its condition and suitability.",
+    },
+    {
+        id: 5,
+        title: "Route & Timing Match",
+        description:
+            "Confirm pickup, destination, start and end time, and return details against the trip you requested.",
+    },
+    {
+        id: 6,
+        title: "Stops, Extra Trips & Decoration",
+        description:
+            "Check the scope for planned stops, additional trips and wedding decoration. State these in the request before partners quote.",
+    },
+    {
+        id: 7,
+        title: "Partner Rating & Reviews",
+        description:
+            "Use previous customer feedback alongside the vehicle, route, scope and price to compare partner proposals.",
+    },
+    {
+        id: 8,
+        title: "Price",
+        description:
+            "Compare the total quotation against the same requirement. A lower rate alone does not establish a better transport offer.",
+    },
+    {
+        id: 9,
+        title: "Included & Excluded Items",
+        description:
+            "For the stated trip, driver, fuel and toll are included. Confirm any extra trips, waiting or decoration scope before booking.",
+    },
 ];
 
 export default function CarRentalCompare({

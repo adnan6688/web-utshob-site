@@ -1,6 +1,6 @@
 import React from 'react';
 import Button from '../../Shared/Button';
-const decoratedCar = "/images/event/carDecor.webp";
+const decoratedCar = "/images/car/decorated-luxury-wedding-car.webp";
 
 
 
