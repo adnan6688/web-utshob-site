@@ -85,7 +85,7 @@ export default function BusRentalOptions({
                 {data.title && (
                     <div className={`bus-options-header mb-4 ${styles.header || ""}`}>
                         <h2
-                            className={`text-xl font-bold leading-tight text-[#202536] sm:text-3xl ${styles.title || ""}`}
+                            className={`text-xl font-bold leading-normal text-[#202536] sm:text-3xl ${styles.title || ""}`}
                         >
                             {data.title}
                         </h2>
@@ -123,7 +123,7 @@ export default function BusRentalOptions({
 
                                 {card.title && (
                                     <h3
-                                        className={`text-sm  sm:text-[22px] font-bold leading-snug text-[#202536] ${styles.cardTitle || ""}`}
+                                        className={`text-[15px]  sm:text-[17px] font-bold leading-normal text-[#202536] ${styles.cardTitle || ""}`}
                                     >
                                         {card.title}
                                     </h3>
@@ -131,7 +131,7 @@ export default function BusRentalOptions({
 
                                 {card.description && (
                                     <p
-                                        className={`mt-2 text-xs sm:text-[17px] leading-[1.65] text-[#747B87] sm:text-sm ${styles.description || ""}`}
+                                        className={`mt-2 text-sm sm:text-[15ps] leading-[1.65] text-[#747B87] sm:text-sm ${styles.description || ""}`}
                                     >
                                         {card.description}
                                     </p>
