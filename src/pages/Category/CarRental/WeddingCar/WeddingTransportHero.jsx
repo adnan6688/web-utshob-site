@@ -68,13 +68,13 @@ export default function WeddingTransportHero({
                 {/* Left Content */}
                 <div className="min-w-0">
                     {badge && (
-                        <span className="inline-flex rounded-full bg-[#FFF0F6] px-3 py-1 text-[9px] font-extrabold tracking-wide text-[#D61F68] sm:text-[10px]">
+                        <span className="inline-flex rounded-full bg-[#FFF0F6] px-3 py-1 text-[9px] font-extrabold tracking-normal text-[#D61F68] sm:text-[10px]">
                             {badge}
                         </span>
                     )}
 
                     {title && (
-                        <h1 className="mt-3 text-[30px] font-extrabold leading-[1.15] tracking-tight text-[#171B2B] sm:text-3xl ">
+                        <h1 className="mt-3 text-[30px] font-extrabold leading-[1.15] tracking-normal text-[#171B2B] sm:text-3xl ">
                             {title}
                         </h1>
                     )}
@@ -90,7 +90,7 @@ export default function WeddingTransportHero({
                             {paragraphs.map((paragraph, index) => (
                                 <p
                                     key={index}
-                                    className="text-[12px] leading-[1.7] text-[#5E6878] sm:text-[18px]"
+                                    className="text-sm leading-[1.7] text-[#5E6878] sm:text-[18px]"
                                 >
                                     {paragraph}
                                 </p>
@@ -99,7 +99,7 @@ export default function WeddingTransportHero({
                     )}
 
                     {processSteps?.length > 0 && (
-                        <div className="mt-4 flex flex-wrap items-center gap-x-1.5 gap-y-2 text-[11px] font-bold leading-relaxed text-[#C91D61] sm:text-sm">
+                        <div className="mt-4 flex flex-wrap items-center gap-x-1.5 gap-y-2 text-[12px] font-bold leading-relaxed text-[#C91D61] sm:text-sm">
                             {processSteps.map((step, index) => (
                                 <React.Fragment key={index}>
                                     <span>{step}</span>
@@ -119,7 +119,7 @@ export default function WeddingTransportHero({
                     {buttonText && buttonLink && (
                         <a
                             href={buttonLink}
-                            className="mt-4 inline-flex min-h-10 items-center justify-center rounded-lg bg-[#D61F68] px-4 py-2.5 text-center text-[11px] font-bold text-white transition-colors duration-200 hover:bg-[#B91555] sm:text-xs"
+                            className="mt-4 inline-flex w-full sm:w-auto min-h-10 items-center justify-center rounded-lg bg-[#D61F68] px-4 py-2.5 text-center text-[11px] font-bold text-white transition-colors duration-200 hover:bg-[#B91555] sm:text-xs"
                         >
                             {buttonText}
                         </a>
