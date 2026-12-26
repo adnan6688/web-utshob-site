@@ -15,10 +15,11 @@ const defaultAuthContext = {
   Explore_Palki_Rides_Band_ServicesRef: { current: null },
   Explore_CakeServiceRef: { current: null },
   Explore_DecoratedServices: { current: null },
-  Explore_CorporateServicRef  : {current : null},
-  exporeWeddingServices : {current : null},
-  exploreBirthdayServicesRef : {current : null},
-  exploreCorporatePortfolioRef : {current : null}
+  Explore_CorporateServicRef: { current: null },
+  exporeWeddingServices: { current: null },
+  exploreBirthdayServicesRef: { current: null },
+  exploreCorporatePortfolioRef: { current: null },
+  explore_catalog_basorghor_decoration: { current: null },
 };
 
 export const AuthContext = createContext(defaultAuthContext);

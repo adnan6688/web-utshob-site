@@ -23,7 +23,8 @@ const AuthHooks = () => {
             Explore_CorporateServicRef : {current : null},
             exploreBirthdayServicesRef : {current : null},
             exporeWeddingServices : {current : null},
-            exploreCorporatePortfolioRef : {current : null}
+            exploreCorporatePortfolioRef : {current : null},
+            explore_catalog_basorghor_decoration : {current : null}
 
         };
     }

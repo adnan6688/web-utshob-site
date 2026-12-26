@@ -1,4 +1,5 @@
 
+import { ArrowRight } from "lucide-react";
 import React from "react";
 
 const RelatedWeddingServices = ({
@@ -16,7 +17,7 @@ const RelatedWeddingServices = ({
         },
         {
             title: "Wedding Photo & Video Combo",
-            href: "/wedding-photo-video-combo",
+            href: "/photography-videography",
         },
         {
             title: "Pre-Wedding Photography",
@@ -28,7 +29,7 @@ const RelatedWeddingServices = ({
         },
         {
             title: "Holud Photography",
-            href: "/holud-photography",
+            href: "/photography-videography",
         },
         {
             title: "Engagement Photography",
@@ -43,7 +44,7 @@ const RelatedWeddingServices = ({
         },
         {
             title: "Wedding Planner",
-            href: "/wedding-planner",
+            href: "/wedding-planning",
         },
     ],
 }) => {
@@ -52,15 +53,16 @@ const RelatedWeddingServices = ({
             href={service.href}
             className="group flex min-h-[42px] items-center justify-between gap-2 rounded-lg border border-[#E2E6EB] bg-white px-3 py-2.5 transition-all duration-300 hover:border-[#E62E77] hover:shadow-sm"
         >
-            <span className="text-[11px] font-medium text-[#222222] transition-colors group-hover:text-[#E62E77] sm:text-xs">
+            <span className="text-sm font-medium text-[#222222] transition-colors group-hover:text-[#E62E77] sm:text-sm brder">
                 {service.title}
             </span>
 
-            <span className="flex shrink-0 items-center gap-1 text-[10px] font-medium text-[#E62E77]">
+            <span className="flex shrink-0 items-center gap-1 text-sm font-medium text-[#E62E77]">
                 View
-                <span className="transition-transform duration-300 group-hover:translate-x-1">
-                    →
-                </span>
+                <ArrowRight
+                    size={13}
+                    className="transition-transform duration-300 group-hover:translate-x-1"
+                />
             </span>
         </a>
     );
@@ -83,7 +85,7 @@ const RelatedWeddingServices = ({
                 {/* Wedding Shoot Services */}
                 <div className="mb-5">
 
-                    <h3 className="mb-3 text-[9px] font-bold uppercase tracking-wide text-[#E62E77]">
+                    <h3 className="mb-3 text-sm font-bold  tracking-normal text-[#E62E77]">
                         Wedding Shoot Services
                     </h3>
 
@@ -101,7 +103,7 @@ const RelatedWeddingServices = ({
                 {/* Complete Your Wedding */}
                 <div>
 
-                    <h3 className="mb-3 text-[9px] font-bold uppercase tracking-wide text-[#E62E77]">
+                    <h3 className="mb-3 text-sm font-bold  tracking-normal text-[#E62E77]">
                         Complete Your Wedding
                     </h3>
 

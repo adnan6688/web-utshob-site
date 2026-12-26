@@ -23,8 +23,8 @@ const WEDDING_REQUIREMENTS = [
 
 const WeddingShootRequirementSection = () => {
     return (
-        <section className="w-full bg-[#FFF1F6] px-4 py-8 sm:px-6 sm:py-9 lg:px-8">
-            <div className="mx-auto max-w-[1216px]">
+        <section className="">
+            <div className="">
 
                 {/* Heading */}
                 <div className="mb-3">
@@ -40,12 +40,12 @@ const WeddingShootRequirementSection = () => {
                 {/* Requirements Card */}
                 <div className="rounded-xl border border-[#E9E5E8] bg-white p-3 sm:p-4">
 
-                    <p className="mb-3 text-[14px] font-bold uppercase tracking-[0.3px] text-[#CC0166]">
+                    <p className="mb-3 text-[14px] font-bold uppercase tracking-normal text-[#CC0166]">
                         Define Your Exact Wedding Requirement
                     </p>
 
                     {/* Requirement Grid */}
-                    <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2 lg:grid-cols-4">
+                    <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
                         {WEDDING_REQUIREMENTS.map((requirement) => (
                             <div
                                 key={requirement}
@@ -53,7 +53,7 @@ const WeddingShootRequirementSection = () => {
                             >
                                 <span className="h-[5px] w-[5px] shrink-0 rounded-full bg-[#E62E77]" />
 
-                                <span className="text-[13px] font-medium leading-snug text-[#30343B]">
+                                <span className="text-sm sm:text-base leading-normal text-[#30343B]">
                                     {requirement}
                                 </span>
                             </div>

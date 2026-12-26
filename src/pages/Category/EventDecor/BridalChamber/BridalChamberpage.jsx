@@ -17,6 +17,7 @@ import QuestionAns from '../../../../Components/QuestionAns/QuestionAns';
 import BirthdayCoverageCTA from '../../Photograpy/BirthdayShoot/BirthdayCoverageCTA';
 import heroCusotmerApp from '../../../../../src/assets/web Images/Hero image/heroimage.webp';
 import heropartnerApp from '../../../../../src/assets/uthosob-partner.webp';
+import AuthHooks from '../../../../Components/Shared/Hook/AuthHooks';
 
 
 // eslint-disable-next-line react-refresh/only-export-components
@@ -124,7 +125,8 @@ const DEFAULT_DATA = {
         {
             label: 'Get Basor Ghor Quotations',
             variant: 'primary',
-            action: 'request-basor-ghor-decoration',
+            link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
+            target: "_blank"
         },
         {
             label: 'Explore More Designs',
@@ -633,8 +635,8 @@ const lifestyleProviderCtaContent = {
         },
     ],
 
-    image : heropartnerApp,
-    imagePosition : "right"
+    image: heropartnerApp,
+    imagePosition: "right"
 };
 
 
@@ -642,7 +644,7 @@ export default function BridalChamberpage() {
     const sectionClass =
         'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
-
+    const { explore_catalog_basorghor_decoration } = AuthHooks()
     return (
         <div id='event-decoration-bridal-chamber' className=''>
 
@@ -673,7 +675,7 @@ export default function BridalChamberpage() {
 
             </div>
 
-            <div className={`${sectionClass} py-4 sm:py-7`}>
+            <div ref={explore_catalog_basorghor_decoration} className={`${sectionClass}  py-4 sm:py-7`}>
                 <WeddingDesignGallery
                     title="Selected Basor Ghor Designs"
                     subtitle="Explore illustrative bridal chamber designs. View each design in a larger preview."

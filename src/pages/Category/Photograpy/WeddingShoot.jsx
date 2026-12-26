@@ -170,6 +170,8 @@ const WEDDING_SHOOT_HERO_DATA = {
         {
             label: 'Get Wedding Shoot Quotations',
             variant: 'primary',
+            link: "https://play.google.com/store/apps/details?id=xyz.Utshob",
+            target: "_blank"
         },
     ],
 
@@ -231,7 +233,7 @@ const featuredCard = {
 const WeddingShoot = () => {
 
     const sectionClass =
-  'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
+        'mx-auto w-full max-w-[1180px] px-4 sm:px-5 md:px-6 lg:px-8 xl:px-0';
 
     return (
         <div id="WeddingShoot">
@@ -243,17 +245,21 @@ const WeddingShoot = () => {
                 <CarRentalHero data={WEDDING_SHOOT_HERO_DATA} />
             </div>
 
-            <div>
-                <WeddingShootBrandSection></WeddingShootBrandSection>
+            <div className={`bg-[#EFFAFF]  py-4 sm:py-8`}>
+                <div className={`${sectionClass} `}>
+                    <WeddingShootBrandSection></WeddingShootBrandSection>
 
-                <WeddingProgramSection></WeddingProgramSection>
+                    <WeddingProgramSection></WeddingProgramSection>
+                </div>
             </div>
 
-            <div>
-                <ExploreWeddingShootServices></ExploreWeddingShootServices>
+            <div className='bg-[#F4F6F8] py-4 sm:py-8'>
+                <div className={`${sectionClass} `}>
+                    <ExploreWeddingShootServices></ExploreWeddingShootServices>
+                </div>
             </div>
 
-            <div>
+            <div className={`${sectionClass} py-4 sm:py-8 `}>
                 <WeddingShootRequirementSection></WeddingShootRequirementSection>
             </div>
 
@@ -261,28 +267,43 @@ const WeddingShoot = () => {
                 <PhotographyVideographyOptions></PhotographyVideographyOptions>
             </div>
 
-            <div>
-                <WeddingSeparateRequirementSection></WeddingSeparateRequirementSection>
+            <div className="bg-[#EDF8FF] py-4 sm:py-8">
+                <div className={`${sectionClass} `}>
+                    <WeddingSeparateRequirementSection></WeddingSeparateRequirementSection>
+                </div>
+
             </div>
 
-            <div>
-                <CompareWeddingProvidersSection></CompareWeddingProvidersSection>
+            <div className="bg-[#F4F6F8] py-4 sm:py-8">
+
+                <div className={`${sectionClass} `}>
+                    <CompareWeddingProvidersSection></CompareWeddingProvidersSection>
+                </div>
             </div>
+
 
             <div>
                 <CompareWeddingPortfoliosSection></CompareWeddingPortfoliosSection>
             </div>
 
 
-            <div>
-                <MultipleWeddingQuotationsSection></MultipleWeddingQuotationsSection>
+            <div className="bg-[#FFF1F6] py-4 sm:py-8">
+
+                <div className={`${sectionClass} `}>
+                    <MultipleWeddingQuotationsSection></MultipleWeddingQuotationsSection>
+                </div>
             </div>
 
-            <div>
-                <WeddingBookingProcess></WeddingBookingProcess>
-            </div>
 
-            <div>
+
+            <div className="bg-[#EDF8FF] py-4 sm:py-8 ">
+
+                <div className={`${sectionClass} `}>
+                    <WeddingBookingProcess></WeddingBookingProcess>
+                </div>
+            </div>
+            <div className={`${sectionClass} py-4 sm:py-8 `}>
+
                 <WhatToCheck></WhatToCheck>
             </div>
 

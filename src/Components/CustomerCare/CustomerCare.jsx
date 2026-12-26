@@ -15,7 +15,7 @@ const CustomerCare = () => {
                         <span>01575 336382</span>
                     </div>
 
-                    <Button className='bg-[#DF266F] w-full sm:w-auto hover:bg-[#c41e5e] text-white sm:px-6 px-3 py-2 text-[15px] rounded-xl flex items-center justify-center font-medium transition-colors'>
+                    <Button href={'https://play.google.com/store/apps/details?id=xyz.Utshob'} target='_blank' className='bg-[#DF266F] w-full sm:w-auto hover:bg-[#c41e5e] text-white sm:px-6 px-3 py-2 text-[15px] rounded-xl flex items-center justify-center font-medium transition-colors'>
                         Request Service
                     </Button>
                 </div>

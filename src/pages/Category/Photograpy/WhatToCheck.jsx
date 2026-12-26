@@ -1,3 +1,4 @@
+import { Check } from "lucide-react";
 
 const checklist = [
     "Similar wedding work",
@@ -13,8 +14,8 @@ const checklist = [
 
 const WhatToCheck = () => {
     return (
-        <section className="w-full bg-white px-4 py-8 sm:px-6 lg:px-8">
-            <div className="mx-auto max-w-6xl">
+        <section className="">
+            <div className="">
 
                 <h2 className="mb-5 text-2xl font-bold text-[#222222] sm:text-3xl">
                     What to Check Before Choosing
@@ -26,11 +27,11 @@ const WhatToCheck = () => {
                             key={index}
                             className="flex items-center gap-3 rounded-lg border border-gray-100 bg-[#f9fafb] px-4 py-3 transition-all duration-300 hover:border-[#e62e77]/30 hover:bg-[#fff5f9]"
                         >
-                            <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#e62e77] text-[11px] font-bold text-white">
-                                ✓
+                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e62e77] text-white">
+                                <Check size={16} strokeWidth={3} />
                             </span>
 
-                            <p className="text-sm font-medium text-gray-700">
+                            <p className="text-sm sm:text-base font-medium text-gray-700">
                                 {item}
                             </p>
                         </div>

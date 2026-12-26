@@ -44,8 +44,8 @@ const bookingSteps = [
 
 const WeddingBookingProcess = () => {
     return (
-        <section className="w-full bg-[#effaff] px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
-            <div className="mx-auto max-w-6xl">
+        <section className="">
+            <div className="">
 
                 {/* Heading */}
                 <div className="mb-5">
@@ -53,7 +53,7 @@ const WeddingBookingProcess = () => {
                         How Wedding Photography & Videography Booking Works
                     </h2>
 
-                    <p className="mt-2 text-[13px] font-medium text-gray-500 sm:text-[15px]">
+                    <p className="mt-2 text-[13px] font-medium text-gray-500 sm:text-[17px]">
                         One Request <span className="mx-1">›</span>
                         Multiple Quotations <span className="mx-1">›</span>
                         Compare <span className="mx-1">›</span>
@@ -75,12 +75,12 @@ const WeddingBookingProcess = () => {
                             </span>
 
                             {/* Title */}
-                            <h3 className="text-[14px] font-bold leading-normal text-[#222222] sm:text-[13px]">
+                            <h3 className="text-[14px] font-bold leading-normal text-[#222222] sm:text-[17px]">
                                 {step.title}
                             </h3>
 
                             {/* Description */}
-                            <p className="mt-1 text-[13px] leading-[1.5] text-gray-500 sm:text-[13px]">
+                            <p className="mt-1 text-sm leading-relaxed text-gray-500 sm:text-[16px]">
                                 {step.description}
                             </p>
                         </div>

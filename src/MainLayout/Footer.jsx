@@ -4,6 +4,7 @@ import partnerbarCode from '../assets/web Images/Barcode/partnerQr.webp'
 
 import { FaFacebookF, FaLinkedinIn, FaInstagram, FaYoutube, FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
 import AuthHooks from '../Components/Shared/Hook/AuthHooks';
+import { Link } from 'react-router';
 
 
 
@@ -39,29 +40,73 @@ const Footer = () => {
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     {/* Logo Brand */}
-
-
                     {/* Event Services */}
                     <div>
-                        <h3 className="font-bold text-[#111318] mb-4 text-base">Event Services</h3>
+                        <h3 className="mb-4 text-base font-bold text-[#111318]">
+                            Event Services
+                        </h3>
+
                         <ul className="space-y-2.5 text-sm text-[#59606C]">
-                            <li>Event Decoration</li>
-                            <li>Photography & Videography</li>
-                            <li>Car Rental</li>
-                            <li>Rides & Band Party</li>
-                            <li>Cake</li>
-                            <li>Event Rental & Support</li>
+                            <li>
+                                <Link to="/event-decoration/" className="transition-colors hover:text-[#E62E77]">
+                                    Event Decoration
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/photography-videography" className="transition-colors hover:text-[#E62E77]">
+                                    Photography & Videography
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/car-rental/" className="transition-colors hover:text-[#E62E77]">
+                                    Car Rental
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/palki-rides-bands/" className="transition-colors hover:text-[#E62E77]">
+                                    Rides & Band Party
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/cake/" className="transition-colors hover:text-[#E62E77]">
+                                    Cake
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/event-rental" className="transition-colors hover:text-[#E62E77]">
+                                    Event Rental & Support
+                                </Link>
+                            </li>
                         </ul>
                     </div>
 
                     {/* Planning Solutions */}
                     <div>
-                        <h3 className="font-bold text-[#111318] mb-4 text-base">Planning Solutions</h3>
+                        <h3 className="mb-4 text-base font-bold text-[#111318]">
+                            Planning Solutions
+                        </h3>
+
                         <ul className="space-y-2.5 text-sm text-[#59606C]">
-                            <li>Event Planner</li>
-                            <li>Wedding Planner</li>
-                            <li>Birthday Party Planner</li>
-                            <li>Corporate Event Management</li>
+                            <li>
+                                <Link to="/event-planning" className="transition-colors hover:text-[#E62E77]">
+                                    Event Planner
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/wedding-planning" className="transition-colors hover:text-[#E62E77]">
+                                    Wedding Planner
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/birthday-party-planning" className="transition-colors hover:text-[#E62E77]">
+                                    Birthday Party Planner
+                                </Link>
+                            </li>
+                            <li>
+                                <Link to="/corporate-event-management/" className="transition-colors hover:text-[#E62E77]">
+                                    Corporate Event Management
+                                </Link>
+                            </li>
                         </ul>
                     </div>
 

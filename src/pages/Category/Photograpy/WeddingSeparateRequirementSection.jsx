@@ -12,8 +12,8 @@ const SEPARATE_REQUIREMENTS = [
 
 const WeddingSeparateRequirementSection = () => {
     return (
-        <section className="w-full bg-[#EFFAFF] px-4 py-8 sm:px-6 sm:py-9 lg:px-8">
-            <div className="mx-auto max-w-[1216px]">
+        <section className="">
+            <div className="">
 
                 {/* Heading */}
                 <h2 className="text-[18px] font-bold  text-[#171B24] sm:text-3xl">
@@ -21,7 +21,7 @@ const WeddingSeparateRequirementSection = () => {
                 </h2>
 
                 {/* Description */}
-                <p className="mt-2 text-[14px] leading-[1.7] text-[#737B84] sm:text-[15px]">
+                <p className="mt-2 text-[14px] leading-[1.7] text-[#737B84] sm:text-[17px]">
                     One program may need two hours of coverage while another requires longer coverage. One may need photography only, while another requires photography and videography.
                 </p>
 
@@ -46,7 +46,7 @@ const WeddingSeparateRequirementSection = () => {
                                 />
                             </span>
 
-                            <span className="text-[13px] font-medium leading-snug text-[#30343B]">
+                            <span className="text-[15px] font-medium leading-normal text-[#30343B]">
                                 {item}
                             </span>
                         </div>

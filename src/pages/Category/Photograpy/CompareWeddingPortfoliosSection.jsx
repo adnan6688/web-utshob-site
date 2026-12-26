@@ -56,19 +56,19 @@ const CompareWeddingPortfoliosSection = () => {
                         Compare Wedding Portfolios
                     </h2>
 
-                    <p className="mt-2 text-[14px] text-[#737B84] sm:text-[15px]">
+                    <p className="mt-2 text-[14px] text-[#737B84] sm:text-[17px]">
                         Review previous work for:
                     </p>
                 </div>
 
                 {/* Portfolio Checklist */}
-                <div className="mb-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2 lg:grid-cols-4">
+                <div className="mb-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
                     {PORTFOLIO_CHECKLIST.map((item) => (
                         <div
                             key={item}
                             className="flex min-h-[30px] items-center gap-2 rounded-lg border border-[#E5E7EB] bg-white px-2 py-1.5"
                         >
-                            <span className="flex h-[13px] w-[13px] shrink-0 items-center justify-center rounded-full bg-[#E62E77]">
+                            <span className="flex h-[15px] w-[15px] shrink-0 items-center justify-center rounded-full bg-[#E62E77]">
                                 <Check
                                     size={9}
                                     strokeWidth={3}
@@ -76,7 +76,7 @@ const CompareWeddingPortfoliosSection = () => {
                                 />
                             </span>
 
-                            <span className="text-[13px] font-medium text-[#30343B]">
+                            <span className="text-sm sm:text-base font-medium text-[#30343B]">
                                 {item}
                             </span>
                         </div>

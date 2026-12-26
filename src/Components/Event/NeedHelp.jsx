@@ -22,7 +22,7 @@ const NeedHelp = ({
     title = DEFAULT_NEED_HELP_DATA.title,
     description = DEFAULT_NEED_HELP_DATA.description,
     buttonText = DEFAULT_NEED_HELP_DATA.buttonText,
-    onClick = DEFAULT_NEED_HELP_DATA.onClick,
+
     layout = DEFAULT_NEED_HELP_DATA.layout,
   } = data;
 
@@ -32,8 +32,8 @@ const NeedHelp = ({
     <section className={`w-full ${className}`}>
       <div
         className={`flex ${isColumn
-            ? 'flex-col items-start'
-            : 'flex-col items-start md:flex-row md:items-center'
+          ? 'flex-col items-start'
+          : 'flex-col items-start md:flex-row md:items-center'
           } justify-between gap-6`}
       >
         {/* Content */}
@@ -41,8 +41,8 @@ const NeedHelp = ({
           {title && (
             <h2
               className={`mb-2 text-2xl font-bold tracking-normal sm:text-3xl ${title === 'Need a Decorated Wedding Car?'
-                  ? 'text-white'
-                  : 'text-[#1F1F1F]'
+                ? 'text-white'
+                : 'text-[#1F1F1F]'
                 }`}
             >
               {title}
@@ -52,8 +52,8 @@ const NeedHelp = ({
           {description && (
             <p
               className={`text-sm font-normal leading-5 sm:text-base ${title === 'Need a Decorated Wedding Car?'
-                  ? 'text-white/80'
-                  : 'text-[#59606C]'
+                ? 'text-white/80'
+                : 'text-[#59606C]'
                 }`}
             >
               {description}
@@ -69,13 +69,14 @@ const NeedHelp = ({
                 : 'justify-start md:w-auto md:justify-end'
               }`}
           >
-            <button
-              type="button"
-              onClick={onClick}
-              className="w-full cursor-pointer whitespace-nowrap rounded-lg border border-[#E62E77] bg-white px-7 py-3 text-[14px] font-semibold text-[#E62E77] shadow-sm transition-all duration-200 hover:bg-[#E62E77] hover:text-white sm:w-auto"
+            <a
+              href="https://play.google.com/store/apps/details?id=xyz.Utshob"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full cursor-pointer items-center justify-center whitespace-nowrap rounded-lg border border-[#E62E77] bg-white px-7 py-3 text-[14px] font-semibold text-[#E62E77] shadow-sm transition-all duration-200 hover:bg-[#E62E77] hover:text-white sm:w-auto"
             >
               {buttonText}
-            </button>
+            </a>
           </div>
         )}
       </div>

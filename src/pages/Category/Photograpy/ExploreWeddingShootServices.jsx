@@ -63,8 +63,8 @@ const WEDDING_SHOOT_SERVICES = [
 
 const ExploreWeddingShootServices = () => {
     return (
-        <section className="w-full bg-[#F5F6F8] px-4 py-8 sm:px-6 lg:px-8">
-            <div className="mx-auto max-w-[1216px]">
+        <section className="">
+            <div className="">
 
                 {/* Section Heading */}
                 <div className="mb-4">

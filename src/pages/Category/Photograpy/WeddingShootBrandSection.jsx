@@ -8,8 +8,8 @@ const WeddingShootBrandSection = () => {
     ];
 
     return (
-        <section className="w-full bg-[#EFFAFF] px-5 py-8 sm:px-8 sm:py-10 lg:px-12">
-            <div className="mx-auto grid max-w-[1216px] grid-cols-1 items-center gap-7 lg:grid-cols-[1.35fr_1fr] lg:gap-10">
+        <section className="">
+            <div className=" grid  grid-cols-1 items-center gap-7 lg:grid-cols-[1.35fr_1fr] lg:gap-10">
 
                 {/* Left Content */}
                 <div className="w-full">

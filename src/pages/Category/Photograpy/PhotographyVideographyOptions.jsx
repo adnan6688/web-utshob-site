@@ -53,12 +53,12 @@ const PhotographyVideographyOptions = () => {
                                 </div>
 
                                 {/* Title */}
-                                <h3 className="mb-1 text-[14px] font-bold leading-snug text-[#171B24]">
+                                <h3 className="mb-1 text-sm sm:text-[17px] font-bold leading-normal text-[#171B24]">
                                     {service.title}
                                 </h3>
 
                                 {/* Description */}
-                                <p className="text-[13px] leading-[1.6] text-[#737B84]">
+                                <p className="text-sm sm:text-base leading-normal text-[#737B84]">
                                     {service.description}
                                 </p>
                             </div>
