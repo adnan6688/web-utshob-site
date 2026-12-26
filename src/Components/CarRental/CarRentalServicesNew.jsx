@@ -12,7 +12,7 @@ const defaultRentalServices = [
         ],
         link: {
             label: "Explore Wedding Car Rental",
-            href: "",
+            href: "/car-rental/wedding/",
         },
         image: "/images/car/decorated-sedan-car.webp",
         imageAlt: "Wedding car rental for groom and wedding guests",

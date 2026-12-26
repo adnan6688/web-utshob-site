@@ -23,7 +23,11 @@ export const homeRoutes = [
     { path: 'car-rental/luxury/', file: './pages/Category/CarRental/LuxuryCar/LuxuryCarPage.jsx', id: 'luxury-rental-section' },
     { path: 'car-rental/sedan/', file: './pages/Category/CarRental/Sedan/SedanRentalpage.jsx', id: 'sedan-rental-section' },
 
+    { path: 'car-rental/wedding/', file: './pages/Category/CarRental/WeddingCar/WeddingCarPage.jsx', id: 'wedding-rental-section' },
 
+
+
+    
 
     // event deocr
     { path: 'event-decoration-wedding-stage', file: './pages/Category/EventDecorSubCategory/WeddingStageDecoration.jsx', id: 'wedding_stage' },
