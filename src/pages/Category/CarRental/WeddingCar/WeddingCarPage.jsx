@@ -1,6 +1,10 @@
 import React from 'react'
 import WeddingTransportHero from './WeddingTransportHero'
 import Path from '../../../../Components/Shared/Path';
+import WeddingEventAppSection from './WeddingEventAppSection';
+import MicrobusComparison from '../MircobusRental/MicrobusComparison';
+import WeddingVehicleOptions from './WeddingVehicleOptions';
+import WeddingMultiplePrograms from './WeddingMultiplePrograms';
 
 
 
@@ -79,6 +83,45 @@ export const meta = () => {
 
 
 
+
+const defaultContent = {
+    title: "Tell Partners Exactly What Your Wedding Needs",
+
+    subtitle: "Wedding transportation is rarely just one car.",
+
+    compareLabel: "Depending on your plan, specify:",
+
+    columns: [
+        [
+            "Program — Holud, Wedding, Reception or another event",
+            "Groom’s Car requirement",
+            "Preferred vehicle or model",
+            "Number of vehicles",
+            "Passenger requirement",
+            "Pickup and destination",
+        ],
+        [
+            "Start, end and return time",
+            "One Way or Round Trip",
+            "Multiple stops",
+            "Extra trip with the same vehicle",
+            "Decoration Yes / No",
+            "Additional decoration preparation time where required",
+        ],
+    ],
+
+    itembg: "bg-[#F4F6F8]",
+
+    icon: "dot",
+
+    border: "",
+
+    note:
+        "Each program can have a different vehicle, date, route and timing.",
+};
+
+
+
 export default function WeddingCarPage() {
 
     const sectionClass =
@@ -98,6 +141,33 @@ export default function WeddingCarPage() {
             <div className={`${sectionClass}`}>
                 <WeddingTransportHero></WeddingTransportHero>
             </div>
+
+            <div className='py-4 sm:py-8 bg-[#EDF8FF] my-4 sm:my-6'>
+                <div className={`${sectionClass}`}>
+                    <WeddingEventAppSection></WeddingEventAppSection>
+                </div>
+            </div>
+
+
+            <div>
+                <div className={`${sectionClass}`}>
+                    <MicrobusComparison content={defaultContent}></MicrobusComparison>
+                </div>
+            </div>
+
+            <div className="bg-[#F4F6F8] py-4 sm:py-8 my-4 sm:my-6">
+                <div className={`${sectionClass} `}>
+                    <WeddingVehicleOptions></WeddingVehicleOptions>
+                </div>
+            </div>
+
+
+            <div>
+                <div className={`${sectionClass} `}>
+                    <WeddingMultiplePrograms></WeddingMultiplePrograms>
+                </div>
+            </div>
+
         </div>
     )
 }
